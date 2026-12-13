@@ -199,6 +199,8 @@ page, which a link. -->
 
 Neue Regeln des Orchestrators (README der Konzepte, 2026-12-13): Eine Auswahl wird nie mit „✓“ markiert, sondern mit Rahmen oder „➜“. `reason` verrät die Lösung nicht: es nennt Regel, Probe oder Frage und was an der Wahl nicht passt; die Lösung zeigt „Lösung zeigen“.
 
+Bereit zum Kopieren (Orchestrator, 22:28/22:37): `Fehlertext` aus lernapps/deutsch-zeitformen@e76c7f9 (Fehlertext.vue/.ts/.test.ts, Texte fehlertext.*, eigene `quelle` zeichen in generate); `SatzbaukastenSatzarten.ts` (`inSatzart`) aus lernapps/deutsch-saetze-bauen@b66f820 mit Feld `imperativ` in verben.yaml (Vue-Prop verben muss `imperativ?: string` deklarieren); Aufforderung: muss „!“ -> bei uns darf „.“ oder „!“. Nebensatz vorn steht noch aus.
+
 Prüfbare Annahmen: `zeichen` hängt am Satzbaukasten-Kern (nur Hauptsatz-/`verbunden`-Baupläne); alles, was Verberst oder Nebensatz vorn braucht, wartet auf E02.
 
 
