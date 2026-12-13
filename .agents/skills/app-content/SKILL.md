@@ -5,59 +5,51 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Satzzeichen“ (Strang `deutsch/schreiben`, nur Deutsch). Issue lernapps/apps#1476, E04 im Epic #488.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Deutsch als Muttersprache am Gymnasium, Richtstufe 5-6 der Lernlandkarte Deutsch (https://lernapps.net/apps/map/deutsch/). Titel und Texte nennen keine Klassenstufe; die Einordnung leistet die Karte. Orientierung: KMK-Bildungsstandards Deutsch (Fachausdrücke). Zeichensetzung folgt dem Amtlichen Regelwerk des Rats für deutsche Rechtschreibung (Fassung 2024, Abschnitt „Zeichensetzung“, §§ 67-79).
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Chapter `satzende`: `satzschlusszeichen` – „Ich kann am Satzende Punkt, Fragezeichen oder Ausrufezeichen richtig setzen.“
+Chapter `woertliche-rede`: `woertliche-rede-zeichensetzen` – „Ich kann bei wörtlicher Rede Anführungszeichen, Doppelpunkt und Komma richtig setzen.“
+Chapter `aufzaehlung`: `komma-aufzaehlung` – „Ich kann Kommas bei Aufzählungen richtig setzen.“
+Chapter `komma-saetze`: `komma-satzreihe-satzgefuege` – „Ich kann Kommas zwischen Hauptsätzen und zwischen Haupt- und Nebensatz setzen.“
+Seiten: siehe „Content structure“. Recap-Seiten: `deutsch/satzarten` (Kapitel satzende), `deutsch/satzreihe-und-satzgefuege` (Kapitel komma-saetze).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Kapitel und Seiten (Dateien `src/<kapitel>/<seite>.yaml`):
+- `satzende`: `satzarten-wiederholen` (recap), `zeichen-am-ende`, `saetze-trennen`
+- `woertliche-rede`: `begleitsatz-vorn-hinten`, `begleitsatz-mitte`, `zeichen-wandern`
+- `aufzaehlung`: `gleichrangig`, `wortgruppen-und-oder`, `aufzaehlung-fehler`
+- `komma-saetze`: `satzreihe-wiederholen` (recap), `pfosten-zaehlen`, `satzreihe`, `satzgefuege`, `text-pruefen`
+Sektionen einer Übungsseite: `einstieg` (zuerst eine Aufgabe), `regel` (die Regel als Frage an den Satz, mit Figur), `uebung` (Komponente `SatzKarten` im Modus `zeichen` und eine feste Pflichtfrage), `rueckblick` (Checkliste, wenn das Kapitel eine Frage beisteuert). Ids der Sektionen auf jeder Seite gleich.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Begriffe: Zaun (Satzzeichen zwischen oder nach Karten), Pfosten (gebeugtes Verb), Karte (Satzglied), Komma-Checkliste (vier Fragen). Fachwörter nach KMK: Hauptsatz, Nebensatz, Satzreihe, Satzgefüge, Konjunktion, Aufzählung, wörtliche Rede, Begleitsatz (Redebegleitsatz). Anrede: „du“. Einfache Sprache. Anführungszeichen immer „ “. Glossar: Zaun, Pfosten, Karte, Satzreihe, Satzgefüge, Aufzählung, wörtliche Rede, Begleitsatz, Konjunktion. Kein „✓“ zur Markierung einer Auswahl, sondern Rahmen oder „➜“; `reason` verrät die Lösung nie, es nennt Regel, Probe oder Frage.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- **Zeichen setzen** (alle Kapitel): Komponente `SatzKarten`, Modus `zeichen`, Karten mit Lücken, Kind wählt je Lücke ein Zeichen oder leer. Daten: `src/data/*.yaml`, Baupläne `bauplaene.yaml`, Texte `meldungen.yaml`. Variiert: Wörter, Anzahl der Glieder, Stellung des Begleitsatzes, Nebensatz hinten, Konjunktion. Beispiel: Seite `aufzaehlung/gleichrangig`.
+- **Text prüfen** (Kapitel 3 und 4): Komponente `Checkliste`, Modus `pruefen`, Fragen und Mängel aus `src/data/komma-checkliste.yaml`.
+- **Pflichtfrage** je Seite: `single-choice` zur Probe oder zum typischen Fehler, fest geschrieben.
+- Wo ein Zeichen freiwillig ist (Komma vor „und“ oder „oder“ zwischen Hauptsätzen, § 71 E3), nimmt `check` beide Fassungen an. Aufforderung: Punkt oder Ausrufezeichen. „denn“, „aber“, „sondern“ zwischen Hauptsätzen: Komma Pflicht.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Selbst gezeichnete SVG in `src/images/`: Karten mit Zaun, Pfosten, Stellungen des Begleitsatzes. Alt-Text nennt die Kartenfolge und die Zäune. Rahmenmuster und Beschriftung statt nur Farbe.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Amtliches Regelwerk des Rats für deutsche Rechtschreibung (2024): https://www.rechtschreibrat.com/DOX/RfdR_Amtliches-Regelwerk_2024.pdf. Lernlandkarte Deutsch. KMK-Bildungsstandards Deutsch. Beispielsätze sind erfunden und werden aus Wortlisten erzeugt; keine Texte Dritter.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
-
-## Rules learned from mistakes
-
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+1. Kompetenz auf der Karte lesen, Seite in `chapter.yaml` und Kapitel in `src/app.yaml` eintragen.
+2. Bauplan in `src/data/bauplaene.yaml` ergänzen, Lückenregeln in `SatzbaukastenZeichen.ts`, Modus-Logik in `SatzKartenZeichen.ts`; Test mit 1000 Seeds grün.
+3. Frage der Komma-Checkliste und Mängel in `komma-checkliste.yaml` ergänzen.
+4. Pflichtfrage und Komponente auf der Seite, `lernapps check`, Commit.
