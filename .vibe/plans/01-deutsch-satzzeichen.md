@@ -196,6 +196,8 @@ page, which a link. -->
 - `satzgefuege`: Haupt- und Nebensatz; hinten, vorn, Mitte; Zaun auf beiden Seiten in der Mitte.
 - `text-pruefen`: ganzer Text mit der vollen Checkliste (vier Fragen), Fehlertext.
 
+Neue Regeln des Orchestrators (README der Konzepte, 2026-12-13): Eine Auswahl wird nie mit „✓“ markiert, sondern mit Rahmen oder „➜“. `reason` verrät die Lösung nicht: es nennt Regel, Probe oder Frage und was an der Wahl nicht passt; die Lösung zeigt „Lösung zeigen“.
+
 Prüfbare Annahmen: `zeichen` hängt am Satzbaukasten-Kern (nur Hauptsatz-/`verbunden`-Baupläne); alles, was Verberst oder Nebensatz vorn braucht, wartet auf E02.
 
 
