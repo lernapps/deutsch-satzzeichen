@@ -1,0 +1,98 @@
+// Test von SatzKarten im Modus zeichen (E04): jeder Bauplan mit vielen Seeds. Die Lösung besteht, die typische falsche
+// Antwort nicht, jede Meldung ist ein fertiger Text und verrät die Lösung nicht, freiwillige Zeichen gelten.
+import { expect, test } from "vite-plus/test";
+import { parse } from "yaml";
+import adjektive from "../data/adjektive.yaml?raw";
+import adverbien from "../data/adverbien.yaml?raw";
+import bauplaene from "../data/bauplaene.yaml?raw";
+import konjunktionen from "../data/konjunktionen.yaml?raw";
+import meldungen from "../data/meldungen.yaml?raw";
+import nomen from "../data/nomen.yaml?raw";
+import praepositionen from "../data/praepositionen.yaml?raw";
+import verben from "../data/verben.yaml?raw";
+import * as K from "./SatzKarten.ts";
+import type { Props } from "./SatzKarten.ts";
+import type { Aufgabe } from "./SatzKartenZeichen.ts";
+
+// Der Verteiler ist für die Kernmodi typisiert; der Modus zeichen läuft durch dieselben Funktionen.
+const generate = (seed: number, d: Props) => K.generate(seed, d) as unknown as Aufgabe;
+const check = (t: Aufgabe, a: string[] | undefined) => K.check(t as never, a as never);
+const solution = (t: Aufgabe) => K.solution(t as never) as unknown as string[];
+const wrong = (t: Aufgabe) => K.wrong(t as never) as unknown as string[];
+const reason = (t: Aufgabe, a: string[] | undefined, d: Props) => K.reason(t as never, a as never, d);
+const describe = (t: Aufgabe, d: Props, l: string) => K.describe(t as never, d, l);
+const show = (a: string[], t: Aufgabe, d: Props, l: string) => K.show(a as never, t as never, d, l);
+const mistakes = (t: Aufgabe, d: Props) => K.mistakes(t as never, d) as unknown as (string[] | undefined)[];
+const { about, unanswered } = K;
+
+const basis = {
+  nomen: parse(nomen),
+  verben: parse(verben),
+  adjektive: parse(adjektive),
+  adverbien: parse(adverbien),
+  praepositionen: parse(praepositionen),
+  konjunktionen: parse(konjunktionen),
+  bauplaene: parse(bauplaene),
+  texte: parse(meldungen),
+};
+const fertig = (s: string | undefined) => {
+  expect(s).toBeTruthy();
+  expect(s).not.toMatch(/[{}]|^sk\.|^sz\./);
+};
+const PLAENE = ["reihe-wort", "reihe-gruppe", "reihe-sondern"];
+const props = (plaene: string[]): Props => ({ ...basis, modus: "zeichen", plaene });
+
+test.each(PLAENE.map((p) => [p] as const))("%s: 1000 Seeds", (plan) => {
+  const d = props([plan]);
+  for (let seed = 1; seed <= 1000; seed++) {
+    const task = generate(seed, d);
+    expect(generate(seed, d)).toEqual(task);
+    expect(task.karten.length).toBeGreaterThanOrEqual(4);
+    expect(task.luecken.length).toBe(task.karten.length);
+    expect(task.luecken[task.luecken.length - 1]?.muss).toBe(".");
+    expect(check(task, solution(task))).toBe(true);
+    expect(check(task, wrong(task))).toBe(false);
+    expect(check(task, undefined)).toBe(false);
+    expect(reason(task, solution(task), d)).toBeUndefined();
+    const r = reason(task, wrong(task), d);
+    fertig(r);
+    // die Meldung nennt nie das Zeichen der Lösung beim Namen
+    expect(r).not.toMatch(/Komma|Punkt/);
+    fertig(task.auftrag);
+    const b = describe(task, d, "de");
+    fertig(b.task);
+    fertig(b.solution);
+    fertig(show(solution(task), task, d, "de"));
+    // Die Reihe: Gleichrangiges ohne Konjunktion ist durch Komma getrennt, vor und nach „und“ steht keins.
+    const text = show(solution(task), task, d, "de");
+    expect(text).not.toMatch(/, (und|oder)\b/);
+    // Subjekt und Verb nie getrennt
+    expect(task.luecken[0]?.muss).toBe("");
+    expect(task.luecken[1]?.muss).toBe("");
+    // mistakes: eine Antwort je Fehler von about, jede ist falsch
+    const m = mistakes(task, d);
+    expect(m.length).toBe(about.mistakes.length);
+    for (const a of m) if (a) expect(check(task, a)).toBe(false);
+  }
+  fertig(unanswered(d));
+});
+
+test("Kann-Komma: beide Fassungen gelten", () => {
+  const task = generate(1, props(["reihe-wort"]));
+  const l = task.luecken.map((x) => ({ ...x }));
+  l[0] = { ...(l[0] as (typeof l)[0]), muss: "", darf: [","] };
+  const t2 = { ...task, luecken: l } as Aufgabe;
+  const mit = solution(t2);
+  mit[0] = ",";
+  expect(check(t2, mit)).toBe(true);
+  expect(check(t2, solution(t2))).toBe(true);
+  mit[0] = ";";
+  expect(check(t2, mit)).toBe(false);
+});
+
+test("Zeichenfolgen aus mehreren Zeichen sind erlaubt und werden verglichen", () => {
+  const task = generate(2, props(["reihe-wort"]));
+  const a = solution(task);
+  a[a.length - 1] = ".!";
+  expect(check(task, a)).toBe(false);
+});

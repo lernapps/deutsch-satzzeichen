@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: deutsch-satzzeichen, first version
@@ -213,12 +213,12 @@ Prüfbare Annahmen: `zeichen` hängt am Satzbaukasten-Kern (nur Hauptsatz-/`verb
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] (skipped: kein open-task, kein Material des Erstellers: scope ist optional und wird in der Abschlussaufgabe entschieden) Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Fundament kopieren: Satzbaukasten, SatzKarten (Kern, Schneiden, Umstellen), Wortarten, Daten-YAML und Tests aus deutsch-saetze-bauen@work mit Herkunft im Dateikopf; App mit lernapps create anlegen, Lesen der Strang- und Kompetenz-Ids; Gerüst baut.
 - [ ] SatzbaukastenZeichen.ts: Aufzählung mit 2-5 gleichrangigen Gliedern (Wörter oder Gruppen, mit und ohne und/oder) als Satz mit Karten und Lücken (muss/darf/keins) samt Test mit 1000 Seeds.

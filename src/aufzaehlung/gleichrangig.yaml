@@ -1,0 +1,103 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gleichrangiges trennen
+description: "Die „und“-Probe zeigt, wo in einer Aufzählung ein Komma steht und wo nicht."
+competencies: [komma-aufzaehlung]
+blocks:
+  - type: section
+    id: einstieg
+    title: Setz die Zäune
+    blocks:
+      - type: text
+        text: |
+          Unten liegt ein Satz als Karten. Die Karte mit dem dicken Rahmen ist der **Pfosten**, das gebeugte Verb. Zwischen
+          den Karten und am Ende liegen Lücken. Tippe eine Lücke an und wähle dann ein Zeichen. Lass eine Lücke leer, wenn
+          dort kein Zeichen hingehört.
+
+          Setze nur Kommas und den Punkt am Ende. Lies den Satz danach laut.
+      - type: vue-component
+        id: aufzaehlung-woerter
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [reihe-wort]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["", "", ",", ",", "", "", "."], seed: 1 }
+          rejected:
+            - { answer: ["", "", ",", ",", ",", "", "."], seed: 1 }
+  - type: section
+    id: regel
+    title: "Die Probe: Passt „und“ dazwischen?"
+    blocks:
+      - type: text
+        text: |
+          In einer **Aufzählung** stehen Dinge **gleichrangig** nebeneinander: Sie haben im Satz dieselbe Aufgabe.
+          Im Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ sind „Äpfel“, „Birnen“ und „Nüsse“ alle Objekte von „kauft“.
+
+          Mit der **„und“-Probe** findest du Gleichrangiges: Setze „und“ zwischen zwei Karten. Passt es, ohne dass der Satz
+          seinen Sinn verliert, sind die Karten gleichrangig. Zwischen gleichrangige Karten gehört ein Zaun, ein **Komma**.
+          Nur dort, wo schon „und“ oder „oder“ steht, brauchst du kein Komma mehr: Die Konjunktion verbindet schon.
+      - type: figure
+        image: images/reihe-zaun.svg
+        alt: "Der Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ als Karten: Der Igel, kauft, Äpfel, Birnen, und, Nüsse. Ein Komma steht zwischen Äpfel und Birnen. Vor und nach „und“ steht kein Zeichen. Am Ende steht ein Punkt."
+        caption: Ein Zaun trennt Gleichrangiges. Vor „und“ und nach „und“ steht keiner.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: definition
+        term: Aufzählung
+        explanation: Eine Aufzählung reiht gleichrangige Wörter oder Wortgruppen aneinander. Sie haben im Satz dieselbe Aufgabe.
+      - type: definition
+        term: gleichrangig
+        explanation: Gleichrangige Wörter haben im Satz dieselbe Aufgabe. Du kannst „und“ zwischen sie setzen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: aufzaehlung-mit-konjunktion
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [reihe-wort]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["", "", ",", ",", "", "", "."], seed: 1 }
+          rejected:
+            - { answer: ["", "", ",", ",", ",", "", "."], seed: 1 }
+      - type: single-choice
+        id: probe-und
+        text: Wo stehen die Kommas richtig?
+        options:
+          - text: Auf dem Tisch liegen Äpfel, Birnen und Nüsse.
+            correct: true
+            info: Zwischen „Äpfel“ und „Birnen“ trennt ein Komma. Vor „und“ steht keins, weil „und“ schon verbindet.
+          - text: Auf dem Tisch liegen Äpfel, Birnen, und Nüsse.
+            correct: false
+            info: Vor „und“ steht kein Komma. „und“ verbindet „Birnen“ und „Nüsse“ schon.
+          - text: Auf dem Tisch liegen Äpfel Birnen und Nüsse.
+            correct: false
+            info: Zwischen „Äpfel“ und „Birnen“ passt „und“. Beide sind gleichrangig, und dort steht kein „und“ im Satz. Darum trennt sie ein Komma.
+        explanation: Zwischen gleichrangigen Wörtern ohne „und“ oder „oder“ steht ein Komma. Vor „und“ und „oder“ steht keins.
+      - type: true-false
+        id: komma-vor-oder
+        text: Vor „oder“ in einer Aufzählung steht ein Komma.
+        answer: false
+        explanation: „oder“ verbindet wie „und“ schon. Darum steht davor kein Komma.

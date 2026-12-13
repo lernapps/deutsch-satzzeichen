@@ -1,0 +1,193 @@
+// K-15 Satzbaukasten, Erweiterung von E04 (lernapps/deutsch-satzzeichen, src/components/SatzbaukastenZeichen.ts):
+// Sätze mit Lücken für Satzzeichen. Das Modul baut auf den Ergebnissen von `baue` (Satzbaukasten.ts, Kern
+// unverändert) und kennt deshalb die Lösung jeder Lücke: Zeichen muss, darf, keins.
+//
+// Ein `ZSatz` ist eine Kartenfolge. Nach jeder Karte liegt eine Lücke (`nach` = Index der Karte); bei wörtlicher Rede
+// liegt eine Lücke vor der ersten Karte (`nach` = -1). Der Bauplan nennt die Art im Feld `extra.zeichen`.
+import {
+  adjektivForm,
+  artikelForm,
+  baue,
+  type AdjektivEintrag,
+  type Bauplan,
+  type Genus,
+  type Lexikon,
+  type NomenEintrag,
+  nomenForm,
+  type Satz,
+  zufall,
+} from "./Satzbaukasten.ts";
+
+/** Was ein Bauplan im Feld `extra.zeichen` festlegt. */
+export interface ZeichenPlan {
+  /** reihe (Aufzählung), sondern (nicht … sondern …). */
+  art: string;
+  /** Zahl der gleichrangigen Glieder (von, bis). */
+  anzahl?: number[];
+  /** Form der Glieder: plural (ohne Artikel), ein (unbestimmter Artikel), adj (mit Adjektiv), bestimmt. */
+  stil?: string[];
+  /** Verbindung des letzten Gliedes: und, oder, keine. */
+  konj?: string[];
+}
+
+export interface ZKarte {
+  text: string;
+  pfosten: boolean;
+  /** subjekt, pfosten, glied (Teil einer Reihe), konjunktion, rest. */
+  rolle: string;
+}
+
+/** Eine Lücke: das Zeichen, das stehen muss (leer: keins), und die Zeichenfolgen, die auch richtig sind. */
+export interface ZLuecke {
+  /** Index der Karte, nach der die Lücke liegt (-1: vor der ersten Karte). */
+  nach: number;
+  muss: string;
+  darf: string[];
+  /** Art der Lücke: Schlüssel der Meldung (glied, reihe, vorkonj, nachkonj, sondern, ende). */
+  art: string;
+  /** Text der Karte davor und danach, für die Meldung. */
+  a: string;
+  b: string;
+}
+
+export interface ZSatz {
+  plan: string;
+  karten: ZKarte[];
+  luecken: ZLuecke[];
+  absurd: boolean;
+}
+
+/** Ist `antwort` für die Lücke richtig? */
+export const luckeRichtig = (l: ZLuecke, antwort: string): boolean => antwort === l.muss || l.darf.includes(antwort);
+
+const kartenText = (satz: Satz, karte: number) =>
+  (satz.karten[karte]?.woerter ?? []).map((i) => satz.woerter[i]?.text ?? "").join(" ");
+
+/** Baut aus den Karten und den Arten der Lücken die Lücken. */
+function luecken(karten: ZKarte[], arten: { muss: string; darf?: string[]; art: string }[]): ZLuecke[] {
+  return arten.map((x, i) => ({
+    nach: i,
+    muss: x.muss,
+    darf: x.darf ?? [],
+    art: x.art,
+    a: karten[i]?.text ?? "",
+    b: karten[i + 1]?.text ?? "",
+  }));
+}
+
+interface Glied {
+  text: string;
+  nomen: NomenEintrag;
+}
+
+/** Eine Nominalgruppe im Akkusativ nach dem Stil. */
+function gruppe(stil: string, n: NomenEintrag, lex: Lexikon, z: ReturnType<typeof zufall>): string {
+  const genus = n.genus as Genus;
+  const pl = stil === "plural" || (stil === "adj-plural" && !!n.plural);
+  const adjektive = lex.adjektive.filter((a) => a.attributiv !== false && a.gruppen.includes(n.gruppe));
+  const mitAdj = (stil === "adj" || stil === "adj-plural") && adjektive.length > 0;
+  const adj: AdjektivEintrag | undefined = mitAdj ? z.wahl(adjektive) : undefined;
+  if (pl) {
+    const nom = nomenForm(n, "akk", "pl");
+    return adj ? `${adjektivForm(adj, "stark", "akk", genus, "pl")} ${nom}` : nom;
+  }
+  const art = stil === "bestimmt" ? "bestimmt" : "unbestimmt";
+  const a = artikelForm(art, "akk", genus, "sg");
+  const nom = nomenForm(n, "akk", "sg");
+  const aform = adj ? adjektivForm(adj, art === "bestimmt" ? "schwach" : "gemischt", "akk", genus, "sg") : "";
+  return [a, aform, nom].filter(Boolean).join(" ");
+}
+
+/**
+ * Aufzählung und Gegensatz: Subjekt, Prädikat und Objekt kommen aus `baue`; das Objekt wird durch zwei bis fünf
+ * gleichrangige Glieder ersetzt (aus den Sachgruppen, die das Verb als Akkusativobjekt nimmt).
+ */
+function reihe(plan: Bauplan, zp: ZeichenPlan, seed: number, lex: Lexikon, plaene: Bauplan[]): ZSatz {
+  const satz = baue(plan, seed, lex, plaene);
+  const z = zufall(seed * 6151 + 29);
+  const teil = satz.teilsaetze[0];
+  if (!teil) throw new Error(`Bauplan ${plan.id}: kein Teilsatz`);
+  const finit = satz.woerter[teil.finit];
+  const verb = lex.verben.find((v) => v.id === finit?.lex);
+  const subjektKarte = satz.karten.findIndex((k) => k.rolle === "subjekt");
+  const pfostenKarte = finit?.karte ?? 1;
+  const objektKarte = satz.karten.findIndex((k) => k.rolle === "objekt");
+  if (!verb || subjektKarte < 0 || objektKarte < 0) throw new Error(`Bauplan ${plan.id}: Subjekt, Verb, Objekt fehlen`);
+  const subjektNomen = satz.woerter.filter((w) => w.karte === subjektKarte && w.wortart === "nomen").map((w) => w.lex);
+
+  const stil = z.wahl(zp.stil ?? ["plural"]);
+  const [von, bis] = [zp.anzahl?.[0] ?? 2, zp.anzahl?.[1] ?? 4];
+  z.zahl();
+  z.zahl();
+  const absurd = z.zahl() < (plan.absurd ?? 0.15);
+  const wunsch = zp.art === "sondern" ? 2 : von + z.ganz(bis - von + 1);
+  const gruppenDesVerbs = verb.akk ?? [];
+  const braucheMehrzahl = stil === "plural" || stil === "adj-plural";
+  let pool = lex.nomen.filter(
+    (n) =>
+      !subjektNomen.includes(n.id) &&
+      (absurd ? n.gruppe !== "person" : gruppenDesVerbs.includes(n.gruppe)) &&
+      (!braucheMehrzahl || !!n.plural),
+  );
+  // Hat das Verb nur wenige passende Nomen, sind es weniger Glieder (mindestens zwei).
+  const anzahl = Math.max(2, Math.min(wunsch, pool.length));
+  if (pool.length < 2) throw new Error(`Bauplan ${plan.id}: zu wenige Nomen für ${verb.id}`);
+  const glieder: Glied[] = [];
+  const grundGenutzt = new Set<string>();
+  for (let k = 0; k < anzahl; k++) {
+    const frei = pool.filter((n) => !glieder.some((g) => g.nomen.id === n.id) && !grundGenutzt.has(n.grund));
+    const n = z.wahl(frei.length > 0 ? frei : pool);
+    grundGenutzt.add(n.grund);
+    glieder.push({ nomen: n, text: gruppe(stil, n, lex, z) });
+  }
+
+  const karten: ZKarte[] = [
+    { text: kartenText(satz, subjektKarte), pfosten: false, rolle: "subjekt" },
+    { text: kartenText(satz, pfostenKarte), pfosten: true, rolle: "pfosten" },
+  ];
+  const arten: { muss: string; darf?: string[]; art: string }[] = [
+    { muss: "", art: "glied" },
+    { muss: "", art: "glied" },
+  ];
+  if (zp.art === "sondern") {
+    karten.push({ text: `nicht ${glieder[0]?.text ?? ""}`, pfosten: false, rolle: "glied" });
+    arten.push({ muss: ",", art: "sondern" });
+    karten.push({ text: "sondern", pfosten: false, rolle: "konjunktion" });
+    arten.push({ muss: "", art: "nachkonj" });
+    karten.push({ text: glieder[1]?.text ?? "", pfosten: false, rolle: "glied" });
+    arten.push({ muss: ".", art: "ende" });
+  } else {
+    const konj = z.wahl(zp.konj ?? ["und"]);
+    glieder.forEach((g, i) => {
+      const letzte = i === glieder.length - 1;
+      if (letzte && konj !== "keine") {
+        // Die Karte davor liegt vor der Konjunktion: dort steht kein Komma.
+        arten[arten.length - 1] = { muss: "", art: "vorkonj" };
+        karten.push({ text: konj, pfosten: false, rolle: "konjunktion" });
+        arten.push({ muss: "", art: "nachkonj" });
+      }
+      karten.push({ text: g.text, pfosten: false, rolle: "glied" });
+      arten.push(letzte ? { muss: ".", art: "ende" } : { muss: ",", art: "reihe" });
+    });
+  }
+  return { plan: plan.id, karten, luecken: luecken(karten, arten), absurd: satz.absurd || absurd };
+}
+
+/** Der Satz mit Lücken für einen Bauplan, der `extra.zeichen` trägt. */
+export function zeichenSatz(plan: Bauplan, seed: number, lex: Lexikon, plaene: Bauplan[] = []): ZSatz {
+  const zp = (plan.extra as { zeichen?: ZeichenPlan } | undefined)?.zeichen;
+  if (!zp) throw new Error(`Bauplan ${plan.id} hat kein extra.zeichen`);
+  if (zp.art === "reihe" || zp.art === "sondern") return reihe(plan, zp, seed, lex, plaene);
+  throw new Error(`Bauplan ${plan.id}: unbekannte Art ${zp.art}`);
+}
+
+/** Der Satz als Text mit den Zeichen einer Antwort (je Lücke eine Zeichenfolge). */
+export function satzMitZeichen(satz: Pick<ZSatz, "karten" | "luecken">, antwort: string[]): string {
+  const start = satz.luecken.findIndex((l) => l.nach === -1);
+  let s = start >= 0 ? (antwort[start] ?? "") : "";
+  satz.karten.forEach((k, i) => {
+    const l = satz.luecken.findIndex((x) => x.nach === i);
+    s += (s && !s.endsWith("„") ? " " : "") + k.text + (l >= 0 ? (antwort[l] ?? "") : "");
+  });
+  return s.trim();
+}

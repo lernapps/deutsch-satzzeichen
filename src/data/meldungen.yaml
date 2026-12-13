@@ -1,0 +1,152 @@
+# Herkunft: Kopie aus lernapps/deutsch-saetze-bauen, Branch work, Commit a0e0225, src/data/meldungen.yaml (nur die Texte von SatzKarten). Ergänzungen dieser App (E04) sind markiert.
+# Texte für Kinder kommen über Props (Regeln #488, Nachtrag 3). Platzhalter in geschweiften Klammern füllt die Komponente.
+# ---------- E02: SatzKarten (K-04). Platzhalter: {ziel}, {pfosten}, {satz}, {wort}, {a}, {b}, {n}, {m}, {stellen}
+- id: sk.liste
+  text: Satz als Karten
+- id: sk.schnitt
+  text: Satz zum Schneiden
+- id: sk.pfosten
+  text: Pfosten, fest
+- id: sk.stelle.wort
+  text: Wort {n} von {m}
+- id: sk.stelle.karte
+  text: Karte {n} von {m}
+- id: sk.nach-vorn
+  text: nach vorn
+- id: sk.nach-hinten
+  text: nach hinten
+- id: sk.zuruecksetzen
+  text: Zurücksetzen
+- id: sk.ablegen.vor
+  text: "Hierhin legen: vor „{wort}“"
+- id: sk.ablegen.ende
+  text: "Hierhin legen: ans Ende"
+- id: sk.ansage
+  text: "Der Satz heißt jetzt: {satz}"
+- id: sk.grenze
+  text: Grenze zwischen „{a}“ und „{b}“
+- id: sk.grenze.fest
+  text: Grenze am Pfosten, steht schon
+- id: sk.hilfe.umstellen.wort
+  text: >-
+    Tipp ein oder mehrere Wörter an (noch einmal tippen hebt die Wahl auf). Dann tippst du auf ▾ an der Stelle, an die
+    sie sollen. Oder du nimmst die Knöpfe „nach vorn“ und „nach hinten“, mit der Tastatur die Pfeiltasten. Den Pfosten
+    kannst du nicht verschieben.
+- id: sk.hilfe.umstellen.karte
+  text: >-
+    Tipp eine Karte an (noch einmal tippen hebt die Wahl auf). Dann tippst du auf ▾ an der Stelle, an die sie soll. Oder
+    du nimmst die Knöpfe „nach vorn“ und „nach hinten“, mit der Tastatur die Pfeiltasten. Den Pfosten kannst du nicht
+    verschieben.
+- id: sk.hilfe.schneiden
+  text: Tipp zwischen zwei Wörter, um eine Grenze zu setzen. Noch einmal tippen nimmt sie wieder weg.
+- id: sk.auftrag.umstellen.wort
+  text: >-
+    Hol „{ziel}“ vor den Pfosten „{pfosten}“. Was muss mitkommen, damit der Satz stimmt? Was vorher vor dem Pfosten
+    stand, kommt dahinter.
+- id: sk.auftrag.umstellen.karte
+  text: Stell „{ziel}“ an den Anfang. Der Pfosten „{pfosten}“ bleibt an zweiter Stelle.
+- id: sk.auftrag.schneiden
+  text: Setz die Grenzen zwischen den Satzgliedern. Am Pfosten „{pfosten}“ stehen sie schon.
+- id: sk.umstellen.ziel-fehlt
+  text: „{ziel}“ steht noch nicht vor dem Pfosten „{pfosten}“. Hol es nach vorn.
+- id: sk.umstellen.zuviel
+  text: >-
+    Vor dem Pfosten „{pfosten}“ stehen jetzt zwei Wortgruppen. Davor hat nur eine Platz. Was vorher vorn stand, gehört
+    jetzt hinter den Pfosten.
+- id: sk.umstellen.zerrissen
+  text: >-
+    Lies den Satz laut: Stimmt er noch, und sagt er dasselbe wie vorher? Welche Wörter gehören zu „{ziel}“ und müssen
+    mit vor den Pfosten?
+- id: sk.umstellen.rest-zerrissen
+  text: >-
+    Hinter dem Pfosten „{pfosten}“ ist eine Wortgruppe auseinandergerissen. Lies den Satz laut: Wo klingt er falsch?
+- id: sk.schneiden.stelle
+  text: zwischen „{a}“ und „{b}“
+- id: sk.schneiden.pruefen
+  text: >-
+    Prüf diese Stelle mit der Umstellprobe: {stellen}. Wandern die Wörter links und rechts davon zusammen vor den
+    Pfosten „{pfosten}“ oder getrennt?
+- id: sk.umstellen.leer
+  text: Vor dem Pfosten „{pfosten}“ steht jetzt nichts mehr. Hol „{ziel}“ davor.
+- id: sk.unanswered.umstellen
+  text: Wähl zuerst ein Wort oder eine Karte und leg sie an eine neue Stelle.
+- id: sk.unanswered.schneiden
+  text: Setz zuerst eine Grenze.
+
+# ---------- E04: SatzKarten, Modus zeichen. Platzhalter: {a}, {b} (Karten vor und nach der Lücke), {nr} (Nummer der Lücke), {n} (Zahl der falschen Lücken), {zeichen}, {satz}
+- {
+    id: sk.auftrag.zeichen,
+    text: "Setze die Satzzeichen. Tippe eine Lücke an und wähle ein Zeichen oder lass sie leer.",
+  }
+- {
+    id: sk.hilfe.zeichen,
+    text: "Die Karten sind die Satzglieder. Zwischen ihnen und am Ende liegt je eine Lücke. Der Rahmen zeigt die Lücke, die du gerade bearbeitest.",
+  }
+- { id: sk.liste.zeichen, text: Satz als Karten mit Lücken }
+- { id: sk.luecke, text: "Lücke {nr} von {m}, zwischen „{a}“ und „{b}“, {inhalt}" }
+- { id: sk.luecke.ende, text: "Lücke {nr} von {m}, am Satzende, {inhalt}" }
+- { id: sk.luecke.anfang, text: "Lücke {nr} von {m}, vor „{b}“, {inhalt}" }
+- { id: sk.luecke.leer, text: leer }
+- { id: sk.zeichen.liste, text: Zeichen für die gewählte Lücke }
+- { id: sk.zeichen.leeren, text: Lücke leeren }
+- { id: sk.zeichen.zurueck, text: letztes Zeichen löschen }
+- { id: sk.zeichen.ablegen, text: "{zeichen} in Lücke {nr} setzen" }
+- { id: sk.zeichen.name.punkt, text: Punkt }
+- { id: sk.zeichen.name.frage, text: Fragezeichen }
+- { id: sk.zeichen.name.ausruf, text: Ausrufezeichen }
+- { id: sk.zeichen.name.komma, text: Komma }
+- { id: sk.zeichen.name.doppelpunkt, text: Doppelpunkt }
+- { id: sk.zeichen.name.auf, text: Anführungszeichen unten }
+- { id: sk.zeichen.name.zu, text: Anführungszeichen oben }
+- { id: sk.zeichen.ansage, text: "Jetzt gilt: {satz}" }
+- {
+    id: sk.unanswered.zeichen,
+    text: "Setze die Zeichen. Tippe dazu eine Lücke an. Wenn keine Lücke ein Zeichen braucht, tippe trotzdem eine an und lass sie leer.",
+  }
+- { id: sz.vorspann.eine, text: "Eine Lücke stimmt noch nicht." }
+- { id: sz.vorspann.mehr, text: "{n} Lücken stimmen noch nicht. Schau zuerst auf Lücke {nr}." }
+- {
+    id: sz.reihe.fehlt,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Probe: Passt „und“ dazwischen? Dann stehen die beiden gleichrangig nebeneinander. Frage 3 der Checkliste: Steht Gleichrangiges nebeneinander, ohne „und“ oder „oder“?",
+  }
+- {
+    id: sz.reihe.anders,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Der Satz geht hier weiter. Das Zeichen trennt etwas anderes als Gleichrangiges.",
+  }
+- {
+    id: sz.vorkonj.zuviel,
+    text: "Lücke {nr} (vor „{b}“): „{b}“ verbindet die beiden Glieder schon. Probe: Wo „und“ oder „oder“ verbindet, trennt kein Zeichen davor zusätzlich.",
+  }
+- {
+    id: sz.vorkonj.anders,
+    text: "Lücke {nr} (vor „{b}“): Dieses Zeichen passt hier nicht. Probe: Setz „und“ oder „oder“ zwischen zwei Glieder: Was steht davor?",
+  }
+- {
+    id: sz.nachkonj.zuviel,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Das Zeichen trennt „{a}“ von dem, was es verbindet. Probe: Lies laut: Machst du hier eine Pause?",
+  }
+- { id: sz.nachkonj.anders, text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Dieses Zeichen passt hier nicht." }
+- {
+    id: sz.glied.zuviel,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Das sind verschiedene Satzglieder, nicht gleichrangig. Probe: Kann „und“ dazwischen stehen, ohne dass sich der Satz ändert? Nein. Dann trennt hier nichts.",
+  }
+- {
+    id: sz.glied.anders,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Der Satz geht hier weiter. Das Zeichen passt hier nicht.",
+  }
+- {
+    id: sz.sondern.fehlt,
+    text: "Lücke {nr} (vor „{b}“): „{b}“ drückt einen Gegensatz aus. Anders als „und“ und „oder“ steht es nicht allein für eine Reihe. Frage 3 der Checkliste hilft dir.",
+  }
+- { id: sz.sondern.anders, text: "Lücke {nr} (vor „{b}“): Dieses Zeichen passt hier nicht. Denk an den Gegensatz." }
+- { id: sz.ende.fehlt, text: "Lücke {nr} (am Satzende): Frage 1 der Checkliste: Wo endet der Satz, und was will er?" }
+- {
+    id: sz.ende.anders,
+    text: "Lücke {nr} (am Satzende): Das Zeichen passt nicht zu dem, was der Satz will. Frage 1 der Checkliste: Wo endet der Satz, und was will er?",
+  }
+- { id: sz.ende.zuviel, text: "Lücke {nr} (am Satzende): Hier endet der Satz, aber dieses Zeichen stimmt nicht." }
+- {
+    id: sz.glied.fehlt,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Hier fehlt etwas. Frage 1 der Checkliste: Wo endet der Satz, und was will er?",
+  }
+- { id: sz.template, text: "Setze die Satzzeichen in die Lücken des Satzes: {satz}" }
