@@ -220,10 +220,10 @@ Prüfbare Annahmen: `zeichen` hängt am Satzbaukasten-Kern (nur Hauptsatz-/`verb
       skill `lernapps-explainer` names for this app's content.
 - [x] (skipped: kein open-task, kein Material des Erstellers: scope ist optional und wird in der Abschlussaufgabe entschieden) Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Fundament kopieren: Satzbaukasten, SatzKarten (Kern, Schneiden, Umstellen), Wortarten, Daten-YAML und Tests aus deutsch-saetze-bauen@work mit Herkunft im Dateikopf; App mit lernapps create anlegen, Lesen der Strang- und Kompetenz-Ids; Gerüst baut.
-- [ ] SatzbaukastenZeichen.ts: Aufzählung mit 2-5 gleichrangigen Gliedern (Wörter oder Gruppen, mit und ohne und/oder) als Satz mit Karten und Lücken (muss/darf/keins) samt Test mit 1000 Seeds.
-- [ ] SatzKarten-Modus zeichen (SatzKartenZeichen.ts + Lücken-Knöpfe in SatzKarten.vue): generate, check, solution, wrong, reason (Meldungen als Vorlagen in meldungen.yaml), describe, about, Tests; Kann-Komma in beiden Fassungen.
-- [ ] Musterseite aufzaehlung/gleichrangig: Einstieg mit Aufgabe, und-Probe, Figur Zaun zwischen Karten, SatzKarten zeichen, Pflichtfrage; Lerntest und Fachprüfung der Seite.
+- [x] Fundament kopieren: Satzbaukasten, SatzKarten (Kern, Schneiden, Umstellen), Wortarten, Daten-YAML und Tests aus deutsch-saetze-bauen@work mit Herkunft im Dateikopf; App mit lernapps create anlegen, Lesen der Strang- und Kompetenz-Ids; Gerüst baut.
+- [x] SatzbaukastenZeichen.ts: Aufzählung mit 2-5 gleichrangigen Gliedern (Wörter oder Gruppen, mit und ohne und/oder) als Satz mit Karten und Lücken (muss/darf/keins) samt Test mit 1000 Seeds.
+- [x] SatzKarten-Modus zeichen (SatzKartenZeichen.ts + Lücken-Knöpfe in SatzKarten.vue): generate, check, solution, wrong, reason (Meldungen als Vorlagen in meldungen.yaml), describe, about, Tests; Kann-Komma in beiden Fassungen.
+- [x] Musterseite aufzaehlung/gleichrangig: Einstieg mit Aufgabe, und-Probe, Figur Zaun zwischen Karten, SatzKarten zeichen, Pflichtfrage; Lerntest und Fachprüfung der Seite.
 <!-- tasks: pattern (4 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
