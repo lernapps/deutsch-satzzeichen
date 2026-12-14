@@ -53,3 +53,12 @@ Amtliches Regelwerk des Rats für deutsche Rechtschreibung (2024): https://www.r
 2. Bauplan in `src/data/bauplaene.yaml` ergänzen, Lückenregeln in `SatzbaukastenZeichen.ts`, Modus-Logik in `SatzKartenZeichen.ts`; Test mit 1000 Seeds grün.
 3. Frage der Komma-Checkliste und Mängel in `komma-checkliste.yaml` ergänzen.
 4. Pflichtfrage und Komponente auf der Seite, `lernapps check`, Commit.
+
+## Rules learned from mistakes
+
+- `reason` und Rückmeldungen verraten die Lösung nicht und nennen keine „Pausenregel“: Das Komma folgt dem Bau des Satzes (Amtliches Regelwerk § 70 E1), nicht dem Atmen. Sie nennen Regel, Probe oder Frage.
+- Eine leere Lücke zeigt keinen Punkt („·“), weil ein Kind ihn für das Satzzeichen halten kann. Sie zeigt nur ihre Nummer.
+- Jedes Fachwort (Konjunktion, gleichrangig, Aufzählung, Pfosten) steht erklärt, bevor eine Aufgabe es braucht; eine Seite beginnt mit einer Aufgabe, deren Erklärung danach folgt.
+- Eine Regel steht auf einer Seite einmal im Text; die Figur zeigt sie, die Bildunterschrift wiederholt sie nicht.
+- Pflichtfragen deuten und wenden an („Zwischen welchen Karten steht ein Komma?“), sie wiederholen nicht den Text der Seite.
+- Meldungen verweisen nicht auf eine Checkliste, die auf der Seite noch nicht steht.

@@ -3,8 +3,8 @@
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
 phase: code
-prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+prePushFailures: 1
+failedChecks: { app-content-guide: 1, checks-pass: 1 }
 ---
 
 # Plan: deutsch-satzzeichen, first version
@@ -227,8 +227,8 @@ Prüfbare Annahmen: `zeichen` hängt am Satzbaukasten-Kern (nur Hauptsatz-/`verb
 - [x] SatzKarten-Modus zeichen (SatzKartenZeichen.ts + Lücken-Knöpfe in SatzKarten.vue): generate, check, solution, wrong, reason (Meldungen als Vorlagen in meldungen.yaml), describe, about, Tests; Kann-Komma in beiden Fassungen.
 - [x] Musterseite aufzaehlung/gleichrangig: Einstieg mit Aufgabe, und-Probe, Figur Zaun zwischen Karten, SatzKarten zeichen, Pflichtfrage; Lerntest und Fachprüfung der Seite.
 <!-- tasks: pattern (4 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Checkliste (K-02) bauen: Checkliste.vue/.ts/.test.ts, Modi anzeigen und pruefen, Daten komma-checkliste.yaml (4 Fragen, Mängelkatalog); Seite aufzaehlung/wortgruppen-und-oder.
