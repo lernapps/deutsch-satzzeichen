@@ -124,6 +124,8 @@ function lueckenName(i: number): string {
 }
 function oeffne(i: number): void {
   offen.value = offen.value === i ? null : i;
+  // Für die Tastatur: Nach dem Wählen einer Lücke liegt der Fokus auf dem ersten Zeichen.
+  if (offen.value !== null) void nextTick(() => wurzel.value?.querySelector<HTMLElement>(".sk-zeichen")?.focus());
 }
 function meldeZeichen(): void {
   emit("answer", [...werte.value]);
@@ -246,7 +248,8 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
               :aria-label="lueckenName(i)"
               @click="oeffne(i)"
             >
-              <span v-if="offen === i" aria-hidden="true">➜</span>{{ werte[i] || "·" }}
+              <span class="sk-nr" aria-hidden="true">{{ i + 1 }}</span
+              ><span v-if="offen === i" aria-hidden="true">➜</span>{{ werte[i] || " " }}
             </button>
           </li>
         </template>
@@ -268,7 +271,8 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
                 :aria-label="lueckenName(i)"
                 @click="oeffne(i)"
               >
-                <span v-if="offen === i" aria-hidden="true">➜</span>{{ werte[i] || "·" }}
+                <span class="sk-nr" aria-hidden="true">{{ i + 1 }}</span
+                ><span v-if="offen === i" aria-hidden="true">➜</span>{{ werte[i] || " " }}
               </button>
             </template>
           </li>
@@ -304,7 +308,7 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
             emit('answer', undefined);
           "
         >
-          {{ t("sk.zuruecksetzen") }}
+          {{ t("sk.zeichen.alles") }}
         </button>
       </div>
     </template>
@@ -530,8 +534,12 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
   cursor: default;
 }
 .sk-luecke {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   min-height: 44px;
-  min-width: 2rem;
+  min-width: 2.2rem;
   padding: 0 0.4rem;
   font: inherit;
   font-size: 1.2rem;
@@ -548,6 +556,13 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
 .sk-luecke:focus-visible {
   outline: 3px solid var(--page-text);
   outline-offset: 2px;
+}
+.sk-nr {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 400;
+  color: var(--page-muted);
+  line-height: 1;
 }
 .sk-zeichen {
   min-width: 2.75rem;

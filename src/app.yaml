@@ -3,12 +3,11 @@ format: 2
 strand: deutsch/schreiben
 title: Satzzeichen
 intro: |
-  Satzzeichen sind **Zäune**. Du stellst sie zwischen die Karten eines Satzes oder an sein Ende. Ob an einer Stelle ein
-  Zaun steht, entscheidest du nicht nach Gefühl. Du fragst den Satz: Wo endet er? Wer spricht? Was steht gleichrangig
-  nebeneinander? Wo beginnt ein neuer Satz?
+  Satzzeichen sind **Zäune**: Ein Zeichen steht zwischen zwei Karten (Satzgliedern) oder am Ende des Satzes. Wo ein Zaun
+  hingehört, findest du mit Proben am Satz. Du musst es nicht raten.
 
   Die Sätze baut die App immer neu. Manche sind ein bisschen verrückt: „Der Pinguin kauft Gummistiefel, Kakteen und
-  Wolken.“ Das ist Absicht. Zeichensetzung prüft den Bau eines Satzes, nicht seinen Sinn.
+  Wolken.“ Das ist Absicht. Zeichensetzung hängt am Bau eines Satzes, nicht an seinem Sinn.
 languages: [de]
 chapters: [aufzaehlung]
 tutor:

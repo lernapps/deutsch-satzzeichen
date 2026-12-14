@@ -80,7 +80,7 @@
   }
 - {
     id: sk.hilfe.zeichen,
-    text: "Die Karten sind die Satzglieder. Zwischen ihnen und am Ende liegt je eine Lücke. Der Rahmen zeigt die Lücke, die du gerade bearbeitest.",
+    text: "Die Karten sind die Satzglieder. Zwischen ihnen und am Ende liegt je eine Lücke mit einer Nummer. Tippe erst eine Lücke an, dann ein Zeichen. Der Pfeil ➜ und der dicke Rahmen zeigen die gewählte Lücke. Die Zeichen gehen erst, wenn eine Lücke gewählt ist.",
   }
 - { id: sk.liste.zeichen, text: Satz als Karten mit Lücken }
 - { id: sk.luecke, text: "Lücke {nr} von {m}, zwischen „{a}“ und „{b}“, {inhalt}" }
@@ -88,7 +88,8 @@
 - { id: sk.luecke.anfang, text: "Lücke {nr} von {m}, vor „{b}“, {inhalt}" }
 - { id: sk.luecke.leer, text: leer }
 - { id: sk.zeichen.liste, text: Zeichen für die gewählte Lücke }
-- { id: sk.zeichen.leeren, text: Lücke leeren }
+- { id: sk.zeichen.leeren, text: diese Lücke leeren }
+- { id: sk.zeichen.alles, text: alle Lücken leeren }
 - { id: sk.zeichen.zurueck, text: letztes Zeichen löschen }
 - { id: sk.zeichen.ablegen, text: "{zeichen} in Lücke {nr} setzen" }
 - { id: sk.zeichen.name.punkt, text: Punkt }
@@ -99,15 +100,12 @@
 - { id: sk.zeichen.name.auf, text: Anführungszeichen unten }
 - { id: sk.zeichen.name.zu, text: Anführungszeichen oben }
 - { id: sk.zeichen.ansage, text: "Jetzt gilt: {satz}" }
-- {
-    id: sk.unanswered.zeichen,
-    text: "Setze die Zeichen. Tippe dazu eine Lücke an. Wenn keine Lücke ein Zeichen braucht, tippe trotzdem eine an und lass sie leer.",
-  }
+- { id: sk.unanswered.zeichen, text: "Du hast noch nichts gesetzt. Tippe eine Lücke an und wähle ein Zeichen." }
 - { id: sz.vorspann.eine, text: "Eine Lücke stimmt noch nicht." }
 - { id: sz.vorspann.mehr, text: "{n} Lücken stimmen noch nicht. Schau zuerst auf Lücke {nr}." }
 - {
     id: sz.reihe.fehlt,
-    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Probe: Passt „und“ dazwischen? Dann stehen die beiden gleichrangig nebeneinander. Frage 3 der Checkliste: Steht Gleichrangiges nebeneinander, ohne „und“ oder „oder“?",
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Probe: Setz „und“ dazwischen. Passt es, stehen die beiden gleichrangig nebeneinander. Frage: Steht Gleichrangiges nebeneinander, ohne „und“ oder „oder“?",
   }
 - {
     id: sz.reihe.anders,
@@ -123,7 +121,7 @@
   }
 - {
     id: sz.nachkonj.zuviel,
-    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Das Zeichen trennt „{a}“ von dem, was es verbindet. Probe: Lies laut: Machst du hier eine Pause?",
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Das Zeichen trennt „{a}“ von dem, was es verbindet. Probe: Passt hier „und“ oder „oder“ dazwischen? Dann ist das Zeichen überflüssig.",
   }
 - { id: sz.nachkonj.anders, text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Dieses Zeichen passt hier nicht." }
 - {
@@ -136,17 +134,12 @@
   }
 - {
     id: sz.sondern.fehlt,
-    text: "Lücke {nr} (vor „{b}“): „{b}“ drückt einen Gegensatz aus. Anders als „und“ und „oder“ steht es nicht allein für eine Reihe. Frage 3 der Checkliste hilft dir.",
+    text: "Lücke {nr} (vor „{b}“): „{b}“ drückt einen Gegensatz aus. Anders als „und“ und „oder“ steht es nicht allein für eine Reihe. Prüfe: Steht Gleichrangiges nebeneinander, ohne „und“ oder „oder“?",
   }
 - { id: sz.sondern.anders, text: "Lücke {nr} (vor „{b}“): Dieses Zeichen passt hier nicht. Denk an den Gegensatz." }
-- { id: sz.ende.fehlt, text: "Lücke {nr} (am Satzende): Frage 1 der Checkliste: Wo endet der Satz, und was will er?" }
+- { id: sz.ende.fehlt, text: "Lücke {nr} (am Satzende): Frage: Wo endet der Satz, und was will er?" }
 - {
     id: sz.ende.anders,
-    text: "Lücke {nr} (am Satzende): Das Zeichen passt nicht zu dem, was der Satz will. Frage 1 der Checkliste: Wo endet der Satz, und was will er?",
-  }
-- { id: sz.ende.zuviel, text: "Lücke {nr} (am Satzende): Hier endet der Satz, aber dieses Zeichen stimmt nicht." }
-- {
-    id: sz.glied.fehlt,
-    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Hier fehlt etwas. Frage 1 der Checkliste: Wo endet der Satz, und was will er?",
+    text: "Lücke {nr} (am Satzende): Das Zeichen passt nicht zu dem, was der Satz will. Frage: Wo endet der Satz, und was will er?",
   }
 - { id: sz.template, text: "Setze die Satzzeichen in die Lücken des Satzes: {satz}" }

@@ -5,15 +5,16 @@ competencies: [komma-aufzaehlung]
 blocks:
   - type: section
     id: einstieg
-    title: Setz die Zäune
+    title: Probier es aus
     blocks:
       - type: text
         text: |
-          Unten liegt ein Satz als Karten. Die Karte mit dem dicken Rahmen ist der **Pfosten**, das gebeugte Verb. Zwischen
-          den Karten und am Ende liegen Lücken. Tippe eine Lücke an und wähle dann ein Zeichen. Lass eine Lücke leer, wenn
-          dort kein Zeichen hingehört.
+          Unten liegt ein Satz als Karten. Die Karte mit dem dicken Rahmen ist der **Pfosten**, das gebeugte Verb.
+          Zwischen den Karten und am Ende liegen Lücken, jede mit einer Nummer. Tippe eine Lücke an. Dann werden die
+          Zeichen darunter anklickbar. Wähle ein Zeichen oder lass die Lücke leer.
 
-          Setze nur Kommas und den Punkt am Ende. Lies den Satz danach laut.
+          Setz die Kommas und den Punkt, wo du sie für richtig hältst. Danach erklärt die Seite, woran du die Stellen
+          erkennst.
       - type: vue-component
         id: aufzaehlung-woerter
         component: SatzKarten
@@ -40,24 +41,29 @@ blocks:
     blocks:
       - type: text
         text: |
-          In einer **Aufzählung** stehen Dinge **gleichrangig** nebeneinander: Sie haben im Satz dieselbe Aufgabe.
-          Im Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ sind „Äpfel“, „Birnen“ und „Nüsse“ alle Objekte von „kauft“.
+          Im Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ beantworten „Äpfel“, „Birnen“ und „Nüsse“ alle die Frage
+          „Was kauft der Igel?“. Sie haben im Satz dieselbe Aufgabe: Sie sind **gleichrangig**. Eine Reihe gleichrangiger
+          Wörter heißt **Aufzählung**.
 
-          Mit der **„und“-Probe** findest du Gleichrangiges: Setze „und“ zwischen zwei Karten. Passt es, ohne dass der Satz
-          seinen Sinn verliert, sind die Karten gleichrangig. Zwischen gleichrangige Karten gehört ein Zaun, ein **Komma**.
-          Nur dort, wo schon „und“ oder „oder“ steht, brauchst du kein Komma mehr: Die Konjunktion verbindet schon.
+          Mit der **„und“-Probe** findest du Gleichrangiges: Setze „und“ zwischen zwei Karten. Passt es, sind die Karten
+          gleichrangig. Dann steht dort ein Zaun, ein **Komma**. Das gilt nur, wenn kein „und“ oder „oder“ schon dasteht.
+          Diese beiden Wörter sind **Konjunktionen**: Sie verbinden Wörter oder Sätze. Wo eine Konjunktion verbindet,
+          steht kein Komma davor.
       - type: figure
         image: images/reihe-zaun.svg
-        alt: "Der Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ als Karten: Der Igel, kauft, Äpfel, Birnen, und, Nüsse. Ein Komma steht zwischen Äpfel und Birnen. Vor und nach „und“ steht kein Zeichen. Am Ende steht ein Punkt."
-        caption: Ein Zaun trennt Gleichrangiges. Vor „und“ und nach „und“ steht keiner.
+        alt: "Der Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ als Karten: Der Igel, kauft, Äpfel, Birnen, und, Nüsse. Ein Komma steht zwischen Äpfel und Birnen. Zwischen kauft und Äpfel steht nichts, weil „und“ dort nicht passt. Vor und nach „und“ steht kein Zeichen. Am Ende steht ein Punkt."
+        caption: Ein Zaun steht nur dort, wo „und“ passt und keine Konjunktion schon verbindet.
         source: eigene Zeichnung
         licence: CC0-1.0
       - type: definition
         term: Aufzählung
-        explanation: Eine Aufzählung reiht gleichrangige Wörter oder Wortgruppen aneinander. Sie haben im Satz dieselbe Aufgabe.
+        explanation: Eine Aufzählung reiht gleichrangige Wörter oder Wortgruppen aneinander.
       - type: definition
         term: gleichrangig
         explanation: Gleichrangige Wörter haben im Satz dieselbe Aufgabe. Du kannst „und“ zwischen sie setzen.
+      - type: definition
+        term: Konjunktion
+        explanation: Eine Konjunktion verbindet Wörter, Wortgruppen oder Sätze, zum Beispiel „und“, „oder“, „aber“ oder „weil“.
   - type: section
     id: uebung
     title: Übung
@@ -84,20 +90,32 @@ blocks:
             - { answer: ["", "", ",", ",", ",", "", "."], seed: 1 }
       - type: single-choice
         id: probe-und
-        text: Wo stehen die Kommas richtig?
+        text: "Der Hase kauft Brot Milch und Eier. Zwischen welchen Karten steht ein Komma?"
         options:
-          - text: Auf dem Tisch liegen Äpfel, Birnen und Nüsse.
+          - text: "Der Hase | kauft"
+            correct: false
+            info: Zwischen „Der Hase“ und „kauft“ passt „und“ nicht. Das sind verschiedene Satzglieder, nicht gleichrangig.
+          - text: "kauft | Brot"
+            correct: false
+            info: „Brot“ ist eines der Dinge, die der Hase kauft. „kauft“ gehört nicht zur Aufzählung.
+          - text: "Brot | Milch"
             correct: true
-            info: Zwischen „Äpfel“ und „Birnen“ trennt ein Komma. Vor „und“ steht keins, weil „und“ schon verbindet.
-          - text: Auf dem Tisch liegen Äpfel, Birnen, und Nüsse.
+            info: Zwischen „Brot“ und „Milch“ passt „und“. Beide sind gleichrangig, und dort steht kein „und“. Darum trennt sie ein Komma.
+          - text: "Milch | und"
             correct: false
-            info: Vor „und“ steht kein Komma. „und“ verbindet „Birnen“ und „Nüsse“ schon.
-          - text: Auf dem Tisch liegen Äpfel Birnen und Nüsse.
+            info: Vor „und“ steht kein Komma, weil die Konjunktion „Milch“ und „Eier“ schon verbindet.
+        explanation: Mit der „und“-Probe findest du die Stelle. Dort steht ein Komma, wo „und“ passt, aber nicht schon dasteht.
+      - type: multiple-choice
+        id: komma-zu-viel
+        text: Welche Sätze haben ein Komma zu viel?
+        options:
+          - text: Die Eule sucht, einen Ball, eine Mütze und einen Hut.
+            correct: true
+            info: Das Komma nach „sucht“ trennt das Verb von dem, was die Eule sucht. „und“ passt dort nicht.
+          - text: Die Eule sucht einen Ball, eine Mütze und einen Hut.
             correct: false
-            info: Zwischen „Äpfel“ und „Birnen“ passt „und“. Beide sind gleichrangig, und dort steht kein „und“ im Satz. Darum trennt sie ein Komma.
-        explanation: Zwischen gleichrangigen Wörtern ohne „und“ oder „oder“ steht ein Komma. Vor „und“ und „oder“ steht keins.
-      - type: true-false
-        id: komma-vor-oder
-        text: Vor „oder“ in einer Aufzählung steht ein Komma.
-        answer: false
-        explanation: „oder“ verbindet wie „und“ schon. Darum steht davor kein Komma.
+            info: Dieser Satz ist richtig. Das Komma trennt „einen Ball“ und „eine Mütze“. Vor „und“ steht keins.
+          - text: Die Eule sucht einen Ball, eine Mütze, und einen Hut.
+            correct: true
+            info: Vor „und“ steht kein Komma. „und“ verbindet „eine Mütze“ und „einen Hut“ schon.
+        explanation: Zwischen gleichrangigen Karten steht ein Komma, wenn keine Konjunktion verbindet. Zwischen Verb und Objekt und vor „und“ steht keins.
