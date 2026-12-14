@@ -1,0 +1,120 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Begleitsatz steht vorn oder hinten
+description: "Wörtliche Rede und Begleitsatz: Anführungszeichen, Doppelpunkt und Komma setzen, wenn der Begleitsatz vor oder hinter der Rede steht."
+competencies: [woertliche-rede-zeichensetzen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Wenn du aufschreibst, was jemand genau gesagt hat, ist das **wörtliche Rede**. Der **Begleitsatz** sagt, wer
+          spricht, zum Beispiel „sagt der Igel“. In dieser App ist der Begleitsatz eine eigene Karte, und die Rede auch.
+
+          Setze die Zeichen in die Lücken. Du brauchst Anführungszeichen, den Doppelpunkt, das Komma und den Punkt. Tippe
+          erst eine Lücke an und wähle dann ein oder mehrere Zeichen, eines nach dem anderen. Danach erklärt die Seite, woran
+          du die Stellen erkennst.
+      - type: vue-component
+        id: rede-einstieg
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [".", "!", ",", ":", "„", "“"]
+          plaene: [rede-vorn, rede-hinten]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["„", "“,", "."], seed: 1 }
+          rejected:
+            - { answer: ["", "“,", "."], seed: 1 }
+  - type: section
+    id: regel
+    title: Wo steht der Begleitsatz?
+    blocks:
+      - type: text
+        text: |
+          Die Rede steht immer zwischen **Anführungszeichen**: unten „ und oben “. Was zur Rede gehört, steht innerhalb.
+          Was zum Begleitsatz gehört, steht außerhalb.
+
+          **Der Begleitsatz steht vorn.** Er kündigt die Rede an. Danach steht ein **Doppelpunkt**. Die Rede beginnt mit „
+          und endet mit dem Satzzeichen der Rede und “.
+
+          **Der Begleitsatz steht hinten.** Dann geht der Satz nach der Rede weiter. Der Punkt der Rede fällt weg. Nach dem
+          schließenden “ steht ein **Komma**. Erst am Ende des ganzen Satzes steht der Punkt.
+      - type: table
+        caption: Zeichen bei wörtlicher Rede, wenn der Begleitsatz vorn oder hinten steht
+        header: ["Begleitsatz", "So sieht der Satz aus", "Zeichen"]
+        rows:
+          - ["vorn", "Der Igel sagt: „Ich komme morgen.“", "Doppelpunkt, „ vor der Rede, Punkt der Rede und “"]
+          - ["hinten", "„Ich komme morgen“, sagt der Igel.", "„ vor der Rede, “ und Komma danach, Punkt nur am Ende"]
+      - type: definition
+        term: wörtliche Rede
+        explanation: Wörtliche Rede gibt genau wieder, was jemand gesagt hat. Sie steht in Anführungszeichen.
+      - type: definition
+        term: Begleitsatz
+        explanation: Der Begleitsatz sagt, wer spricht, zum Beispiel „sagt der Igel“. Er gehört nicht zur Rede.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: richtig-geschrieben
+        text: Welcher Satz ist richtig geschrieben?
+        options:
+          - text: „Ich komme morgen.“, sagt die Eule.
+            correct: false
+            info: Der Punkt der Rede fällt weg, wenn der Begleitsatz folgt. Der Satz endet erst nach dem Begleitsatz.
+          - text: „Ich komme morgen“, sagt die Eule.
+            correct: true
+            info: Die Rede ist geschlossen, danach folgt ein Komma und der Begleitsatz. Der Punkt steht am Ende.
+          - text: „Ich komme morgen,“ sagt die Eule.
+            correct: false
+            info: Das Komma gehört nicht zur Rede. Es steht nach dem schließenden Anführungszeichen.
+          - text: „Ich komme morgen“ sagt die Eule.
+            correct: false
+            info: Zwischen Rede und Begleitsatz fehlt ein Komma. Es trennt die beiden.
+        explanation: Steht der Begleitsatz hinten, schließt die Rede ohne Punkt, dann folgt ein Komma.
+      - type: single-choice
+        id: vorn-erkennen
+        text: "Die Eule sagt „Ich komme morgen.“ Was fehlt in diesem Satz?"
+        options:
+          - text: Ein Komma nach „sagt“
+            correct: false
+            info: Ein Komma trennt Rede und Begleitsatz, wenn der Begleitsatz hinten steht. Hier steht er vorn.
+          - text: Ein Doppelpunkt nach „sagt“
+            correct: true
+            info: Der Begleitsatz steht vorn und kündigt die Rede an. Darum steht danach ein Doppelpunkt.
+          - text: Ein Punkt nach „sagt“
+            correct: false
+            info: Der Begleitsatz ist noch nicht zu Ende. Er kündigt die Rede an. Ein Punkt beendet einen Satz.
+        explanation: Vor der Rede kündigt der Begleitsatz an, was kommt. Das zeigt der Doppelpunkt.
+      - type: vue-component
+        id: rede-uebung
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [".", "!", ",", ":", "„", "“"]
+          plaene: [rede-hinten, rede-vorn]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [":„", ".“"], seed: 1 }
+          rejected:
+            - { answer: ["", ".“"], seed: 1 }

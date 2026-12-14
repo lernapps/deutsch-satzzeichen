@@ -9,9 +9,16 @@
 import type { Props } from "./SatzKartenKern.ts";
 import { t, wahlFuer } from "./SatzKartenKern.ts";
 import { lexikon } from "./Wortarten.ts";
-import { luckeRichtig, satzMitZeichen, type ZLuecke, zeichenSatz, type ZSatz } from "./SatzbaukastenZeichen.ts";
+import {
+  luckeRichtig,
+  type Redeverb,
+  satzMitZeichen,
+  type ZLuecke,
+  zeichenSatz,
+  type ZSatz,
+} from "./SatzbaukastenZeichen.ts";
 
-export type PropsZeichen = Props & { zeichen?: string[] | undefined };
+export type PropsZeichen = Props & { zeichen?: string[] | undefined; redeverben?: Redeverb[] | undefined };
 
 export interface Aufgabe extends ZSatz {
   modus: "zeichen";
@@ -36,7 +43,7 @@ export function generate(seed: number, d: Props): Aufgabe {
   const id = wahlFuer(seed).wahl(d.plaene);
   const plan = d.bauplaene.find((p) => p.id === id);
   if (!plan) throw new Error(`Bauplan ${id} fehlt in den Daten`);
-  const satz = zeichenSatz(plan, seed, lexikon(d), d.bauplaene);
+  const satz = zeichenSatz(plan, seed, lexikon(d), d.bauplaene, (d as PropsZeichen).redeverben ?? []);
   return { modus: "zeichen", ...satz, auftrag: t(d, "sk.auftrag.zeichen") };
 }
 

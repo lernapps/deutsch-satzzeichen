@@ -380,3 +380,41 @@
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
   extra: { zeichen: { art: sondern, stil: [ein, plural] } }
+# Wörtliche Rede: Die Rede ist ein Satz mit Subjekt, Verb und Objekt (mindestens drei Karten, damit sie in der Mitte
+# geteilt werden kann). `extra.zeichen.stellung`: Stellung des Begleitsatzes.
+- id: rede-vorn
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra: { zeichen: { art: rede, stellung: [vorn] } }
+- id: rede-hinten
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra: { zeichen: { art: rede, stellung: [hinten] } }
+- id: rede-mitte
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra: { zeichen: { art: rede, stellung: [mitte] } }
+- id: rede-gemischt
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra: { zeichen: { art: rede, stellung: [vorn, hinten, mitte] } }

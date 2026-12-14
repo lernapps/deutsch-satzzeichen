@@ -20,6 +20,8 @@ const props = defineProps<{
   rollen?: string[];
   /** Modus zeichen: die Zeichen, die zur Wahl stehen (Standard: . ? ! , : „ “). @verbatim */
   zeichen?: string[];
+  /** Modus zeichen, wörtliche Rede: die Redeverben für den Begleitsatz (src/data/redeverben.yaml). */
+  redeverben?: { id: string; er: string; art: string[] }[];
   /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
   plaene: string[];
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */
@@ -65,7 +67,7 @@ const props = defineProps<{
     verbunden?: { art: string; bedeutung?: string[]; teile: string[] };
     relativ?: { an: string; teil: string };
     absurd?: number;
-    extra?: { zeichen?: { art: string; anzahl?: number[]; stil?: string[]; konj?: string[] } };
+    extra?: { zeichen?: { art: string; anzahl?: number[]; stil?: string[]; konj?: string[]; stellung?: string[] } };
     glieder: {
       rolle: string;
       form: string[];

@@ -1,0 +1,106 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Begleitsatz steht in der Mitte
+description: "Wenn der Begleitsatz mitten in der Rede steht, bekommt er zwei Kommas, und die Rede beginnt danach neu."
+competencies: [woertliche-rede-zeichensetzen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Manchmal unterbricht der Begleitsatz die Rede. Dann liegen drei Karten nebeneinander: der erste Teil der Rede,
+          der Begleitsatz und der Rest der Rede. Setze die Zeichen in die Lücken. Du brauchst Anführungszeichen, Kommas
+          und einen Punkt. Eine Lücke kann mehrere Zeichen brauchen. Wähle sie nacheinander.
+      - type: vue-component
+        id: rede-mitte-einstieg
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [".", "!", ",", ":", "„", "“"]
+          plaene: [rede-mitte]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["„", "“,", ",„", ".“"], seed: 1 }
+          rejected:
+            - { answer: ["„", "“,", ",", ".“"], seed: 1 }
+  - type: section
+    id: regel
+    title: Der Begleitsatz ist eingeschoben
+    blocks:
+      - type: text
+        text: |
+          Der Begleitsatz steht hier **zwischen** zwei Teilen der Rede. Er ist ein eingeschobener Satz. Darum steht vor
+          ihm ein Komma und hinter ihm ein Komma. Die Rede wird geschlossen und beginnt danach neu.
+
+          Der zweite Teil der Rede setzt den Satz fort. Darum beginnt er mit einem **kleinen Buchstaben**, außer das erste
+          Wort ist ein Nomen. Der Punkt steht erst am Ende der ganzen Rede, vor dem letzten Anführungszeichen.
+      - type: table
+        caption: Zeichen bei wörtlicher Rede, wenn der Begleitsatz in der Mitte steht
+        header: ["Stelle", "Beispiel", "Zeichen"]
+        rows:
+          - ["nach dem ersten Redeteil", "„Ich werde“, sagt der Igel", "“ und Komma"]
+          - ["nach dem Begleitsatz", "sagt der Igel, „bald kommen.“", "Komma und „"]
+          - ["am Ende", "bald kommen.“", "Punkt der Rede und “"]
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: mitte-richtig
+        text: Welcher Satz ist richtig geschrieben?
+        options:
+          - text: „Ich werde“, sagt der Igel, „bald kommen.“
+            correct: true
+            info: Vor und hinter dem Begleitsatz steht ein Komma. Der zweite Redeteil beginnt klein.
+          - text: „Ich werde“, sagt der Igel „bald kommen.“
+            correct: false
+            info: Hinter dem Begleitsatz fehlt das zweite Komma. Der Begleitsatz ist eingeschoben, also steht er zwischen zwei Kommas.
+          - text: „Ich werde“, sagt der Igel, „Bald kommen.“
+            correct: false
+            info: Der zweite Teil setzt den Satz fort. Das erste Wort beginnt darum klein, wenn es kein Nomen ist.
+          - text: „Ich werde, sagt der Igel, bald kommen.“
+            correct: false
+            info: Der Begleitsatz gehört nicht zur Rede. Die Rede muss davor geschlossen werden und danach neu beginnen.
+        explanation: Der eingeschobene Begleitsatz steht zwischen zwei Kommas, und die Rede wird davor geschlossen und danach geöffnet.
+      - type: single-choice
+        id: mitte-anfang
+        text: Wie beginnt der zweite Teil der Rede in „Ich werde“, sagt der Igel, „bald kommen.“?
+        options:
+          - text: mit einem kleinen Buchstaben, weil der Satz weitergeht
+            correct: true
+            info: Die Rede ist ein einziger Satz, der vom Begleitsatz unterbrochen wird. Ein Satz beginnt nur einmal groß.
+          - text: mit einem großen Buchstaben, weil ein neues Anführungszeichen beginnt
+            correct: false
+            info: Das Anführungszeichen macht keinen neuen Satzanfang. Der Satz ist derselbe.
+        explanation: Der zweite Redeteil gehört zum selben Satz. Darum fängt er klein an, wenn sein erstes Wort kein Nomen ist.
+      - type: vue-component
+        id: rede-gemischt-uebung
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [".", "!", ",", ":", "„", "“"]
+          plaene: [rede-gemischt]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [":„", ".“"], seed: 1 }
+          rejected:
+            - { answer: ["", ".“"], seed: 1 }

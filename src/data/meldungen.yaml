@@ -143,3 +143,49 @@
     text: "Lücke {nr} (am Satzende): Das Zeichen passt nicht zu dem, was der Satz will. Frage: Wo endet der Satz, und was will er?",
   }
 - { id: sz.template, text: "Setze die Satzzeichen in die Lücken des Satzes: {satz}" }
+# E04: Wörtliche Rede (Amtliches Regelwerk § 79 E1). Die Meldungen nennen Frage, Probe oder Regel, nie die Zeichenfolge.
+- {
+    id: sz.rede-anfang.fehlt,
+    text: "Lücke {nr} (vor „{b}“): Hier beginnt jemand zu sprechen. Frage: Spricht jemand? Woran sieht man, wo die Rede beginnt?",
+  }
+- {
+    id: sz.rede-anfang.anders,
+    text: "Lücke {nr} (vor „{b}“): Hier beginnt die Rede. Frage: Welches Zeichen zeigt, dass jemand zu sprechen beginnt?",
+  }
+- {
+    id: sz.rede-doppelpunkt.fehlt,
+    text: "Lücke {nr} (nach „{a}“): Der Begleitsatz steht vor der Rede und kündigt sie an. Probe: Was steht zwischen einem ankündigenden Satz und dem, was angekündigt wird? Und was zeigt den Anfang der Rede?",
+  }
+- {
+    id: sz.rede-doppelpunkt.anders,
+    text: "Lücke {nr} (nach „{a}“): Der Begleitsatz kündigt die Rede an. Frage: Welche Zeichen stehen zwischen Ankündigung und Rede? Es sind mehr als eins.",
+  }
+- {
+    id: sz.rede-schluss-vorn.fehlt,
+    text: "Lücke {nr} (nach „{a}“): Hier endet die Rede und der ganze Satz. Probe: Zu welchem Teil gehört das Satzzeichen, zur Rede oder zum Begleitsatz? Wo wird die Rede geschlossen?",
+  }
+- {
+    id: sz.rede-schluss-vorn.anders,
+    text: "Lücke {nr} (nach „{a}“): Die Rede endet, und der Satz auch. Probe: Das Zeichen der Rede gehört zur Rede. Wo steht es im Verhältnis zum schließenden Anführungszeichen?",
+  }
+- {
+    id: sz.rede-schluss-komma.fehlt,
+    text: "Lücke {nr} (nach „{a}“): Hier endet die Rede, aber der Satz geht mit dem Begleitsatz weiter. Probe: Was trennt Rede und Begleitsatz? Wird die Rede geschlossen?",
+  }
+- {
+    id: sz.rede-schluss-komma.anders,
+    text: "Lücke {nr} (nach „{a}“): Die Rede endet, der Satz nicht. Probe: Ein Satz kann nicht mitten drin einen Punkt haben. Welche Zeichen stehen hier, und in welcher Reihenfolge?",
+  }
+- {
+    id: sz.rede-mitte-komma.fehlt,
+    text: "Lücke {nr} (nach „{a}“): Der Begleitsatz steht mitten in der Rede, und danach spricht jemand weiter. Frage: Was trennt den Begleitsatz von der weitergehenden Rede, und wie beginnt sie wieder?",
+  }
+- {
+    id: sz.rede-mitte-komma.anders,
+    text: "Lücke {nr} (nach „{a}“): Hier geht die Rede weiter. Probe: Der Begleitsatz ist eingeschoben, also gehört etwas vor und etwas nach ihn. Wie beginnt die Rede wieder?",
+  }
+- { id: sz.rede-ende.fehlt, text: "Lücke {nr} (am Satzende): Frage: Wo endet der Satz, und was will er?" }
+- {
+    id: sz.rede-ende.anders,
+    text: "Lücke {nr} (am Satzende): Der Satz endet nach dem Begleitsatz. Frage: Wo endet der Satz, und was will er?",
+  }

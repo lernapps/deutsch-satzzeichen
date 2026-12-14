@@ -9,6 +9,7 @@ import konjunktionen from "../data/konjunktionen.yaml?raw";
 import meldungen from "../data/meldungen.yaml?raw";
 import nomen from "../data/nomen.yaml?raw";
 import praepositionen from "../data/praepositionen.yaml?raw";
+import redeverben from "../data/redeverben.yaml?raw";
 import verben from "../data/verben.yaml?raw";
 import * as K from "./SatzKarten.ts";
 import type { Props } from "./SatzKarten.ts";
@@ -34,6 +35,7 @@ const basis = {
   konjunktionen: parse(konjunktionen),
   bauplaene: parse(bauplaene),
   texte: parse(meldungen),
+  redeverben: parse(redeverben),
 };
 const fertig = (s: string | undefined) => {
   expect(s).toBeTruthy();
@@ -95,4 +97,35 @@ test("Zeichenfolgen aus mehreren Zeichen sind erlaubt und werden verglichen", ()
   const a = solution(task);
   a[a.length - 1] = ".!";
   expect(check(task, a)).toBe(false);
+});
+
+const REDE: [string, RegExp][] = [
+  ["rede-vorn", /^[A-ZÄÖÜ][^„“:]*: „[^„“]+[.!]“$/],
+  ["rede-hinten", /^„[^„“]+“, [a-zäöü][^„“]*\.$/],
+  ["rede-mitte", /^„[^„“]+“, [a-zäöü][^„“]*, „[^„“]+[.!]“$/],
+];
+test.each(REDE)("%s: 1000 Seeds, Zeichen wie im Amtlichen Regelwerk § 79 E1", (plan, muster) => {
+  const d = props([plan]);
+  for (let seed = 1; seed <= 1000; seed++) {
+    const task = generate(seed, d);
+    expect(generate(seed, d)).toEqual(task);
+    expect(check(task, solution(task))).toBe(true);
+    expect(check(task, wrong(task))).toBe(false);
+    const r = reason(task, wrong(task), d);
+    fertig(r);
+    const text = show(solution(task), task, d, "de");
+    const satz = text.replace(/^.*?\. (?=[A-Z„])/, "");
+    expect(satz, text).toMatch(muster);
+    // „!“ statt „.“ gilt auch (Nachdruck, § 68), ein falsches Zeichen nicht
+    const a = solution(task);
+    const i = task.luecken.length - 1;
+    if (plan === "rede-vorn" || plan === "rede-mitte") {
+      const b = [...a];
+      b[i] = b[i]?.replace(".", "!") ?? "";
+      expect(check(task, b)).toBe(true);
+      b[i] = b[i]?.replace("!", "?") ?? "";
+      expect(check(task, b)).toBe(false);
+    }
+    fertig(describe(task, d, "de").task);
+  }
 });

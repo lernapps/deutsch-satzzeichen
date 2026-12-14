@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wörtliche Rede
+summary: Wer spricht, steht im Begleitsatz. Die Zeichen wandern mit dem Begleitsatz mit.
+pages: [begleitsatz-vorn-hinten, begleitsatz-mitte]

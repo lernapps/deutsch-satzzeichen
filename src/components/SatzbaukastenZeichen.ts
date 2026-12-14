@@ -28,6 +28,15 @@ export interface ZeichenPlan {
   stil?: string[];
   /** Verbindung des letzten Gliedes: und, oder, keine. */
   konj?: string[];
+  /** rede: Stellung des Begleitsatzes (vorn, hinten, mitte). */
+  stellung?: string[];
+}
+
+/** Ein Redeverb (src/data/redeverben.yaml): er = dritte Person Singular im Präsens, art = Satzarten der Rede, zu denen es passt. */
+export interface Redeverb {
+  id: string;
+  er: string;
+  art: string[];
 }
 
 export interface ZKarte {
@@ -173,21 +182,123 @@ function reihe(plan: Bauplan, zp: ZeichenPlan, seed: number, lex: Lexikon, plaen
   return { plan: plan.id, karten, luecken: luecken(karten, arten), absurd: satz.absurd || absurd };
 }
 
+/**
+ * Wörtliche Rede (§ 79 E1 des Amtlichen Regelwerks): Eine Rede (ein Satz aus `baue`) und ein Begleitsatz mit Redeverb,
+ * vorn, hinten oder in der Mitte. Zeichen: Anführungszeichen, Doppelpunkt, Komma; der Punkt der Rede entfällt vor dem
+ * Begleitsatz, Frage- und Ausrufezeichen bleiben. Jede Lücke trägt die ganze Zeichenfolge (zum Beispiel `“,`).
+ */
+function rede(
+  plan: Bauplan,
+  zp: ZeichenPlan,
+  seed: number,
+  lex: Lexikon,
+  plaene: Bauplan[],
+  verben: Redeverb[],
+): ZSatz {
+  const satz = baue(plan, seed, lex, plaene);
+  const z = zufall(seed * 4909 + 131);
+  z.zahl();
+  z.zahl();
+  const stellung = z.wahl(zp.stellung ?? ["hinten"]);
+  const teil = satz.teilsaetze[0];
+  if (!teil) throw new Error(`Bauplan ${plan.id}: kein Teilsatz`);
+  const texte = satz.karten.map((_, i) => kartenText(satz, i));
+  const ende = satz.luecken[satz.luecken.length - 1];
+  const endeMuss = ende?.muss || ".";
+  const endeVarianten = endeMuss === "." ? [".", "!"] : [endeMuss, ...(ende?.darf ?? [])];
+  const art = endeMuss === "?" ? "frage" : endeMuss === "!" ? "aufforderung" : "aussage";
+  const passend = verben.filter((v) => v.art.includes(art));
+  if (passend.length === 0) throw new Error(`Bauplan ${plan.id}: kein Redeverb für ${art}`);
+  const verb = z.wahl(passend);
+  const subjektNomen = satz.woerter.filter((w) => w.wortart === "nomen").map((w) => w.lex);
+  const sprecher = z.wahl(
+    lex.nomen.filter((n) => (n.gruppe === "tier" || n.gruppe === "person") && !subjektNomen.includes(n.id)),
+  );
+  const wer = `${artikelForm("bestimmt", "nom", sprecher.genus as Genus, "sg")} ${nomenForm(sprecher, "nom", "sg")}`;
+  const gross = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+  const hinten = `${verb.er} ${wer}`;
+  const vorn = gross(`${wer} ${verb.er}`);
+  const karten: ZKarte[] = [];
+  const arten: { muss: string; darf?: string[]; art: string }[] = [];
+  const mitSchluss = (zeichen: string) => `${zeichen}“`;
+  let echteStellung = stellung;
+  if (stellung === "mitte" && texte.length < 3) echteStellung = "hinten";
+  if (echteStellung === "vorn") {
+    karten.push(
+      { text: vorn, pfosten: false, rolle: "begleit" },
+      { text: texte.join(" "), pfosten: false, rolle: "rede" },
+    );
+    arten.push({ muss: ":„", art: "rede-doppelpunkt" });
+    arten.push({ muss: mitSchluss(endeMuss), darf: endeVarianten.slice(1).map(mitSchluss), art: "rede-schluss-vorn" });
+    return { plan: plan.id, karten, luecken: luecken(karten, arten), absurd: satz.absurd };
+  }
+  if (echteStellung === "hinten") {
+    karten.push(
+      { text: texte.join(" "), pfosten: false, rolle: "rede" },
+      { text: hinten, pfosten: false, rolle: "begleit" },
+    );
+    const komma = (e: string) => (e === "." ? "“," : `${e}“,`);
+    arten.push({ muss: komma(endeMuss), darf: endeVarianten.slice(1).map(komma), art: "rede-schluss-komma" });
+    arten.push({ muss: ".", art: "rede-ende" });
+    const l = luecken(karten, arten);
+    return {
+      plan: plan.id,
+      karten,
+      luecken: [{ nach: -1, muss: "„", darf: [], art: "rede-anfang", a: "", b: karten[0]?.text ?? "" }, ...l],
+      absurd: satz.absurd,
+    };
+  }
+  // mitte: Die Rede wird nach dem ersten oder zweiten Satzglied geteilt.
+  const k = texte.length >= 4 ? 1 + z.ganz(2) : 1 + z.ganz(Math.min(2, texte.length - 1));
+  karten.push(
+    { text: texte.slice(0, k).join(" "), pfosten: false, rolle: "rede" },
+    { text: hinten, pfosten: false, rolle: "begleit" },
+    { text: texte.slice(k).join(" "), pfosten: false, rolle: "rede" },
+  );
+  arten.push({ muss: "“,", art: "rede-schluss-komma" });
+  arten.push({ muss: ",„", art: "rede-mitte-komma" });
+  arten.push({ muss: mitSchluss(endeMuss), darf: endeVarianten.slice(1).map(mitSchluss), art: "rede-schluss-vorn" });
+  const l = luecken(karten, arten);
+  return {
+    plan: plan.id,
+    karten,
+    luecken: [{ nach: -1, muss: "„", darf: [], art: "rede-anfang", a: "", b: karten[0]?.text ?? "" }, ...l],
+    absurd: satz.absurd,
+  };
+}
+
 /** Der Satz mit Lücken für einen Bauplan, der `extra.zeichen` trägt. */
-export function zeichenSatz(plan: Bauplan, seed: number, lex: Lexikon, plaene: Bauplan[] = []): ZSatz {
+export function zeichenSatz(
+  plan: Bauplan,
+  seed: number,
+  lex: Lexikon,
+  plaene: Bauplan[] = [],
+  redeverben: Redeverb[] = [],
+): ZSatz {
   const zp = (plan.extra as { zeichen?: ZeichenPlan } | undefined)?.zeichen;
   if (!zp) throw new Error(`Bauplan ${plan.id} hat kein extra.zeichen`);
   if (zp.art === "reihe" || zp.art === "sondern") return reihe(plan, zp, seed, lex, plaene);
+  if (zp.art === "rede") return rede(plan, zp, seed, lex, plaene, redeverben);
   throw new Error(`Bauplan ${plan.id}: unbekannte Art ${zp.art}`);
 }
 
-/** Der Satz als Text mit den Zeichen einer Antwort (je Lücke eine Zeichenfolge). */
+/**
+ * Der Satz als Text mit den Zeichen einer Antwort (je Lücke eine Zeichenfolge). Ein öffnendes „ steht mit einem
+ * Leerzeichen davor und hängt am nächsten Wort.
+ */
 export function satzMitZeichen(satz: Pick<ZSatz, "karten" | "luecken">, antwort: string[]): string {
-  const start = satz.luecken.findIndex((l) => l.nach === -1);
-  let s = start >= 0 ? (antwort[start] ?? "") : "";
+  const anfang = satz.luecken.findIndex((l) => l.nach === -1);
+  let s = anfang >= 0 ? (antwort[anfang] ?? "") : "";
+  let klebt = s.endsWith("„");
   satz.karten.forEach((k, i) => {
-    const l = satz.luecken.findIndex((x) => x.nach === i);
-    s += (s && !s.endsWith("„") ? " " : "") + k.text + (l >= 0 ? (antwort[l] ?? "") : "");
+    const li = satz.luecken.findIndex((x) => x.nach === i);
+    const g = li >= 0 ? (antwort[li] ?? "") : "";
+    s += (s && !klebt ? " " : "") + k.text;
+    klebt = false;
+    if (g.endsWith("„")) {
+      s += `${g.slice(0, -1)} „`;
+      klebt = true;
+    } else s += g;
   });
   return s.trim();
 }
