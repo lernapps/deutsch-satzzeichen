@@ -91,6 +91,11 @@ blocks:
             correct: false
             info: Ein Punkt steht bei einer Mitteilung. Hier steht ein Fragewort vorn.
         explanation: Das Zeichen folgt der Form des Satzes. Ein Fragewort vorn macht ihn zur Frage.
+      - type: true-false
+        id: zwei-pfosten
+        text: Wenn ein Text nach einem gebeugten Verb ein neues gebeugtes Verb und einen neuen großen Anfangsbuchstaben hat, beginnt dort ein neuer Satz.
+        answer: true
+        explanation: Jeder Satz hat genau einen Pfosten. Ein neuer Pfosten mit einem neuen Satzanfang zeigt, dass davor ein Satz zu Ende ist.
   - type: section
     id: rueckblick
     title: Deine Checkliste wächst

@@ -98,3 +98,19 @@ blocks:
             - { answer: ["", "", ",", "", "", "."], seed: 2 }
           rejected:
             - { answer: ["", "", "", "", "", "."], seed: 2 }
+      - type: true-false
+        id: denn-ohne-komma
+        text: Vor „denn“ zwischen zwei Hauptsätzen steht kein Komma, weil „denn“ wie „und“ verbindet.
+        answer: false
+        explanation: „denn“ gehört nicht zu „und“ und „oder“. Zwischen zwei Hauptsätzen mit „denn“ steht ein Komma.
+      - type: number
+        id: kommas-zaehlen
+        text: Wie viele Kommas müssen in „Der Igel schläft denn die Eule wacht aber der Hase gähnt“ mindestens stehen?
+        answer: 2
+        tolerance: 0
+        mistakes:
+          - answer: 1
+            message: Du hast eines gefunden. Zähle die Hauptsätze. Zwischen je zwei Hauptsätzen mit „denn“ oder „aber“ steht ein Komma.
+          - answer: 0
+            message: Zähle die Pfosten, „schläft“, „wacht“ und „gähnt“. Sind es drei Sätze?
+        explanation: Es sind drei Hauptsätze. Vor „denn“ und vor „aber“ muss je ein Komma stehen.

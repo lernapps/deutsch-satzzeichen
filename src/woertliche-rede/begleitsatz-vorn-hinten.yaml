@@ -118,3 +118,14 @@ blocks:
             - { answer: [":„", ".“"], seed: 1 }
           rejected:
             - { answer: ["", ".“"], seed: 1 }
+      - type: matching
+        id: stellung-zeichen
+        text: Welches Zeichen gehört zu welcher Stellung des Begleitsatzes?
+        pairs:
+          - left: Begleitsatz vorn
+            right: Doppelpunkt vor der Rede
+          - left: Begleitsatz hinten
+            right: Komma nach dem schließenden Anführungszeichen
+        distractors:
+          - Punkt vor dem schließenden Anführungszeichen
+        explanation: Steht der Begleitsatz vorn, kündigt er die Rede mit einem Doppelpunkt an. Steht er hinten, trennt ein Komma ihn von der geschlossenen Rede.

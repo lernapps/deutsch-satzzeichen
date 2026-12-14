@@ -105,3 +105,14 @@ blocks:
             correct: false
             info: Nachdruck oder eine Aufforderung wird hier nicht verlangt.
         explanation: Das Zeichen richtet sich nach dem ganzen Satz. Der Hauptsatz „Der Igel fragt“ teilt etwas mit, darum steht ein Punkt am Ende.
+      - type: matching
+        id: satzart-zeichen
+        text: Welches Zeichen steht am Ende dieser Sätze?
+        pairs:
+          - left: Der Igel kauft einen Apfel
+            right: Punkt
+          - left: Kauft der Igel einen Apfel
+            right: Fragezeichen
+          - left: Kauf einen Apfel, bitte, jetzt gleich
+            right: Ausrufezeichen
+        explanation: Die Satzart bestimmt das Zeichen. Eine Aussage endet mit einem Punkt, eine Frage mit einem Fragezeichen und eine Aufforderung mit Nachdruck mit einem Ausrufezeichen.
