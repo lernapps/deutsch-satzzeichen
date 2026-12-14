@@ -1,0 +1,125 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gleichrangiges trennen
+description: "Die „und“-Probe zeigt, wo in einer Aufzählung ein Komma steht und wo nicht."
+competencies: [komma-aufzaehlung]
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Unten liegt ein Satz als Karten. Die Karte mit dem dicken Rahmen ist der **Pfosten**, das gebeugte Verb.
+          Zwischen den Karten und am Ende liegen Lücken, jede mit einer Nummer. Tippe eine Lücke an. Dann werden die
+          Zeichen darunter anklickbar. Wähle ein Zeichen oder lass die Lücke leer.
+
+          Setz die Kommas und den Punkt, wo du sie für richtig hältst. Danach erklärt die Seite, woran du die Stellen
+          erkennst.
+      - type: vue-component
+        id: aufzaehlung-woerter
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [reihe-wort]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["", "", ",", ",", "", "", "."], seed: 1 }
+          rejected:
+            - { answer: ["", "", "", ",", "", "", "."], seed: 1 }
+  - type: section
+    id: regel
+    title: "Die Probe: Passt „und“ dazwischen?"
+    blocks:
+      - type: text
+        text: |
+          Im Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ beantworten „Äpfel“, „Birnen“ und „Nüsse“ alle die Frage
+          „Was kauft der Igel?“. Sie haben im Satz dieselbe Aufgabe: Sie sind **gleichrangig**. Eine Reihe gleichrangiger
+          Wörter heißt **Aufzählung**.
+
+          Mit der **„und“-Probe** findest du Gleichrangiges: Setze „und“ zwischen zwei Karten. Passt es, sind die Karten
+          gleichrangig. Dann steht dort ein Zaun, ein **Komma**. Das gilt nur, wenn kein „und“ oder „oder“ schon dasteht.
+          Diese beiden Wörter sind **Konjunktionen**: Sie verbinden Wörter oder Sätze. Wo „und“ oder „oder“ verbindet,
+          steht kein Komma davor.
+      - type: figure
+        image: images/reihe-zaun.svg
+        alt: "Der Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ als Karten: Der Igel, kauft, Äpfel, Birnen, und, Nüsse. Ein Komma steht zwischen Äpfel und Birnen. Zwischen kauft und Äpfel steht nichts, weil „und“ dort nicht passt. Vor und nach „und“ steht kein Zeichen. Am Ende steht ein Punkt."
+        caption: Ein Zaun steht nur dort, wo „und“ passt und keine Konjunktion schon verbindet.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: definition
+        term: Aufzählung
+        explanation: Eine Aufzählung reiht gleichrangige Wörter oder Wortgruppen aneinander.
+      - type: definition
+        term: gleichrangig
+        explanation: Gleichrangige Wörter haben im Satz dieselbe Aufgabe. Du kannst „und“ zwischen sie setzen.
+      - type: definition
+        term: Konjunktion
+        explanation: Eine Konjunktion verbindet Wörter, Wortgruppen oder Sätze, zum Beispiel „und“, „oder“, „aber“ oder „weil“.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: |
+          Auch ganze Wortgruppen können gleichrangig sein, zum Beispiel „ein leises Klavier“. Eine Wortgruppe ist eine Karte.
+          Die „und“-Probe gilt für die ganze Karte.
+      - type: vue-component
+        id: aufzaehlung-gruppen
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [reihe-gruppe]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["", "", ",", ",", ",", "."], seed: 1 }
+          rejected:
+            - { answer: ["", "", "", ",", ",", "."], seed: 1 }
+      - type: single-choice
+        id: probe-und
+        text: "Der Hase kauft Brot Milch und Eier. Zwischen welchen Karten gehört ein Komma hin?"
+        options:
+          - text: "Der Hase | kauft"
+            correct: false
+            info: Zwischen „Der Hase“ und „kauft“ passt „und“ nicht. Das sind verschiedene Satzglieder, nicht gleichrangig.
+          - text: "kauft | Brot"
+            correct: false
+            info: „Brot“ ist eines der Dinge, die der Hase kauft. „kauft“ gehört nicht zur Aufzählung.
+          - text: "Brot | Milch"
+            correct: true
+            info: Zwischen „Brot“ und „Milch“ passt „und“. Beide sind gleichrangig, und dort steht kein „und“. Darum trennt sie ein Komma.
+          - text: "Milch | und"
+            correct: false
+            info: Vor „und“ steht kein Komma, weil die Konjunktion „Milch“ und „Eier“ schon verbindet.
+        explanation: Mit der „und“-Probe findest du die Stelle. Dort steht ein Komma, wo „und“ passt, aber nicht schon dasteht.
+      - type: multiple-choice
+        id: komma-zu-viel
+        text: Welche Sätze haben ein Komma zu viel?
+        options:
+          - text: Die Eule sucht, einen Ball, eine Mütze und einen Hut.
+            correct: true
+            info: Das Komma nach „sucht“ trennt das Verb von dem, was die Eule sucht. „und“ passt dort nicht.
+          - text: Die Eule sucht einen Ball, eine Mütze und einen Hut.
+            correct: false
+            info: Dieser Satz ist richtig. Das Komma trennt „einen Ball“ und „eine Mütze“. Vor „und“ steht keins.
+          - text: Die Eule sucht einen Ball, eine Mütze, und einen Hut.
+            correct: true
+            info: Vor „und“ steht kein Komma. „und“ verbindet „eine Mütze“ und „einen Hut“ schon.
+        explanation: Zwischen gleichrangigen Karten steht ein Komma, wenn keine Konjunktion verbindet. Zwischen Verb und Objekt und vor „und“ steht keins.

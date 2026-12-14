@@ -1,0 +1,116 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zwei Hauptsätze
+description: "Zwischen zwei Hauptsätzen steht ein Komma. Vor „und“ und „oder“ darf es stehen, muss aber nicht."
+competencies: [komma-satzreihe-satzgefuege]
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Der Satz besteht aus zwei Hauptsätzen. Setze die Zeichen. Bei manchen Lücken sind zwei Antworten richtig. Die
+          Seite sagt dir danach, bei welchen.
+      - type: vue-component
+        id: satzreihe-einstieg
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [zs-satzreihe]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["", "", "", "", "", "."], seed: 1 }
+            - { answer: ["", "", ",", "", "", "."], seed: 1 }
+          rejected:
+            - { answer: ["", "", "", "", "", ""], seed: 1 }
+  - type: section
+    id: regel
+    title: Wann steht das Komma?
+    blocks:
+      - type: text
+        text: |
+          Eine **Satzreihe** besteht aus zwei oder mehr Hauptsätzen. Die Hauptsätze sind gleichrangig, wie die Glieder
+          einer Aufzählung. Darum gilt hier eine ähnliche Regel wie bei der Aufzählung: Ein Zaun trennt sie, außer „und“ oder „oder“ verbindet sie
+          schon. Für Sätze fragt die Frage 4 deiner Checkliste, für Wörter und Wortgruppen die Frage 3.
+
+          Zwischen Hauptsätzen steht aber auch dann ein Komma, wenn **„aber“** oder **„denn“** sie verbindet. Diese
+          Konjunktionen gehören nicht zu „und“ und „oder“. Vor „und“ und „oder“ zwischen zwei Hauptsätzen darfst du ein
+          Komma setzen, damit man den Satz leichter liest. Du musst es nicht.
+      - type: table
+        caption: Das Komma zwischen zwei Hauptsätzen
+        header: ["Verbindung", "Beispiel", "Komma"]
+        rows:
+          - ["ohne Konjunktion", "Der Igel schläft, die Eule wacht.", "muss stehen"]
+          - ["aber, denn", "Der Igel schläft, denn die Eule wacht.", "muss stehen"]
+          - ["und, oder", "Der Igel schläft(,) und die Eule wacht.", "darf stehen, muss aber nicht"]
+      - type: definition
+        term: Satzreihe
+        explanation: Eine Satzreihe besteht aus zwei oder mehr gleichrangigen Hauptsätzen. Zwischen ihnen steht meist ein Komma.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: reihe-richtig
+        text: Welche Schreibungen sind richtig?
+        options:
+          - text: Der Igel schläft, denn die Eule wacht.
+            correct: true
+            info: Vor „denn“ steht ein Komma. „denn“ gehört nicht zu „und“ und „oder“.
+          - text: Der Igel schläft denn die Eule wacht.
+            correct: false
+            info: Zwischen zwei Hauptsätzen mit „denn“ fehlt das Komma. Zähle die Pfosten, „schläft“ und „wacht“.
+          - text: Der Igel schläft, und die Eule wacht.
+            correct: true
+            info: Zwischen Hauptsätzen darf das Komma vor „und“ stehen.
+          - text: Der Igel schläft und die Eule wacht.
+            correct: true
+            info: Das Komma vor „und“ ist zwischen Hauptsätzen freiwillig. Beide Schreibungen sind richtig.
+        explanation: Vor „und“ und „oder“ zwischen Hauptsätzen darf das Komma stehen, muss aber nicht. Vor „denn“ und „aber“ muss es stehen.
+      - type: vue-component
+        id: satzreihe-uebung
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [zs-satzreihe]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["", "", ",", "", "", "."], seed: 2 }
+          rejected:
+            - { answer: ["", "", "", "", "", "."], seed: 2 }
+      - type: true-false
+        id: denn-ohne-komma
+        text: Vor „denn“ zwischen zwei Hauptsätzen steht kein Komma, weil „denn“ wie „und“ verbindet.
+        answer: false
+        explanation: „denn“ gehört nicht zu „und“ und „oder“. Zwischen zwei Hauptsätzen mit „denn“ steht ein Komma.
+      - type: number
+        id: kommas-zaehlen
+        text: Wie viele Kommas müssen in „Der Igel schläft denn die Eule wacht aber der Hase gähnt“ mindestens stehen?
+        answer: 2
+        tolerance: 0
+        mistakes:
+          - answer: 1
+            message: Du hast eines gefunden. Zähle die Hauptsätze. Zwischen je zwei Hauptsätzen mit „denn“ oder „aber“ steht ein Komma.
+          - answer: 0
+            message: Zähle die Pfosten, „schläft“, „wacht“ und „gähnt“. Sind es drei Sätze?
+        explanation: Es sind drei Hauptsätze. Vor „denn“ und vor „aber“ muss je ein Komma stehen.

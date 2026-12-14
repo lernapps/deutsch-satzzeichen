@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Wiederholung der Satzarten: Aussage, Frage und Aufforderung erkennst du am gebeugten Verb."
+recap: deutsch/satzarten
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? **Ich kann Aussage-, Frage- und Aufforderungssätze unterscheiden.** Das ist der Baustein
+      „Satzarten“ der Lernlandkarte. Hier die kurze Wiederholung.
+
+      Du erkennst die Satzart am **Pfosten**, dem gebeugten Verb, und am ersten Wort des Satzes.
+  - type: table
+    caption: Satzarten und woran du sie erkennst
+    header: ["Satzart", "Beispiel", "Woran du sie erkennst"]
+    rows:
+      - ["Aussage", "Der Igel kauft einen Apfel.", "Der Pfosten steht an zweiter Stelle."]
+      - [
+          "Entscheidungsfrage",
+          "Kauft der Igel einen Apfel?",
+          "Der Pfosten steht vorn. Die Antwort ist „ja“ oder „nein“.",
+        ]
+      - ["Ergänzungsfrage", "Was kauft der Igel?", "Ein Fragewort steht vorn, der Pfosten an zweiter Stelle."]
+      - ["Aufforderung", "Kauf einen Apfel!", "Der Pfosten steht vorn, in der Befehlsform. Das Subjekt fehlt."]
+  - type: self-test
+    question: Welche Satzart ist „Wem schenkt der Pinguin den Wollschal“?
+    options:
+      - text: Ergänzungsfrage
+        correct: true
+        info: „Wem“ ist ein Fragewort und steht vorn. Das gebeugte Verb „schenkt“ steht an zweiter Stelle.
+      - text: Aussage
+        correct: false
+        info: Eine Aussage hat kein Fragewort vorn.
+      - text: Aufforderung
+        correct: false
+        info: Eine Aufforderung beginnt mit der Befehlsform, zum Beispiel „Schenk“.

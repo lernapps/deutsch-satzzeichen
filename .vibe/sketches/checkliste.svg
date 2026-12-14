@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240" role="img" aria-label="Skizze: Checkliste">
+<rect width="640" height="240" fill="#fff" stroke="#999"/>
+<g font-family="sans-serif" font-size="15">
+<text x="16" y="26" font-weight="bold">Komma-Checkliste</text>
+<text x="16" y="52">1. Wo endet der Satz, und was will er?</text>
+<text x="16" y="76">2. Spricht jemand? Wo steht der Begleitsatz?</text>
+<rect x="8" y="86" width="620" height="30" fill="none" stroke="#000" stroke-width="3"/><text x="16" y="106">3. Steht Gleichrangiges nebeneinander, ohne „und“ oder „oder“?  [neu]</text>
+<text x="16" y="146">Text: Satz 1 … Satz 2 … Satz 3 …   (prüfen: je Frage „erfüllt“ / „nicht erfüllt“ + Stelle)</text>
+<rect x="16" y="160" width="90" height="28" fill="#fff" stroke="#000"/><text x="26" y="179">erfüllt</text>
+<rect x="112" y="160" width="120" height="28" fill="#fff" stroke="#000"/><text x="122" y="179">nicht erfüllt</text>
+<text x="250" y="179">Stelle: Satz 3</text></g>
+</svg>

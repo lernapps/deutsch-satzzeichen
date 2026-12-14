@@ -1,0 +1,115 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wo endet ein Satz?
+description: "In einem Text ohne Satzzeichen findest du die Satzenden am Pfosten und am großen Anfangsbuchstaben."
+competencies: [satzschlusszeichen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Hier liegen mehrere Sätze hintereinander, ohne ein einziges Zeichen. Nach jeder Karte liegt eine Lücke. Setze am
+          Ende jedes Satzes das richtige Zeichen. Nur dort steht eines. Lass die anderen Lücken leer.
+      - type: vue-component
+        id: text-trennen
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [".", "?", "!"]
+          plaene: [satzende-text]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["", "!", "", "", "."], seed: 1 }
+          rejected:
+            - { answer: [",", "!", "", "", "."], seed: 1 }
+  - type: section
+    id: regel
+    title: Den Satz am Pfosten finden
+    blocks:
+      - type: text
+        text: |
+          Jeder Satz hat genau einen **Pfosten**, ein gebeugtes Verb. Wenn nach einer Karte ein neuer Pfosten kommt und ein
+          neuer Satz mit einem Großbuchstaben beginnt, ist davor ein Satz zu Ende. Die Probe ist die Umstellprobe: Was beim
+          Umstellen zusammenbleibt, gehört zu einem Satz.
+
+          Das Zeichen richtet sich nach der Satzart des Satzes davor. Manchmal ist die Entscheidung nicht leicht:
+      - type: table
+        caption: Grenzfälle am Satzende
+        header: ["Satz", "Zeichen", "Grund"]
+        rows:
+          - [
+              "Komm bitte morgen",
+              "Punkt oder Ausrufezeichen",
+              "Eine Aufforderung darf mit Punkt enden, wenn sie nicht besonders drängt.",
+            ]
+          - [
+              "Wer will schon Hausaufgaben",
+              "Fragezeichen",
+              "Es ist eine Frage in der Form, auch wenn niemand eine Antwort erwartet.",
+            ]
+          - [
+              "Der Igel fragt, ob es regnet",
+              "Punkt",
+              "Der Satz teilt etwas mit. Die Frage steckt nur in dem Teil nach dem Komma.",
+            ]
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: grenzfall-aufforderung
+        text: „Bring bitte den Ball mit“ ist eine ruhige Aufforderung. Welche Zeichen am Ende sind richtig?
+        options:
+          - text: Nur das Ausrufezeichen
+            correct: false
+            info: Das Ausrufezeichen ist möglich. Es gibt Nachdruck. Aber auch der Punkt ist richtig, wenn die Aufforderung ruhig gemeint ist.
+          - text: Ausrufezeichen oder Punkt
+            correct: true
+            info: Das Ausrufezeichen gibt Nachdruck. Ohne besonderen Nachdruck steht bei einer Aufforderung der Punkt.
+          - text: Fragezeichen
+            correct: false
+            info: Der Satz will nichts wissen. Er verlangt etwas.
+        explanation: Bei einer Aufforderung entscheidet der Nachdruck, ob ein Ausrufezeichen oder ein Punkt steht.
+      - type: single-choice
+        id: grenzfall-frage
+        text: Welches Zeichen steht hinter „Kommst du morgen“?
+        options:
+          - text: Fragezeichen
+            correct: true
+            info: "Die Form ist eine Frage: ein Fragewort vorn, der Pfosten an zweiter Stelle. Auch wenn niemand antwortet, steht ein Fragezeichen."
+          - text: Punkt
+            correct: false
+            info: Ein Punkt steht bei einer Mitteilung. Hier steht der Pfosten vorn, der Satz will etwas wissen.
+        explanation: Das Zeichen folgt der Form des Satzes. Ein Pfosten vorn macht ihn zur Frage.
+      - type: true-false
+        id: zwei-pfosten
+        text: Wenn ein Text nach einem gebeugten Verb ein neues gebeugtes Verb und einen neuen großen Anfangsbuchstaben hat, beginnt dort ein neuer Satz.
+        answer: true
+        explanation: Jeder Satz hat genau einen Pfosten. Ein neuer Pfosten mit einem neuen Satzanfang zeigt, dass davor ein Satz zu Ende ist.
+  - type: section
+    id: rueckblick
+    title: Deine Checkliste wächst
+    blocks:
+      - type: text
+        text: |
+          Die Frage dieses Kapitels kommt in deine Satzzeichen-Checkliste. Sie wächst mit jedem Kapitel. Die neue Frage steht unten
+          mit einem Etikett.
+      - type: vue-component
+        id: checkliste-anzeige-1
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 1
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: |
+          Die Satzzeichen-Checkliste hat eine Frage. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was der Satz will? Sie ist neu.

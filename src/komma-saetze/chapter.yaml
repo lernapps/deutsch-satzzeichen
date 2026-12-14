@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Komma zwischen Sätzen
+summary: Zwei Pfosten, zwei Sätze, ein Zaun. Du zählst die gebeugten Verben und findest so, wo ein neuer Satz beginnt.
+pages: [satzreihe-wiederholen, pfosten-zaehlen, satzreihe, satzgefuege, text-pruefen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /komma-saetze/pfosten-zaehlen/#pfosten-zaehlen-eins
+        - /komma-saetze/pfosten-zaehlen/#pfosten-zaehlen-zwei
+        - /komma-saetze/pfosten-zaehlen/#pfosten-und
+    - exercises:
+        - /komma-saetze/satzreihe/#satzreihe-uebung
+        - /komma-saetze/satzreihe/#satzreihe-uebung
+        - /komma-saetze/satzreihe/#reihe-richtig
+    - exercises:
+        - /komma-saetze/satzgefuege/#gefuege-uebung
+        - /komma-saetze/satzgefuege/#gefuege-uebung
+        - /komma-saetze/satzgefuege/#mitte-gefuege
+    - exercises:
+        - /komma-saetze/text-pruefen/#fehler-text
+        - /komma-saetze/text-pruefen/#fehler-text
+        - /komma-saetze/text-pruefen/#checkliste-text

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220" role="img" aria-label="Skizze: Karten mit Lücken">
+<rect width="640" height="220" fill="#fff" stroke="#999"/>
+<text x="16" y="28" font-family="sans-serif" font-size="16">Setz die Zäune. Wähle eine Lücke, dann ein Zeichen.</text>
+<g font-family="sans-serif" font-size="16">
+<rect x="16" y="50" width="130" height="40" rx="6" fill="#eef" stroke="#336"/><text x="28" y="76">Im Rucksack</text>
+<rect x="150" y="50" width="26" height="40" fill="#fff" stroke="#336" stroke-dasharray="4"/><text x="157" y="76">_</text>
+<rect x="180" y="50" width="70" height="40" rx="6" fill="#fff" stroke="#000" stroke-width="3"/><text x="190" y="76" font-weight="bold">liegen</text>
+<rect x="254" y="50" width="130" height="40" rx="6" fill="#eef" stroke="#336"/><text x="266" y="76">ein Toaster</text>
+<rect x="388" y="50" width="26" height="40" fill="#fff" stroke="#336" stroke-dasharray="4"/><text x="396" y="76">,</text>
+<rect x="418" y="50" width="130" height="40" rx="6" fill="#eef" stroke="#336"/><text x="430" y="76">drei Stiefel</text>
+<rect x="552" y="50" width="26" height="40" fill="#fff" stroke="#336" stroke-dasharray="4"/><text x="559" y="76">_</text>
+</g>
+<g font-family="sans-serif" font-size="14"><text x="16" y="120">Zeichen:</text>
+<rect x="80" y="104" width="36" height="24" fill="#fff" stroke="#000"/><text x="94" y="121">.</text>
+<rect x="122" y="104" width="36" height="24" fill="#fff" stroke="#000"/><text x="136" y="121">?</text>
+<rect x="164" y="104" width="36" height="24" fill="#fff" stroke="#000"/><text x="178" y="121">!</text>
+<rect x="206" y="104" width="36" height="24" fill="#fff" stroke="#000"/><text x="220" y="121">,</text>
+<rect x="248" y="104" width="36" height="24" fill="#fff" stroke="#000"/><text x="262" y="121">:</text>
+<rect x="290" y="104" width="36" height="24" fill="#fff" stroke="#000"/><text x="298" y="121">„</text>
+<rect x="332" y="104" width="36" height="24" fill="#fff" stroke="#000"/><text x="340" y="121">“</text>
+<rect x="374" y="104" width="70" height="24" fill="#fff" stroke="#000"/><text x="384" y="121">leer</text>
+<text x="16" y="170">Prüfen, Rückmeldung und „Lösung zeigen“ zeichnet die Runtime.</text>
+<text x="16" y="194">Nach Prüfen: „Zwischen ‚Toaster‘ und ‚drei‘ steht ein Komma: Gleichrangiges ohne ‚und‘.“</text></g>
+</svg>

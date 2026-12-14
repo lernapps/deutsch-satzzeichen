@@ -1,0 +1,22 @@
+# Die Satzzeichen-Checkliste (K-02, E04): eine Frage pro Kapitel. Felder: id, nr (Nummer in der Liste), kapitel (ab diesem
+# Kapitel gilt die Frage), text (Ja-Nein-Frage), hinweis (woran man den Mangel erkennt).
+- id: satzende
+  nr: 1
+  kapitel: 1
+  text: Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was der Satz will?
+  hinweis: Eine Frage endet mit einem Fragezeichen, eine Aussage mit einem Punkt, eine Aufforderung mit einem Ausrufezeichen oder Punkt.
+- id: rede
+  nr: 2
+  kapitel: 2
+  text: Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz?
+  hinweis: Die Rede steht zwischen „ und “. Vorn steht ein Doppelpunkt, hinten ein Komma nach dem schließenden Anführungszeichen, und der Punkt der Rede fällt vor dem Begleitsatz weg.
+- id: aufzaehlung
+  nr: 3
+  kapitel: 3
+  text: Steht Gleichrangiges nebeneinander (Wörter oder Wortgruppen)? Dann trennt ein Komma es, außer „und“ oder „oder“ verbindet es schon.
+  hinweis: Mit der „und“-Probe findest du Gleichrangiges. Zwischen Wörtern und Wortgruppen steht vor „und“ und „oder“ kein Komma. Zwischen zwei Hauptsätzen darf eines stehen.
+- id: satz
+  nr: 4
+  kapitel: 4
+  text: Wie viele gebeugte Verben mit eigenem Subjekt hat der Satz, und trennt ein Komma die Sätze?
+  hinweis: Hat ein Teil ein eigenes Subjekt und einen eigenen Pfosten, ist er ein eigener Satz. Zwischen Hauptsätzen ohne „und“ oder „oder“ und um jeden Nebensatz steht ein Komma.
