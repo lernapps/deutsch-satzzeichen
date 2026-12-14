@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Einen ganzen Text prüfen
-description: "Mit allen vier Fragen der Komma-Checkliste prüfst du einen Text."
+description: "Mit allen vier Fragen der Satzzeichen-Checkliste prüfst du einen Text."
 competencies: [komma-satzreihe-satzgefuege]
 blocks:
   - type: section
@@ -69,7 +69,7 @@ blocks:
           fragen: { data: checkfragen }
           texte: { data: meldungen }
         nojs: |
-          Die Komma-Checkliste hat vier Fragen. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was
+          Die Satzzeichen-Checkliste hat vier Fragen. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was
           der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den
           Begleitsatz? 3. Steht Gleichrangiges nebeneinander? Dann trennt ein Komma es, außer „und“ oder „oder“ verbindet es
           schon. 4. Wie viele gebeugte Verben mit eigenem Subjekt hat der Satz, und trennt ein Komma die Sätze? Die vierte Frage ist neu.

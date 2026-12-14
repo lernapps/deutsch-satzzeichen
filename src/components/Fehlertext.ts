@@ -10,7 +10,7 @@ export interface Props extends Daten {
   quelle: string;
   /** Wie viele Sätze der Text hat (3 bis 5). */
   saetze?: number | undefined;
-  /** Die Fragen der Komma-Checkliste (src/data/checkfragen.yaml) und ihre Mängel (src/data/checkmaengel.yaml). */
+  /** Die Fragen der Satzzeichen-Checkliste (src/data/checkfragen.yaml) und ihre Mängel (src/data/checkmaengel.yaml). */
   fragen: Frage[];
   maengel: MangelArt[];
   /** Es werden nur Mängel zu Fragen bis zu diesem Kapitel gebaut. */

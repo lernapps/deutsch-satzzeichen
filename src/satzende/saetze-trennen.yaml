@@ -102,7 +102,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die Frage dieses Kapitels kommt in deine Komma-Checkliste. Sie wächst mit jedem Kapitel. Die neue Frage steht unten
+          Die Frage dieses Kapitels kommt in deine Satzzeichen-Checkliste. Sie wächst mit jedem Kapitel. Die neue Frage steht unten
           mit einem Etikett.
       - type: vue-component
         id: checkliste-anzeige-1
@@ -112,4 +112,4 @@ blocks:
           fragen: { data: checkfragen }
           texte: { data: meldungen }
         nojs: |
-          Die Komma-Checkliste hat eine Frage. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was der Satz will? Sie ist neu.
+          Die Satzzeichen-Checkliste hat eine Frage. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was der Satz will? Sie ist neu.

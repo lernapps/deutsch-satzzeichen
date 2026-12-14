@@ -33,7 +33,7 @@ Bauplan-Dateien: `src/data/bauplaene.yaml` (ab Zeile „E04“ die Baupläne die
 
 ## Terminology
 
-Begriffe: Zaun (Satzzeichen zwischen oder nach Karten), Pfosten (gebeugtes Verb), Karte (Satzglied), Komma-Checkliste (vier Fragen). Fachwörter nach KMK: Hauptsatz, Nebensatz, Satzreihe, Satzgefüge, Konjunktion, Aufzählung, wörtliche Rede, Begleitsatz (Redebegleitsatz). Anrede: „du“. Einfache Sprache. Anführungszeichen immer „ “. Glossar: Zaun, Pfosten, Karte, Satzreihe, Satzgefüge, Aufzählung, wörtliche Rede, Begleitsatz, Konjunktion. Kein „✓“ zur Markierung einer Auswahl, sondern Rahmen oder „➜“; `reason` verrät die Lösung nie, es nennt Regel, Probe oder Frage.
+Begriffe: Zaun (Satzzeichen zwischen oder nach Karten), Pfosten (gebeugtes Verb), Karte (Satzglied), Satzzeichen-Checkliste (vier Fragen). Fachwörter nach KMK: Hauptsatz, Nebensatz, Satzreihe, Satzgefüge, Konjunktion, Aufzählung, wörtliche Rede, Begleitsatz (Redebegleitsatz). Anrede: „du“. Einfache Sprache. Anführungszeichen immer „ “. Glossar: Zaun, Pfosten, Karte, Satzreihe, Satzgefüge, Aufzählung, wörtliche Rede, Begleitsatz, Konjunktion. Kein „✓“ zur Markierung einer Auswahl, sondern Rahmen oder „➜“; `reason` verrät die Lösung nie, es nennt Regel, Probe oder Frage.
 
 ## Exercise patterns
 
@@ -56,7 +56,7 @@ Amtliches Regelwerk des Rats für deutsche Rechtschreibung (2024): https://www.r
 1. Kompetenz auf der Karte lesen (`https://lernapps.net/apps/map/deutsch.json`), Kapitel in `src/app.yaml` (`chapters`) und Seiten in `chapter.yaml` eintragen.
 2. Bauplan für die Sätze in `src/data/bauplaene.yaml` ergänzen (am Ende, mit Kommentar „E04“) und in `extra.zeichen` die Art nennen. Eine neue Art (Lückenregel) kommt in `src/components/SatzbaukastenZeichen.ts` hinzu (Funktion in `zeichenSatz` verteilen), die Meldungen dazu in `src/data/meldungen.yaml` (`sz.<Art>.fehlt`, `.zuviel`, `.anders`).
 3. Test ergänzen: `SatzKartenZeichen.test.ts` baut jeden Bauplan mit 1000 Seeds; die Lösung muss bestehen, `wrong` nicht, jede Meldung ein fertiger Text.
-4. Frage der Komma-Checkliste in `src/data/checkfragen.yaml` (Feld `kapitel` steigt um eins) und Mängel in `src/data/checkmaengel.yaml`; `Checkliste` und `Fehlertext` nehmen sie ohne Änderung.
+4. Frage der Satzzeichen-Checkliste in `src/data/checkfragen.yaml` (Feld `kapitel` steigt um eins) und Mängel in `src/data/checkmaengel.yaml`; `Checkliste` und `Fehlertext` nehmen sie ohne Änderung.
 5. Seite nach dem Muster von `src/aufzaehlung/gleichrangig.yaml`: `einstieg` mit Aufgabe, `regel`, `uebung`. `examples` (accepted, rejected) je Komponente mit `seed`: die Lösung und die falsche Antwort des Generators für diesen Seed (am einfachsten über einen kurzen Test, der `solution` und `wrong` ausgibt).
 6. 1 bis 3 ihrer Übungen in `selfAssessment` des Kapitels aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (Komponenten doppelt listen).
 7. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit.

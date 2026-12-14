@@ -5,7 +5,7 @@
 // Aufgabe: die Karten des Satzes mit einer Lücke nach jeder Karte (bei wörtlicher Rede auch vor der ersten). Antwort:
 // je Lücke eine Zeichenfolge aus . ? ! , : „ “ oder leer. check vergleicht mit den Lücken des gebauten Satzes: Was
 // stehen muss, muss stehen; wo ein Zeichen freiwillig ist, gelten beide Antworten.
-// reason nennt die Lücke und die Frage der Komma-Checkliste, nie die Lösung (Regel des Epics).
+// reason nennt die Lücke und die Frage der Satzzeichen-Checkliste, nie die Lösung (Regel des Epics).
 import type { Props } from "./SatzKartenKern.ts";
 import { t, wahlFuer } from "./SatzKartenKern.ts";
 import { lexikon } from "./Wortarten.ts";

@@ -268,10 +268,10 @@
 - { id: chk.hinweis, text: Woran erkenne ich das? }
 - { id: chk.stelle.zeigen, text: "Wähle den Satz:" }
 - { id: chk.stelle.text, text: "Stelle: Satz {satz}" }
-- { id: chk.liste, text: Komma-Checkliste }
+- { id: chk.liste, text: Satzzeichen-Checkliste }
 - { id: chk.saetze, text: Der Text }
 - { id: chk.satz, text: "Satz {satz}" }
-- { id: chk.template, text: "Prüfe den Text mit der Komma-Checkliste: {Text}" }
+- { id: chk.template, text: "Prüfe den Text mit der Satzzeichen-Checkliste: {Text}" }
 # ---------- E04: Fehlertext (Kopie aus lernapps/deutsch-zeitformen, Texte für die Quelle zeichen). Platzhalter: {satz}, {wort}, {antwort}, {anzahl}, {richtig}
 - {
     id: fehlertext.auftrag.zeichen,

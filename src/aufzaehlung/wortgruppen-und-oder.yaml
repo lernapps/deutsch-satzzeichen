@@ -102,7 +102,7 @@ blocks:
           fragen: { data: checkfragen }
           texte: { data: meldungen }
         nojs: |
-          Die Komma-Checkliste hat drei Fragen. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was
+          Die Satzzeichen-Checkliste hat drei Fragen. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was
           der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den
           Begleitsatz? 3. Steht Gleichrangiges nebeneinander? Dann trennt ein Komma es, außer „und“ oder „oder“ verbindet es
           schon. Die dritte Frage ist neu.

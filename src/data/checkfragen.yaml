@@ -1,4 +1,4 @@
-# Die Komma-Checkliste (K-02, E04): eine Frage pro Kapitel. Felder: id, nr (Nummer in der Liste), kapitel (ab diesem
+# Die Satzzeichen-Checkliste (K-02, E04): eine Frage pro Kapitel. Felder: id, nr (Nummer in der Liste), kapitel (ab diesem
 # Kapitel gilt die Frage), text (Ja-Nein-Frage), hinweis (woran man den Mangel erkennt).
 - id: satzende
   nr: 1

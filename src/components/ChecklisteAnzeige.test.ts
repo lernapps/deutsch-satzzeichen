@@ -1,4 +1,4 @@
-// Test der Anzeige der Komma-Checkliste: Die Fragen wachsen Kapitel für Kapitel, jede hat Text und Hinweis, und die
+// Test der Anzeige der Satzzeichen-Checkliste: Die Fragen wachsen Kapitel für Kapitel, jede hat Text und Hinweis, und die
 // Texte der Anzeige stehen in den Meldungen. Die Anzeige hat keine eigene Logik; sie zeigt die Fragen bis zum Kapitel.
 import { expect, test } from "vite-plus/test";
 import { parse } from "yaml";
