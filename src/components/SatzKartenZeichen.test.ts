@@ -14,6 +14,7 @@ import verben from "../data/verben.yaml?raw";
 import * as K from "./SatzKarten.ts";
 import type { Props } from "./SatzKarten.ts";
 import type { Aufgabe } from "./SatzKartenZeichen.ts";
+import { satzMitZeichen } from "./SatzbaukastenZeichen.ts";
 
 // Der Verteiler ist für die Kernmodi typisiert; der Modus zeichen läuft durch dieselben Funktionen.
 const generate = (seed: number, d: Props) => K.generate(seed, d) as unknown as Aufgabe;
@@ -128,4 +129,50 @@ test.each(REDE)("%s: 1000 Seeds, Zeichen wie im Amtlichen Regelwerk § 79 E1", (
     }
     fertig(describe(task, d, "de").task);
   }
+});
+
+const ENDE = ["satzende-leicht", "satzende", "satzende-text"];
+test.each(ENDE.map((p) => [p] as const))("%s: 1000 Seeds, Satzschlusszeichen nach der Satzart", (plan) => {
+  const d = props([plan]);
+  const zeichen = new Set<string>();
+  for (let seed = 1; seed <= 1000; seed++) {
+    const task = generate(seed, d);
+    expect(generate(seed, d)).toEqual(task);
+    if (plan !== "satzende-text") expect(task.luecken.length).toBe(1);
+    expect(check(task, solution(task))).toBe(true);
+    expect(check(task, wrong(task))).toBe(false);
+    fertig(reason(task, wrong(task), d));
+    for (const l of task.luecken) {
+      zeichen.add(l.muss);
+      // Ein Fragewort oder eine Verb-erst-Stellung zeigt die Frage, eine Befehlsform die Aufforderung.
+      if (l.art === "ende-aussage") expect(l.muss).toBe(".");
+      if (l.art.includes("frage")) expect(l.muss).toBe("?");
+      if (l.art === "ende-aufforderung") {
+        expect(l.muss).toBe("!");
+        expect(l.darf).toContain(".");
+      }
+    }
+    fertig(describe(task, d, "de").task);
+    // Der Satz endet nur mit dem Zeichen der Lösung.
+    const text = show(solution(task), task, d, "de");
+    expect(text).toMatch(/[.!?]$/);
+  }
+  expect(zeichen.has(".")).toBe(true);
+});
+
+test("rede-arten: Frage- und Ausrufezeichen bleiben in der Rede, der Punkt entfällt vor dem Begleitsatz", () => {
+  const d = props(["rede-arten"]);
+  const gesehen = new Set<string>();
+  for (let seed = 1; seed <= 1000; seed++) {
+    const task = generate(seed, d);
+    expect(check(task, solution(task))).toBe(true);
+    expect(check(task, wrong(task))).toBe(false);
+    const text = satzMitZeichen(task, solution(task));
+    expect(text, text).not.toMatch(/\.“, /);
+    if (/\?“/.test(text)) gesehen.add("frage");
+    if (/!“/.test(text)) gesehen.add("ausruf");
+    // vorn: Doppelpunkt vor der Rede; hinten: Komma nach der Rede
+    if (text.startsWith("„") && /“, /.test(text)) gesehen.add("komma");
+  }
+  expect([...gesehen].sort()).toEqual(["ausruf", "frage", "komma"]);
 });

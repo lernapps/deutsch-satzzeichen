@@ -30,6 +30,7 @@ const props = defineProps<{
     id: string;
     inf: string;
     du?: string;
+    imperativ?: string;
     er?: string;
     praesens?: string[];
     valenz: string[];
@@ -67,7 +68,16 @@ const props = defineProps<{
     verbunden?: { art: string; bedeutung?: string[]; teile: string[] };
     relativ?: { an: string; teil: string };
     absurd?: number;
-    extra?: { zeichen?: { art: string; anzahl?: number[]; stil?: string[]; konj?: string[]; stellung?: string[] } };
+    extra?: {
+      zeichen?: {
+        art: string;
+        anzahl?: number[];
+        stil?: string[];
+        konj?: string[];
+        stellung?: string[];
+        satzart?: string[];
+      };
+    };
     glieder: {
       rolle: string;
       form: string[];

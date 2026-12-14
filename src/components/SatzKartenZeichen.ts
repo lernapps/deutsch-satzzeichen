@@ -70,14 +70,23 @@ export function wrong(task: Aufgabe): Antwort {
     return a;
   }
   const leer = task.luecken.findIndex((l) => l.muss === "" && !l.darf.includes(","));
-  if (leer >= 0) a[leer] = ",";
+  if (leer >= 0) {
+    a[leer] = ",";
+    return a;
+  }
+  // Nur Lücken mit freiwilligem Zeichen: ein Zeichen, das nirgends passt.
+  const l0 = task.luecken[0] as ZLuecke;
+  a[0] = [l0.muss, ...l0.darf].includes("?") ? ";" : "?";
   return a;
 }
 
 function meldung(d: Props, l: ZLuecke, antwort: string, nr: number, m: number): string {
   const fall = l.muss !== "" && antwort === "" ? "fehlt" : l.muss === "" && antwort !== "" ? "zuviel" : "anders";
-  const id = `sz.${l.art}.${fall}`;
-  const vorlage = d.texte.some((x) => x.id === id) ? id : `sz.${l.art}.anders`;
+  const gruppe = l.art.split("-")[0] ?? l.art;
+  const vorlage =
+    [`sz.${l.art}.${fall}`, `sz.${l.art}.anders`, `sz.${gruppe}.${fall}`, `sz.${gruppe}.anders`].find((id) =>
+      d.texte.some((x) => x.id === id),
+    ) ?? `sz.${l.art}.anders`;
   return t(d, vorlage, { nr: String(nr), m: String(m), a: l.a, b: l.b });
 }
 

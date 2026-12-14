@@ -1,4 +1,4 @@
-# Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit 516b450, src/data/konjunktionen.yaml. Ergänzungen dieser App (E02) sind markiert.
+# Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit ba3b727, src/data/konjunktionen.yaml. Ergänzungen dieser App (E02) sind markiert.
 # Konjunktionen des Satzbaukastens (K-15). Felder: id, wort, art (nebenordnend, unterordnend), bedeutung (reihe,
 # alternative, gegensatz, grund, bedingung, zeit, inhalt), meiden (true: der Generator nimmt sie nicht, weil sie im
 # Präsens oder ohne Verneinung nicht passt), braucht (dass, ob: nur nach einem Verb wie „glauben“ oder „fragen“).

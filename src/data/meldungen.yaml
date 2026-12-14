@@ -137,10 +137,13 @@
     text: "Lücke {nr} (vor „{b}“): „{b}“ drückt einen Gegensatz aus. Anders als „und“ und „oder“ steht es nicht allein für eine Reihe. Prüfe: Steht Gleichrangiges nebeneinander, ohne „und“ oder „oder“?",
   }
 - { id: sz.sondern.anders, text: "Lücke {nr} (vor „{b}“): Dieses Zeichen passt hier nicht. Denk an den Gegensatz." }
-- { id: sz.ende.fehlt, text: "Lücke {nr} (am Satzende): Frage: Wo endet der Satz, und was will er?" }
+- {
+    id: sz.ende.fehlt,
+    text: "Lücke {nr} (nach „{a}“): Hier könnte ein Satz enden. Probe: Hat der Satz sein gebeugtes Verb schon, und beginnt danach ein neuer Satz mit einem Großbuchstaben? Frage: Will der Satz etwas mitteilen, etwas wissen oder etwas verlangen?",
+  }
 - {
     id: sz.ende.anders,
-    text: "Lücke {nr} (am Satzende): Das Zeichen passt nicht zu dem, was der Satz will. Frage: Wo endet der Satz, und was will er?",
+    text: "Lücke {nr} (am Satzende): Das Zeichen passt nicht zu dem, was der Satz will. Frage: Will er etwas mitteilen, etwas wissen oder etwas verlangen? Schau auf das gebeugte Verb und auf das erste Wort.",
   }
 - { id: sz.template, text: "Setze die Satzzeichen in die Lücken des Satzes: {satz}" }
 # E04: Wörtliche Rede (Amtliches Regelwerk § 79 E1). Die Meldungen nennen Frage, Probe oder Regel, nie die Zeichenfolge.
@@ -188,4 +191,12 @@
 - {
     id: sz.rede-ende.anders,
     text: "Lücke {nr} (am Satzende): Der Satz endet nach dem Begleitsatz. Frage: Wo endet der Satz, und was will er?",
+  }
+- {
+    id: sz.satzmitte.zuviel,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Hier geht der Satz weiter. Probe: Jeder Satz hat genau einen Pfosten, ein gebeugtes Verb. Beginnt nach „{a}“ schon ein neuer Satz?",
+  }
+- {
+    id: sz.satzmitte.anders,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Hier geht der Satz weiter. Probe: Jeder Satz hat genau einen Pfosten, ein gebeugtes Verb. Beginnt nach „{a}“ schon ein neuer Satz?",
   }

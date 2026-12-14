@@ -4,6 +4,7 @@
 //
 // Ein `ZSatz` ist eine Kartenfolge. Nach jeder Karte liegt eine Lücke (`nach` = Index der Karte); bei wörtlicher Rede
 // liegt eine Lücke vor der ersten Karte (`nach` = -1). Der Bauplan nennt die Art im Feld `extra.zeichen`.
+import { inSatzart, type Satzart } from "./SatzbaukastenSatzarten.ts";
 import {
   adjektivForm,
   artikelForm,
@@ -30,6 +31,8 @@ export interface ZeichenPlan {
   konj?: string[];
   /** rede: Stellung des Begleitsatzes (vorn, hinten, mitte). */
   stellung?: string[];
+  /** ende, text, rede: die Satzarten, aus denen gewählt wird (aussage, entscheidungsfrage, ergaenzungsfrage, aufforderung). */
+  satzart?: string[];
 }
 
 /** Ein Redeverb (src/data/redeverben.yaml): er = dritte Person Singular im Präsens, art = Satzarten der Rede, zu denen es passt. */
@@ -183,6 +186,63 @@ function reihe(plan: Bauplan, zp: ZeichenPlan, seed: number, lex: Lexikon, plaen
 }
 
 /**
+ * Ein Satz aus `baue` in einer Satzart. Nicht jeder Satz geht in jede Satzart (Aufforderungen brauchen eine Befehlsform):
+ * dann wird ein verwandter Seed versucht.
+ */
+function satzInArt(plan: Bauplan, art: string, seed: number, lex: Lexikon, plaene: Bauplan[]): Satz {
+  for (let k = 0; k < 60; k++) {
+    const satz = baue(plan, seed + k * 7919, lex, plaene);
+    const neu = inSatzart(satz, art as Satzart, seed + k, lex);
+    if (neu) return neu;
+  }
+  throw new Error(`Bauplan ${plan.id}: kein Satz in der Satzart ${art}`);
+}
+
+/** Das Zeichen am Ende eines Satzes und die auch richtigen: Aufforderung mit Ausrufezeichen oder Punkt (§ 68 E1). */
+function endeZeichen(satz: Satz): { muss: string; darf: string[] } {
+  const muss = satz.luecken[satz.luecken.length - 1]?.muss || ".";
+  return { muss, darf: muss === "!" ? ["."] : [] };
+}
+
+/** Ein oder mehrere Sätze, nur am Satzende liegen Lücken (Satzschlusszeichen). */
+function endeSatz(plan: Bauplan, zp: ZeichenPlan, seed: number, lex: Lexikon, plaene: Bauplan[], text: boolean): ZSatz {
+  const z = zufall(seed * 3331 + 17);
+  z.zahl();
+  z.zahl();
+  const arten = zp.satzart ?? ["aussage"];
+  const n = text ? (zp.anzahl?.[0] ?? 2) + z.ganz((zp.anzahl?.[1] ?? 3) - (zp.anzahl?.[0] ?? 2) + 1) : 1;
+  const karten: ZKarte[] = [];
+  const luecken: ZLuecke[] = [];
+  let absurd = false;
+  for (let i = 0; i < n; i++) {
+    const art = z.wahl(arten);
+    const satz = satzInArt(plan, art, seed * 31 + i * 101, lex, plaene);
+    absurd = absurd || satz.absurd;
+    const e = endeZeichen(satz);
+    const teilKarten = satz.karten.map((_, ki) => kartenText(satz, ki));
+    const t0 = satz.teilsaetze[0];
+    const pfostenKarte = satz.karten.findIndex((k) => t0 && k.woerter.includes(t0.finit));
+    teilKarten.forEach((t, ki) => {
+      karten.push({ text: t, pfosten: ki === pfostenKarte, rolle: ki === pfostenKarte ? "pfosten" : "glied" });
+      // Im Text ohne Zeichen liegt nach jeder Karte eine Lücke: Das Kind sucht selbst, wo ein Satz endet.
+      if (text && ki < teilKarten.length - 1) {
+        luecken.push({
+          nach: karten.length - 1,
+          muss: "",
+          darf: [],
+          art: "satzmitte",
+          a: t,
+          b: teilKarten[ki + 1] ?? "",
+        });
+      }
+    });
+    const nach = karten.length - 1;
+    luecken.push({ nach, muss: e.muss, darf: e.darf, art: `ende-${art}`, a: karten[nach]?.text ?? "", b: "" });
+  }
+  return { plan: plan.id, karten, luecken, absurd };
+}
+
+/**
  * Wörtliche Rede (§ 79 E1 des Amtlichen Regelwerks): Eine Rede (ein Satz aus `baue`) und ein Begleitsatz mit Redeverb,
  * vorn, hinten oder in der Mitte. Zeichen: Anführungszeichen, Doppelpunkt, Komma; der Punkt der Rede entfällt vor dem
  * Begleitsatz, Frage- und Ausrufezeichen bleiben. Jede Lücke trägt die ganze Zeichenfolge (zum Beispiel `“,`).
@@ -195,17 +255,17 @@ function rede(
   plaene: Bauplan[],
   verben: Redeverb[],
 ): ZSatz {
-  const satz = baue(plan, seed, lex, plaene);
   const z = zufall(seed * 4909 + 131);
   z.zahl();
   z.zahl();
   const stellung = z.wahl(zp.stellung ?? ["hinten"]);
+  const satz = satzInArt(plan, z.wahl(zp.satzart ?? ["aussage"]), seed, lex, plaene);
   const teil = satz.teilsaetze[0];
   if (!teil) throw new Error(`Bauplan ${plan.id}: kein Teilsatz`);
   const texte = satz.karten.map((_, i) => kartenText(satz, i));
   const ende = satz.luecken[satz.luecken.length - 1];
   const endeMuss = ende?.muss || ".";
-  const endeVarianten = endeMuss === "." ? [".", "!"] : [endeMuss, ...(ende?.darf ?? [])];
+  const endeVarianten = endeMuss === "." ? [".", "!"] : endeMuss === "!" ? ["!", "."] : [endeMuss];
   const art = endeMuss === "?" ? "frage" : endeMuss === "!" ? "aufforderung" : "aussage";
   const passend = verben.filter((v) => v.art.includes(art));
   if (passend.length === 0) throw new Error(`Bauplan ${plan.id}: kein Redeverb für ${art}`);
@@ -221,8 +281,10 @@ function rede(
   const karten: ZKarte[] = [];
   const arten: { muss: string; darf?: string[]; art: string }[] = [];
   const mitSchluss = (zeichen: string) => `${zeichen}“`;
+  // Die Rede wird nur geteilt, wenn der erste Teil mindestens zwei Wörter hat und ein Rest bleibt („Was“ allein nicht).
+  const teilungen = [1, 2].filter((k) => k < texte.length && texte.slice(0, k).join(" ").split(" ").length >= 2);
   let echteStellung = stellung;
-  if (stellung === "mitte" && texte.length < 3) echteStellung = "hinten";
+  if (stellung === "mitte" && teilungen.length === 0) echteStellung = "hinten";
   if (echteStellung === "vorn") {
     karten.push(
       { text: vorn, pfosten: false, rolle: "begleit" },
@@ -249,7 +311,7 @@ function rede(
     };
   }
   // mitte: Die Rede wird nach dem ersten oder zweiten Satzglied geteilt.
-  const k = texte.length >= 4 ? 1 + z.ganz(2) : 1 + z.ganz(Math.min(2, texte.length - 1));
+  const k = z.wahl(teilungen);
   karten.push(
     { text: texte.slice(0, k).join(" "), pfosten: false, rolle: "rede" },
     { text: hinten, pfosten: false, rolle: "begleit" },
@@ -278,6 +340,8 @@ export function zeichenSatz(
   const zp = (plan.extra as { zeichen?: ZeichenPlan } | undefined)?.zeichen;
   if (!zp) throw new Error(`Bauplan ${plan.id} hat kein extra.zeichen`);
   if (zp.art === "reihe" || zp.art === "sondern") return reihe(plan, zp, seed, lex, plaene);
+  if (zp.art === "ende") return endeSatz(plan, zp, seed, lex, plaene, false);
+  if (zp.art === "text") return endeSatz(plan, zp, seed, lex, plaene, true);
   if (zp.art === "rede") return rede(plan, zp, seed, lex, plaene, redeverben);
   throw new Error(`Bauplan ${plan.id}: unbekannte Art ${zp.art}`);
 }

@@ -1,4 +1,4 @@
-# Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit 516b450, src/data/nomen.yaml. Ergänzungen dieser App (E02) sind markiert.
+# Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit ba3b727, src/data/nomen.yaml. Ergänzungen dieser App (E02) sind markiert.
 # Nomen des Satzbaukastens (K-15). Felder: id, grund (Nominativ Singular), genus (m, f, n), plural (Nominativ
 # Plural; fehlt: kein Plural, wird im Plural gemieden), genSg (Genitiv Singular; erlaubte Varianten mit | getrennt,
 # die erste ist die Hauptform), obl (n-Deklination: Dativ und Akkusativ Singular), gruppe (Sachgruppe).

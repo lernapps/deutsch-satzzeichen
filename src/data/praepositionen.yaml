@@ -1,4 +1,4 @@
-# Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit 516b450, src/data/praepositionen.yaml. Ergänzungen dieser App (E02) sind markiert.
+# Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit ba3b727, src/data/praepositionen.yaml. Ergänzungen dieser App (E02) sind markiert.
 # Präpositionen des Satzbaukastens (K-15). Felder: id, wort, fall (akk, dat, gen, wechsel), gruppen (Sachgruppen des
 # Nomens dahinter), verschmilzt (Artikel, mit denen sie meist verschmilzt: im, am, zum, zur, vom, beim, ins; der
 # Generator nimmt dann einen anderen Begleiter), plural (true: nur mit Nomen im Plural, wie „zwischen“).

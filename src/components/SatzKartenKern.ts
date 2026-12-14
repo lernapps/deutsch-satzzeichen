@@ -1,4 +1,4 @@
-// Herkunft (E04): Kopie aus lernapps/deutsch-saetze-bauen, Branch work, Commit a0e0225, src/components/SatzKartenKern.ts. Unverändert, bis auf diese Zeile.
+// Herkunft (E04): Kopie aus lernapps/deutsch-saetze-bauen, Branch work, Commit 1a8d5b0, src/components/SatzKartenKern.ts. Unverändert, bis auf diese Zeile.
 // K-04 Satzglied-Karten: gemeinsame Typen und Hilfen aller Modi von SatzKarten. Zuerst gebaut in
 // lernapps/deutsch-saetze-bauen (src/components/SatzKartenKern.ts), nach docs/konzepte/K-04-satzkarten.md im Branch
 // konzepte/deutsch von lernapps/app-templates. Kopien nennen diese Herkunft. Neue Modi (E04 `zeichen`, E17 `felder`)
@@ -95,7 +95,7 @@ export function nomAkkMehrdeutig(satz: Satz): boolean {
  * Mehrdeutig zwischen Genitivattribut und Dativobjekt: „der Tante“, „einer Freundin“, „der Kinder“ sehen im Genitiv
  * und im Dativ (Femininum Singular) gleich aus. „Der Brief der Tante hilft …“ wäre dann auch richtig umgestellt. Solche
  * Sätze meiden die Modi, die Karten bewegen: kein Genitivattribut und kein Dativobjekt mit „der“ oder „einer“ (nach dem
- * Umstellen kann jede Nominalgruppe davor stehen). Dazu kein Nomen zweimal im Satz.
+ * Umstellen kann jede Nominalgruppe davor stehen). Dazu kein Nomen und kein Adjektiv zweimal im Satz.
  */
 export function genDatMehrdeutig(satz: Satz): boolean {
   const zweideutig = (i: number) => /^(der|einer)$/i.test(satz.woerter[i]?.text ?? "");
@@ -113,8 +113,11 @@ export function genDatMehrdeutig(satz: Satz): boolean {
     // Nach dem Umstellen kann jede Nominalgruppe davor stehen: kein Dativobjekt mit „der“ oder „einer“.
     if (k.rolle === "objekt" && k.fall === "dat" && zweideutig(k.woerter[0] ?? -1)) return true;
   }
-  const nomen = satz.woerter.filter((w) => w.wortart === "nomen").map((w) => w.lex ?? w.grund);
-  return new Set(nomen).size < nomen.length;
+  // kein Nomen und kein Adjektiv zweimal („die laute Katze … einen lauten Pinguin“)
+  const doppelt = satz.woerter
+    .filter((w) => w.wortart === "nomen" || w.wortart === "adjektiv")
+    .map((w) => `${w.wortart}:${w.lex ?? w.grund}`);
+  return new Set(doppelt).size < doppelt.length;
 }
 
 /** Die Karten des Hauptsatzes (Teilsatz 0) als Einheiten: je Wort oder je Karte. */

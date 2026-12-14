@@ -1,4 +1,4 @@
-# Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit 516b450, src/data/adjektive.yaml. Ergänzungen dieser App (E02) sind markiert.
+# Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit ba3b727, src/data/adjektive.yaml. Ergänzungen dieser App (E02) sind markiert.
 # Adjektive des Satzbaukastens (K-15). Felder: id, grund (Positiv), komp (Komparativ), sup (Superlativ mit „am“),
 # attr (Stamm vor einer Endung, wenn er sich ändert: hoh-, dunkl-, teur-), attributiv (false: steht nie vor einem
 # Nomen), gruppen (Sachgruppen der Nomen, zu denen es alltagsnah passt). Alle Formen ausgeschrieben und geprüft.

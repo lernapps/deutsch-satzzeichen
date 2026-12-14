@@ -9,7 +9,7 @@ intro: |
   Die Sätze baut die App immer neu. Manche sind ein bisschen verrückt: „Der Pinguin kauft Gummistiefel, Kakteen und
   Wolken.“ Das ist Absicht. Zeichensetzung hängt am Bau eines Satzes, nicht an seinem Sinn.
 languages: [de]
-chapters: [woertliche-rede, aufzaehlung]
+chapters: [satzende, woertliche-rede, aufzaehlung]
 tutor:
   rules: |
     Die App übt Satzzeichen mit dem Kartenmodell: Jede Karte ist ein Satzglied, das gebeugte Verb ist ein fester Pfosten,

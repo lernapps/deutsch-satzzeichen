@@ -1,0 +1,110 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Zeichen wandern mit
+description: "Fragezeichen und Ausrufezeichen bleiben in der Rede. Der Punkt fällt weg, wenn der Begleitsatz folgt."
+competencies: [woertliche-rede-zeichensetzen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Jetzt kann die Rede auch eine Frage oder ein Ausruf sein. Der Begleitsatz kann vorn, hinten oder in der Mitte
+          stehen. Setze die Zeichen in die Lücken. Frage dich bei jeder Lücke: Gehört das Zeichen zur Rede oder zum
+          Begleitsatz?
+      - type: vue-component
+        id: rede-arten-einstieg
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [".", "?", "!", ",", ":", "„", "“"]
+          plaene: [rede-arten]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [":„", "!“"], seed: 1 }
+          rejected:
+            - { answer: ["", "!“"], seed: 1 }
+  - type: section
+    id: regel
+    title: Was zur Rede gehört, bleibt in der Rede
+    blocks:
+      - type: text
+        text: |
+          Ein **Fragezeichen** oder **Ausrufezeichen** gehört zur Rede. Es bleibt immer innerhalb der Anführungszeichen,
+          auch wenn der Begleitsatz folgt. Ein **Punkt** der Rede fällt dagegen weg, wenn noch ein Begleitsatz kommt. Der
+          Satz endet dann erst nach dem Begleitsatz.
+
+          Wenn du den Begleitsatz verschiebst, wandern die Zeichen mit: Der Doppelpunkt steht nur, wenn der Begleitsatz
+          vorn steht. Das Komma steht nach der Rede, wenn der Begleitsatz folgt. In der Mitte stehen zwei Kommas.
+      - type: table
+        caption: Eine Frage in der Rede, der Begleitsatz an drei Stellen
+        header: ["Begleitsatz", "Beispiel"]
+        rows:
+          - ["vorn", "Der Igel fragt: „Kommst du morgen?“"]
+          - ["hinten", "„Kommst du morgen?“, fragt der Igel."]
+          - ["in der Mitte", "„Kommst du“, fragt der Igel, „morgen?“"]
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: frage-hinten
+        text: Welcher Satz ist richtig geschrieben?
+        options:
+          - text: „Kommst du morgen?“, fragt der Igel.
+            correct: true
+            info: Das Fragezeichen gehört zur Rede und bleibt. Danach folgt ein Komma und der Begleitsatz.
+          - text: „Kommst du morgen“?, fragt der Igel.
+            correct: false
+            info: Das Fragezeichen gehört zur Rede. Es steht vor dem schließenden Anführungszeichen.
+          - text: „Kommst du morgen.“, fragt der Igel.
+            correct: false
+            info: Die Rede ist eine Frage. Ihr Fragezeichen fällt nicht weg. Nur ein Punkt fällt vor dem Begleitsatz weg.
+          - text: „Kommst du morgen?“ fragt der Igel.
+            correct: false
+            info: Zwischen Rede und Begleitsatz steht ein Komma, auch nach einem Fragezeichen.
+        explanation: Das Fragezeichen bleibt in der Rede, und danach folgt ein Komma vor dem Begleitsatz.
+      - type: single-choice
+        id: ausruf-vorn
+        text: Welcher Satz ist richtig geschrieben?
+        options:
+          - text: "Die Eule ruft, „Komm bitte morgen!“"
+            correct: false
+            info: Steht der Begleitsatz vorn, steht ein Doppelpunkt statt eines Kommas vor der Rede.
+          - text: "Die Eule ruft: „Komm bitte morgen!“"
+            correct: true
+            info: Der Begleitsatz steht vorn und kündigt an, dann folgt der Doppelpunkt. Das Ausrufezeichen bleibt in der Rede.
+          - text: "Die Eule ruft: „Komm bitte morgen“!"
+            correct: false
+            info: Das Ausrufezeichen gehört zur Rede. Es steht vor dem schließenden Anführungszeichen.
+        explanation: Der Doppelpunkt kündigt die Rede an, und das Ausrufezeichen bleibt in der Rede.
+      - type: vue-component
+        id: rede-arten-uebung
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [".", "?", "!", ",", ":", "„", "“"]
+          plaene: [rede-arten]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["„", "“,", "."], seed: 3 }
+          rejected:
+            - { answer: ["", "“,", "."], seed: 3 }

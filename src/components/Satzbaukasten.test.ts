@@ -1,5 +1,5 @@
-// Herkunft (E04): Kopie aus lernapps/deutsch-saetze-bauen, Branch work, Commit a0e0225, src/components/Satzbaukasten.test.ts. Unverändert, bis auf diese Zeile.
-// Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit 516b450, src/components/Satzbaukasten.test.ts. Erweiterungen dieser App (E02) sind markiert.
+// Herkunft (E04): Kopie aus lernapps/deutsch-saetze-bauen, Branch work, Commit 1a8d5b0, src/components/Satzbaukasten.test.ts. Unverändert, bis auf diese Zeile.
+// Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit ba3b727, src/components/Satzbaukasten.test.ts. Erweiterungen dieser App (E02) sind markiert.
 // Test des Satzbaukastens (K-15): jeder Bauplan mit 1000 Seeds. Prüft Übereinstimmung (Subjekt und Prädikat,
 // Begleiter, Adjektiv und Nomen), Valenz, Großschreibung, vollständige Lösungsangaben und die Ablenker.
 import { expect, test } from "vite-plus/test";
@@ -162,6 +162,15 @@ function pruefe(satz: Satz): void {
     expect(n?.wortart, ort).toBe("nomen");
     if (w.merkmale.pronomenart !== "possessiv") expect(w.merkmale.numerus, ort).toBe(n?.merkmale.numerus);
   }
+  // kein Nomen zweimal im Satz
+  const nomenIds = satz.woerter.filter((w) => w.wortart === "nomen").map((w) => w.lex);
+  expect(new Set(nomenIds).size, ort).toBe(nomenIds.length);
+  // nach einer Genitivpräposition nur Singular
+  for (const w of satz.woerter)
+    if (w.wortart === "praeposition" && w.merkmale.regiert === "gen") {
+      const n = satz.woerter.find((x) => x.karte === w.karte && x.wortart === "nomen");
+      expect(n?.merkmale.numerus, ort).toBe("sg");
+    }
   // Lösungsangaben vollständig
   for (const w of satz.woerter) {
     if (w.wortart === "nomen") expect(w.merkmale.genus && w.merkmale.numerus && w.merkmale.kasus, ort).toBeTruthy();
