@@ -1,4 +1,4 @@
-// Herkunft (E04): Kopie aus lernapps/deutsch-saetze-bauen, Branch work, Commit 1a8d5b0, src/components/SatzbaukastenSatzarten.ts. Unverändert, bis auf diese Zeile.
+// Herkunft (E04): Kopie aus lernapps/deutsch-saetze-bauen, Branch work, Commit 0cba94f, src/components/SatzbaukastenSatzarten.ts. Unverändert, bis auf diese Zeile.
 // K-15 Satzbaukasten, Erweiterung „Satzarten“ (E02). Zuerst gebaut in lernapps/deutsch-saetze-bauen
 // (src/components/SatzbaukastenSatzarten.ts). Kopien nennen diese Herkunft. Der Kern (Satzbaukasten.ts) bleibt
 // unverändert: Dieses Modul baut aus einem fertigen Aussagesatz (ein Teilsatz, Verbzweit) dieselbe Aussage als
@@ -10,7 +10,7 @@
 // - Aufforderung: Das Subjekt fällt weg, der Pfosten steht in der Befehlsform (du) vorn. „Gib dem Opa den Ball!“
 //   Die Befehlsform steht im Lexikon am Verb (`imperativ`); Verben ohne sie gehen nicht.
 import type { Karte, Lexikon, Luecke, Satz, Wort } from "./Satzbaukasten.ts";
-import { zufall } from "./Satzbaukasten.ts";
+import { praesens, zufall } from "./Satzbaukasten.ts";
 
 export type Satzart = "aussage" | "entscheidungsfrage" | "ergaenzungsfrage" | "aufforderung";
 export const SATZARTEN: Satzart[] = ["aussage", "entscheidungsfrage", "ergaenzungsfrage", "aufforderung"];
@@ -149,7 +149,11 @@ export function inSatzart(satz: Satz, art: Satzart, seed: number, lex: Lexikon):
   }
   // Ergänzungsfrage
   const z = zufall(seed * 48271 + 3);
-  const moeglich = satz.karten.map((_, i) => i).filter((i) => i !== p && fragewortFuer(satz, i, lex));
+  // Fragt „wer“ oder „was“ nach dem Subjekt, steht der Pfosten in der 3. Person Singular („Wer trägt die Eier?“).
+  const pfostenEinzahl = in3Sg(pfosten, lex);
+  const moeglich = satz.karten
+    .map((_, i) => i)
+    .filter((i) => i !== p && fragewortFuer(satz, i, lex) && (i !== s || pfostenEinzahl));
   if (moeglich.length === 0) return undefined;
   const ziel = z.wahl(moeglich);
   const wort = fragewortFuer(satz, ziel, lex) ?? "was";
@@ -168,5 +172,26 @@ export function inSatzart(satz: Satz, art: Satzart, seed: number, lex: Lexikon):
     ],
   };
   const folge = ziel === s ? rest([ziel, p]) : [teile[s] as Teil, ...rest([ziel, p, s])];
-  return zusammen(satz, [frage, pfosten, ...folge], "?", { satzart: art, fragewort: wort, gefragt: ziel });
+  const pf = ziel === s ? (pfostenEinzahl ?? pfosten) : pfosten;
+  return zusammen(satz, [frage, pf, ...folge], "?", { satzart: art, fragewort: wort, gefragt: ziel });
+}
+
+/** Hilfsverben im Plural und ihre Form in der 3. Person Singular. */
+const HILFS_3SG: Record<string, string> = { haben: "hat", sind: "ist", hatten: "hatte", waren: "war" };
+
+/** Der Pfosten in der 3. Person Singular, oder undefined, wenn die Form nicht zu bilden ist. */
+function in3Sg(t: Teil, lex: Lexikon): Teil | undefined {
+  let ok = true;
+  const woerter = t.woerter.map((w) => {
+    const m = w.merkmale;
+    if (!m.finit || (m.person === 3 && m.numerus === "sg")) return w;
+    const v = lex.verben.find((x) => x.id === w.lex);
+    const text = m.zeitform === "praesens" && v ? praesens(v, 3, "sg").split("|")[0] : HILFS_3SG[w.text.toLowerCase()];
+    if (!text) {
+      ok = false;
+      return w;
+    }
+    return { ...w, text, merkmale: { ...m, person: 3 as const, numerus: "sg" as const } };
+  });
+  return ok ? { ...t, woerter } : undefined;
 }

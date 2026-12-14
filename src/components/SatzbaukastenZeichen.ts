@@ -195,12 +195,6 @@ function satzInArt(plan: Bauplan, art: string, seed: number, lex: Lexikon, plaen
     const satz = baue(plan, seed + k * 7919, lex, plaene);
     const neu = inSatzart(satz, art as Satzart, seed + k, lex);
     if (!neu) continue;
-    // „Wer“ und „was“ als Subjekt verlangen die dritte Person Singular („Wer trägt die Eier?“). Der Satz aus
-    // SatzbaukastenSatzarten.ts behält aber das Verb im Plural; solche Sätze werden hier übersprungen.
-    const fw = neu.extra?.["fragewort"];
-    const pfosten = neu.woerter[neu.teilsaetze[0]?.finit ?? 0];
-    if ((fw === "wer" || fw === "was") && neu.karten[0]?.rolle === "subjekt" && pfosten?.merkmale.numerus === "pl")
-      continue;
     // „Mal den Elefanten!“ wirkt wie das Adverb „mal“, nicht wie die Befehlsform von „malen“: überspringen.
     if (neu.woerter[0]?.text.toLowerCase() === "mal") continue;
     return neu;
