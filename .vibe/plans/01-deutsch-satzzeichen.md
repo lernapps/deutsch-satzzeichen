@@ -232,14 +232,14 @@ Prüfbare Annahmen: `zeichen` hängt am Satzbaukasten-Kern (nur Hauptsatz-/`verb
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Die übrigen Seiten dürfen dem Muster folgen. Zweite Kartenaufgabe soll sich unterscheiden (reihe-gruppe oder oder-Aufzählungen). denn: Komma Pflicht, aus der Systematik des Regelwerks abgeleitet, in der Fachprüfung so nennen.
-- [ ] Checkliste (K-02) bauen: Checkliste.vue/.ts/.test.ts, Modi anzeigen und pruefen, Daten komma-checkliste.yaml (4 Fragen, Mängelkatalog); Seite aufzaehlung/wortgruppen-und-oder.
-- [ ] Kapitel aufzaehlung abschließen: Seite aufzaehlung-fehler (Checkliste pruefen, Frage 3); Fehlertext nur, wenn der Orchestrator ihn freigibt.
-- [ ] Kapitel woertliche-rede: SatzbaukastenZeichen um Rede mit Begleitsatz vorn/hinten/Mitte ergänzen, Baupläne begleit in YAML; Seiten begleitsatz-vorn-hinten, begleitsatz-mitte, zeichen-wandern; Frage 2 der Checkliste.
-- [ ] Kapitel komma-saetze: Satzreihe (und/oder Kann-Komma), Satzgefüge mit Nebensatz hinten; Seiten satzreihe-wiederholen (recap), pfosten-zaehlen, satzreihe, satzgefuege; Frage 4.
-- [ ] Kapitel satzende: Satzschlusszeichen mit Aussage; Fragen und Aufforderungen und Nebensatz vorn nach Push von E02 (neu kopieren, Orchestrator fragen); Seiten satzarten-wiederholen (recap), zeichen-am-ende, saetze-trennen; Frage 1.
-- [ ] Abschlussseite text-pruefen: ganzer Text mit der vollen Komma-Checkliste; Fehlertext (Kopie von E03), sobald bereit.
-- [ ] Erklärfiguren als SVG in src/images/ (Zaun, Pfosten, Begleitsatz-Stellungen) mit Alt-Text; Seiten verbessern.
-- [ ] Medien, Glossar (Zaun, Pfosten, Satzreihe, Satzgefüge, Aufzählung, wörtliche Rede, Begleitsatz), scope und tutor.rules.
+- [x] Checkliste (K-02) bauen: Checkliste.vue/.ts/.test.ts, Modi anzeigen und pruefen, Daten komma-checkliste.yaml (4 Fragen, Mängelkatalog); Seite aufzaehlung/wortgruppen-und-oder.
+- [x] Kapitel aufzaehlung abschließen: Seite aufzaehlung-fehler (Checkliste pruefen, Frage 3); Fehlertext nur, wenn der Orchestrator ihn freigibt.
+- [x] Kapitel woertliche-rede: SatzbaukastenZeichen um Rede mit Begleitsatz vorn/hinten/Mitte ergänzen, Baupläne begleit in YAML; Seiten begleitsatz-vorn-hinten, begleitsatz-mitte, zeichen-wandern; Frage 2 der Checkliste.
+- [x] Kapitel komma-saetze: Satzreihe (und/oder Kann-Komma), Satzgefüge mit Nebensatz hinten; Seiten satzreihe-wiederholen (recap), pfosten-zaehlen, satzreihe, satzgefuege; Frage 4.
+- [x] Kapitel satzende: Satzschlusszeichen mit Aussage; Fragen und Aufforderungen und Nebensatz vorn nach Push von E02 (neu kopieren, Orchestrator fragen); Seiten satzarten-wiederholen (recap), zeichen-am-ende, saetze-trennen; Frage 1.
+- [x] Abschlussseite text-pruefen: ganzer Text mit der vollen Komma-Checkliste; Fehlertext (Kopie von E03), sobald bereit.
+- [x] Erklärfiguren als SVG in src/images/ (Zaun, Pfosten, Begleitsatz-Stellungen) mit Alt-Text; Seiten verbessern.
+- [x] Medien, Glossar (Zaun, Pfosten, Satzreihe, Satzgefüge, Aufzählung, wörtliche Rede, Begleitsatz), scope und tutor.rules.
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

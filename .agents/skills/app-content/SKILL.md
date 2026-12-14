@@ -21,12 +21,15 @@ Seiten: siehe „Content structure“. Recap-Seiten: `deutsch/satzarten` (Kapite
 
 ## Content structure
 
-Kapitel und Seiten (Dateien `src/<kapitel>/<seite>.yaml`):
-- `satzende`: `satzarten-wiederholen` (recap), `zeichen-am-ende`, `saetze-trennen`
+Kapitel und Seiten (Dateien `src/<kapitel>/<seite>.yaml`, Reihenfolge in `src/app.yaml` und `chapter.yaml`):
+- `satzende`: `satzarten-wiederholen` (recap `deutsch/satzarten`), `zeichen-am-ende`, `saetze-trennen`
 - `woertliche-rede`: `begleitsatz-vorn-hinten`, `begleitsatz-mitte`, `zeichen-wandern`
 - `aufzaehlung`: `gleichrangig`, `wortgruppen-und-oder`, `aufzaehlung-fehler`
-- `komma-saetze`: `satzreihe-wiederholen` (recap), `pfosten-zaehlen`, `satzreihe`, `satzgefuege`, `text-pruefen`
-Sektionen einer Übungsseite: `einstieg` (zuerst eine Aufgabe), `regel` (die Regel als Frage an den Satz, mit Figur), `uebung` (Komponente `SatzKarten` im Modus `zeichen` und eine feste Pflichtfrage), `rueckblick` (Checkliste, wenn das Kapitel eine Frage beisteuert). Ids der Sektionen auf jeder Seite gleich.
+- `komma-saetze`: `satzreihe-wiederholen` (recap `deutsch/satzreihe-und-satzgefuege`), `pfosten-zaehlen`, `satzreihe`, `satzgefuege`, `text-pruefen`
+
+Eine Übungsseite hat die Sektionen `einstieg` („Probier es aus“: zuerst eine Aufgabe mit `SatzKarten`), `regel` (Erklärung als Frage an den Satz, mit Tabelle, Figur und Definitionen), `uebung` (Fragen und eine weitere Aufgabe) und, wo das Kapitel eine Frage beisteuert (`saetze-trennen`, `zeichen-wandern`, `wortgruppen-und-oder`, `text-pruefen`), `rueckblick` mit `ChecklisteAnzeige`. Eine Seite hat 4 bis 6 Übungen aus mindestens zwei Arten (Karten mit Lücken, Einzel- oder Mehrfachauswahl, Zuordnen, Wahr oder falsch, Zahl). Recap-Seiten haben keine Übung außer einem `self-test`.
+
+Bauplan-Dateien: `src/data/bauplaene.yaml` (ab Zeile „E04“ die Baupläne dieser App). Der Satzgenerator `SatzbaukastenZeichen.ts` kennt die Arten `reihe`, `sondern` (Kapitel aufzaehlung), `rede` (woertliche-rede), `ende`, `text` (satzende) und `teilsaetze` (komma-saetze). Der Bauplan nennt die Art im Feld `extra.zeichen`.
 
 ## Terminology
 
@@ -34,14 +37,15 @@ Begriffe: Zaun (Satzzeichen zwischen oder nach Karten), Pfosten (gebeugtes Verb)
 
 ## Exercise patterns
 
-- **Zeichen setzen** (alle Kapitel): Komponente `SatzKarten`, Modus `zeichen`, Karten mit Lücken, Kind wählt je Lücke ein Zeichen oder leer. Daten: `src/data/*.yaml`, Baupläne `bauplaene.yaml`, Texte `meldungen.yaml`. Variiert: Wörter, Anzahl der Glieder, Stellung des Begleitsatzes, Nebensatz hinten, Konjunktion. Beispiel: Seite `aufzaehlung/gleichrangig`.
-- **Text prüfen** (Kapitel 3 und 4): Komponente `Checkliste`, Modus `pruefen`, Fragen und Mängel aus `src/data/komma-checkliste.yaml`.
-- **Pflichtfrage** je Seite: `single-choice` zur Probe oder zum typischen Fehler, fest geschrieben.
-- Wo ein Zeichen freiwillig ist (Komma vor „und“ oder „oder“ zwischen Hauptsätzen, § 71 E3), nimmt `check` beide Fassungen an. Aufforderung: Punkt oder Ausrufezeichen. „denn“, „aber“, „sondern“ zwischen Hauptsätzen: Komma Pflicht.
+- **Zeichen setzen** (alle Kapitel): Komponente `SatzKarten`, Modus `zeichen`. Die Karten sind Satzglieder, nach jeder Karte liegt eine Lücke (im Kapitel `satzende` nur am Satzende, im Text-Modus nach jeder Karte). Das Kind wählt je Lücke ein oder mehrere Zeichen (. ? ! , : „ “) oder lässt sie leer. `check` vergleicht mit den Lücken des Generators (`muss`, `darf`): Kann-Komma vor „und“ oder „oder“ zwischen Hauptsätzen (§ 71 E3) und Punkt oder Ausrufezeichen bei einer Aufforderung gelten beide. Props: `plaene` (ids der Baupläne), `zeichen` (Palette der Seite), die Daten aus `src/data/` und `redeverben`. Beispiel: `src/aufzaehlung/gleichrangig.yaml`, Block `aufzaehlung-woerter`. Neue Baupläne: siehe „Adding a chapter“.
+- **Text prüfen** (Kapitel aufzaehlung und komma-saetze): `Checkliste` (K-02). Ein Text aus vier generierten Sätzen mit ein bis drei Mängeln; das Kind urteilt je Frage („erfüllt“, „nicht erfüllt“) und zeigt den Satz. Fragen: `src/data/checkfragen.yaml`, Mängel: `src/data/checkmaengel.yaml` (Lückenart → Frage, Mangel: weg, kürzen, Komma). Die Liste zum Ansehen ist `ChecklisteAnzeige` (eigene Komponente ohne Antwort).
+- **Fehler im Text berichtigen** (Kapitel aufzaehlung und komma-saetze): `Fehlertext` (Kopie aus lernapps/deutsch-zeitformen, Quelle `zeichen`): Das Kind tippt das Wort an, hinter dem ein Zeichen fehlt oder zu viel steht, und schreibt es mit dem richtigen Zeichen. Das Zeichen gehört zum Wort („Äpfel,“).
+- **Fragen** auf jeder Übungsseite: fest geschrieben, deuten oder wenden an (Beispiel: „Zwischen welchen Karten steht ein Komma?“). `info` je Option nennt die Regel oder Probe.
+- Rückmeldungen: `reason` steht als Vorlage in `src/data/meldungen.yaml` (Ids `sz.<Art>.<fehlt|zuviel|anders>`), nennt Lücke, Frage oder Probe und nie das Zeichen der Lösung.
 
 ## Figures
 
-Selbst gezeichnete SVG in `src/images/`: Karten mit Zaun, Pfosten, Stellungen des Begleitsatzes. Alt-Text nennt die Kartenfolge und die Zäune. Rahmenmuster und Beschriftung statt nur Farbe.
+Selbst gezeichnete SVG in `src/images/` (Quelle „eigene Zeichnung“, CC0-1.0): `reihe-zaun.svg` (Aufzählung, Seite `gleichrangig`), `rede-stellungen.svg` (Begleitsatz an drei Stellen), `pfosten-saetze.svg` (zwei Pfosten, zwei Sätze). Karten haben einen Rahmen, der Pfosten einen dicken Rahmen, der Begleitsatz einen gestrichelten Rahmen, jede Beschriftung steht im Bild; Farbe allein trägt nie eine Bedeutung. Der Alt-Text nennt die Kartenfolge und jedes Zeichen. Hell und dunkel werden mit `prefers-color-scheme` im SVG umgeschaltet.
 
 ## Sources
 
@@ -49,10 +53,12 @@ Amtliches Regelwerk des Rats für deutsche Rechtschreibung (2024): https://www.r
 
 ## Adding a chapter or round
 
-1. Kompetenz auf der Karte lesen, Seite in `chapter.yaml` und Kapitel in `src/app.yaml` eintragen.
-2. Bauplan in `src/data/bauplaene.yaml` ergänzen, Lückenregeln in `SatzbaukastenZeichen.ts`, Modus-Logik in `SatzKartenZeichen.ts`; Test mit 1000 Seeds grün.
-3. Frage der Komma-Checkliste und Mängel in `komma-checkliste.yaml` ergänzen.
-4. Pflichtfrage und Komponente auf der Seite, `lernapps check`, Commit.
+1. Kompetenz auf der Karte lesen (`https://lernapps.net/apps/map/deutsch.json`), Kapitel in `src/app.yaml` (`chapters`) und Seiten in `chapter.yaml` eintragen.
+2. Bauplan für die Sätze in `src/data/bauplaene.yaml` ergänzen (am Ende, mit Kommentar „E04“) und in `extra.zeichen` die Art nennen. Eine neue Art (Lückenregel) kommt in `src/components/SatzbaukastenZeichen.ts` hinzu (Funktion in `zeichenSatz` verteilen), die Meldungen dazu in `src/data/meldungen.yaml` (`sz.<Art>.fehlt`, `.zuviel`, `.anders`).
+3. Test ergänzen: `SatzKartenZeichen.test.ts` baut jeden Bauplan mit 1000 Seeds; die Lösung muss bestehen, `wrong` nicht, jede Meldung ein fertiger Text.
+4. Frage der Komma-Checkliste in `src/data/checkfragen.yaml` (Feld `kapitel` steigt um eins) und Mängel in `src/data/checkmaengel.yaml`; `Checkliste` und `Fehlertext` nehmen sie ohne Änderung.
+5. Seite nach dem Muster von `src/aufzaehlung/gleichrangig.yaml`: `einstieg` mit Aufgabe, `regel`, `uebung`. `examples` (accepted, rejected) je Komponente mit `seed`: die Lösung und die falsche Antwort des Generators für diesen Seed (am einfachsten über einen kurzen Test, der `solution` und `wrong` ausgibt).
+6. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 

@@ -52,6 +52,9 @@ blocks:
           - ["vorn", "Weil die Eule wacht, schläft der Igel.", "ein Komma dahinter"]
           - ["in der Mitte", "Der Igel schläft, weil die Eule wacht, tief.", "ein Komma davor und eines dahinter"]
       - type: definition
+        term: Satzgefüge
+        explanation: Ein Satzgefüge besteht aus einem Hauptsatz und einem Nebensatz. Ein Komma trennt sie.
+      - type: definition
         term: Einleitewort
         explanation: Das Einleitewort beginnt einen Nebensatz, zum Beispiel „weil“, „dass“, „wenn“, „als“, „ob“ oder „obwohl“.
   - type: section

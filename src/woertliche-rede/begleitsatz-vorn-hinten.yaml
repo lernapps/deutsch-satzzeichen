@@ -56,6 +56,12 @@ blocks:
         rows:
           - ["vorn", "Der Igel sagt: „Ich komme morgen.“", "Doppelpunkt, „ vor der Rede, Punkt der Rede und “"]
           - ["hinten", "„Ich komme morgen“, sagt der Igel.", "„ vor der Rede, “ und Komma danach, Punkt nur am Ende"]
+      - type: figure
+        image: images/rede-stellungen.svg
+        alt: "Drei Zeilen aus Karten. Vorn: „Der Igel sagt“, Doppelpunkt, dann die Rede in Anführungszeichen mit Punkt. Hinten: die Rede in Anführungszeichen ohne Punkt, ein Komma, „sagt der Igel“ und ein Punkt. In der Mitte: „Ich komme“, Komma, „sagt der Igel“, Komma, „morgen.“. Der Begleitsatz hat einen gestrichelten Rahmen."
+        caption: Der Begleitsatz (gestrichelt) vorn, hinten und in der Mitte. Die Zeichen wandern mit.
+        source: eigene Zeichnung
+        licence: CC0-1.0
       - type: definition
         term: wörtliche Rede
         explanation: Wörtliche Rede gibt genau wieder, was jemand gesagt hat. Sie steht in Anführungszeichen.

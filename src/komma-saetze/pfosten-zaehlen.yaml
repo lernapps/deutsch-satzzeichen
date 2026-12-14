@@ -44,6 +44,12 @@ blocks:
 
           Gebeugt ist ein Verb, wenn es zu „ich“, „du“, „er“ oder „wir“ passt: „schläft“, „wacht“, „kommen“. Ein Verb in
           der Grundform, wie „schlafen“ oder „zu kommen“, ist kein Pfosten.
+      - type: figure
+        image: images/pfosten-saetze.svg
+        alt: "Der Satz „Der Igel schläft, weil die Eule wacht.“ als Karten. Die Verben „schläft“ und „wacht“ haben einen dicken Rahmen, sie sind die Pfosten. Ein Komma steht zwischen den beiden Sätzen. Eine Klammer nennt den Hauptsatz mit dem ersten Pfosten und den Nebensatz mit dem zweiten."
+        caption: "Zwei Pfosten, zwei Sätze: Zwischen ihnen steht ein Zaun."
+        source: eigene Zeichnung
+        licence: CC0-1.0
       - type: table
         caption: Pfosten zählen
         header: ["Satz", "Gebeugte Verben", "Sätze"]

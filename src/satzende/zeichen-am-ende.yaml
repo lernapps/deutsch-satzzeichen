@@ -52,6 +52,15 @@ blocks:
         text: |
           Ein **Ausrufezeichen** gibt dem Satz besonderen Nachdruck. Bei einer Aufforderung darfst du es setzen. Ein Punkt
           ist auch richtig, wenn die Aufforderung ruhig gemeint ist: „Komm bitte morgen.“
+      - type: definition
+        term: Zaun
+        explanation: Ein Zaun ist ein Satzzeichen. Er steht zwischen zwei Karten oder am Satzende und trennt oder schließt ab.
+      - type: definition
+        term: Pfosten
+        explanation: Der Pfosten ist das gebeugte Verb eines Satzes. Jeder Satz hat genau einen Pfosten.
+      - type: definition
+        term: Karte
+        explanation: Eine Karte ist ein Satzglied. Was beim Umstellen zusammenbleibt, ist eine Karte.
   - type: section
     id: uebung
     title: Übung
