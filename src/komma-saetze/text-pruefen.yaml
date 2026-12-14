@@ -103,7 +103,7 @@ blocks:
                   [
                     { "wort": 5, "text": "Gitarre?" },
                     { "wort": 23, "text": "schläft." },
-                    { "wort": 27, "text": "immer," },
+                    { "wort": 27, "text": "unten," },
                   ],
                 seed: 1,
               }
@@ -113,7 +113,7 @@ blocks:
                   [
                     { "wort": 5, "text": "Gitarre" },
                     { "wort": 23, "text": "schläft" },
-                    { "wort": 27, "text": "immer" },
+                    { "wort": 27, "text": "unten" },
                   ],
                 seed: 1,
               }

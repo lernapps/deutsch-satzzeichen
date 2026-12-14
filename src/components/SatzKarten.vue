@@ -304,7 +304,10 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
           "
           @click="setze(z)"
         >
-          {{ z }}
+          {{ z
+          }}<small v-if="z === '„' || z === '“'" class="sk-sub" aria-hidden="true">{{
+            z === "„" ? " unten" : " oben"
+          }}</small>
         </button>
         <button type="button" class="sk-knopf" :disabled="offen === null" @click="loescheLetztes">
           ⌫ {{ t("sk.zeichen.zurueck") }}
@@ -568,6 +571,10 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
 .sk-luecke:focus-visible {
   outline: 3px solid var(--page-text);
   outline-offset: 2px;
+}
+.sk-sub {
+  font-size: 0.7rem;
+  font-weight: 400;
 }
 .sk-nr {
   display: block;

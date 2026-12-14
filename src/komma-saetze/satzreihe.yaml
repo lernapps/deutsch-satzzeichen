@@ -83,7 +83,7 @@ blocks:
         props:
           modus: zeichen
           zeichen: [",", "."]
-          plaene: [zs-satzreihe, zs-gefuege-hinten]
+          plaene: [zs-satzreihe]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }

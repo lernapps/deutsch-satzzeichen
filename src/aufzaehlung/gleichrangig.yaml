@@ -94,7 +94,7 @@ blocks:
             - { answer: ["", "", "", ",", ",", "."], seed: 1 }
       - type: single-choice
         id: probe-und
-        text: "Der Hase kauft Brot Milch und Eier. Zwischen welchen Karten steht ein Komma?"
+        text: "Der Hase kauft Brot Milch und Eier. Zwischen welchen Karten gehört ein Komma hin?"
         options:
           - text: "Der Hase | kauft"
             correct: false

@@ -110,14 +110,14 @@ blocks:
         options:
           - text: Punkt
             correct: true
-            info: Der ganze Satz teilt mit, was der Igel fragt. Die Frage steckt im Nebensatz, der Hauptsatz ist eine Aussage.
+            info: Der ganze Satz teilt mit, was der Igel fragt. Er stellt selbst keine Frage. Darum endet er mit einem Punkt.
           - text: Fragezeichen
             correct: false
             info: Das Einleitewort „ob“ steht mitten im Satz und leitet einen Nebensatz ein. Der Pfosten „fragt“ steht an zweiter Stelle. Der Satz teilt etwas mit.
           - text: Ausrufezeichen
             correct: false
             info: Nachdruck oder eine Aufforderung wird hier nicht verlangt.
-        explanation: Das Zeichen richtet sich nach dem ganzen Satz. Der Hauptsatz „Der Igel fragt“ teilt etwas mit, darum steht ein Punkt am Ende.
+        explanation: Das Zeichen richtet sich nach dem ganzen Satz. Der Satz teilt mit, was der Igel fragt, darum steht ein Punkt am Ende.
       - type: matching
         id: satzart-zeichen
         text: Welches Zeichen steht am Ende dieser Sätze?
@@ -128,4 +128,4 @@ blocks:
             right: Fragezeichen
           - left: Hör sofort auf damit
             right: Ausrufezeichen
-        explanation: Die Satzart bestimmt das Zeichen. Eine Aussage endet mit einem Punkt, eine Frage mit einem Fragezeichen und eine Aufforderung mit Nachdruck mit einem Ausrufezeichen.
+        explanation: Die Satzart bestimmt das Zeichen. Eine Aussage endet mit einem Punkt, eine Frage mit einem Fragezeichen. Bei einer dringenden Aufforderung steht ein Ausrufezeichen; eine ruhige Aufforderung darf mit einem Punkt enden.

@@ -59,7 +59,7 @@ blocks:
       - type: figure
         image: images/rede-stellungen.svg
         alt: "Drei Zeilen aus Karten. Vorn: „Der Igel sagt“, Doppelpunkt, dann die Rede in Anführungszeichen mit Punkt. Hinten: die Rede in Anführungszeichen ohne Punkt, ein Komma, „sagt der Igel“ und ein Punkt. In der Mitte: „Ich komme“, Komma, „sagt der Igel“, Komma, „morgen.“. Der Begleitsatz hat einen gestrichelten Rahmen."
-        caption: Der Begleitsatz (gestrichelt) vorn, hinten und in der Mitte. Die Zeichen wandern mit.
+        caption: Der Begleitsatz (gestrichelt) vorn und hinten. Die Zeile „in der Mitte“ zeigt die nächste Seite.
         source: eigene Zeichnung
         licence: CC0-1.0
       - type: definition
@@ -133,5 +133,5 @@ blocks:
           - left: Begleitsatz hinten
             right: Komma nach dem schließenden Anführungszeichen
         distractors:
-          - Punkt vor dem schließenden Anführungszeichen
+          - Komma vor dem öffnenden Anführungszeichen
         explanation: Steht der Begleitsatz vorn, kündigt er die Rede mit einem Doppelpunkt an. Steht er hinten, trennt ein Komma ihn von der geschlossenen Rede.

@@ -60,7 +60,7 @@ blocks:
           - [
               "Der Igel fragt, ob es regnet",
               "Punkt",
-              "Der Hauptsatz teilt etwas mit. Die Frage steckt in einem Nebensatz.",
+              "Der Satz teilt etwas mit. Die Frage steckt nur in dem Teil nach dem Komma.",
             ]
   - type: section
     id: uebung

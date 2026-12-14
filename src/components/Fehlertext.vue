@@ -4,7 +4,7 @@
 // nennen diese Herkunft. Ein Text als Reihe von Wortknöpfen; das Kind tippt Wörter an, die nicht passen, und
 // schreibt zu jedem die richtige Form. Was falsch ist, legt die Aufgabe fest (Fehlertext.ts, Prop `quelle`).
 // „Prüfen“, Rückmeldung und „Lösung zeigen“ zeichnet die Runtime.
-import { computed, ref, useId, watch } from "vue";
+import { computed, nextTick, ref, useId, watch } from "vue";
 import { generate, type Answer } from "./Fehlertext.ts";
 
 const props = defineProps<{
@@ -112,6 +112,7 @@ const emit = defineEmits<{ answer: [Answer | undefined] }>();
 
 const task = computed(() => generate(props.seed, props));
 const id = useId();
+const wurzel = ref<HTMLElement | null>(null);
 const t = (key: string, werte: Record<string, string> = {}) =>
   (props.texte.find((x) => x.id === key)?.text ?? key).replace(/\{(\w+)\}/g, (_, k: string) => werte[k] ?? `{${k}}`);
 /** Die angetippten Wörter in Textreihenfolge, mit der geschriebenen Form. */
@@ -126,17 +127,27 @@ function melde(): void {
 }
 function tippe(i: number): void {
   if (gewaehlt.value.some((g) => g.wort === i)) gewaehlt.value = gewaehlt.value.filter((g) => g.wort !== i);
-  else gewaehlt.value = [...gewaehlt.value, { wort: i, text: "" }].sort((a, b) => a.wort - b.wort);
+  else {
+    gewaehlt.value = [...gewaehlt.value, { wort: i, text: "" }].sort((a, b) => a.wort - b.wort);
+    // E04: Das Feld erscheint unter dem Text, auf dem Handy außerhalb des Bildschirms: Fokus und Scrollen dorthin.
+    void nextTick(() => {
+      const feld = wurzel.value?.querySelector<HTMLInputElement>(`[id="${id}-${i}"]`);
+      feld?.scrollIntoView({ block: "center" });
+      feld?.focus();
+    });
+  }
   melde();
 }
 const istGewaehlt = (i: number) => gewaehlt.value.some((g) => g.wort === i);
 </script>
 
 <template>
-  <div class="fehlertext">
+  <div ref="wurzel" class="fehlertext">
     <p class="ft-auftrag">{{ task.auftrag }}</p>
     <p class="ft-text" :aria-label="t('fehlertext.text')">
       <template v-for="(w, i) in task.woerter" :key="i"
+        ><sup v-if="i === 0 || task.woerter[i - 1]?.satz !== w.satz" class="ft-satz" aria-hidden="true"
+          >{{ w.satz }} </sup
         ><button v-if="w.antippbar" type="button" class="ft-wort" :aria-pressed="istGewaehlt(i)" @click="tippe(i)">
           <span v-if="istGewaehlt(i)" aria-hidden="true">➜ </span>{{ w.text }}</button
         ><span v-else>{{ w.text }}</span
@@ -177,6 +188,11 @@ const istGewaehlt = (i: number) => gewaehlt.value.some((g) => g.wort === i);
   margin: 0;
   font-size: 1.1rem;
   line-height: 2.6;
+}
+.ft-satz {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--page-muted);
 }
 .ft-wort {
   min-height: 2.75rem;

@@ -121,9 +121,12 @@
   }
 - {
     id: sz.nachkonj.zuviel,
-    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Das Zeichen trennt „{a}“ von dem, was es verbindet. Probe: Passt hier „und“ oder „oder“ dazwischen? Dann ist das Zeichen überflüssig.",
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): „{a}“ gehört zu dem, was danach kommt. Dazwischen steht kein Zeichen.",
   }
-- { id: sz.nachkonj.anders, text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Dieses Zeichen passt hier nicht." }
+- {
+    id: sz.nachkonj.anders,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): „{a}“ gehört zu dem, was danach kommt. Dieses Zeichen passt hier nicht.",
+  }
 - {
     id: sz.glied.zuviel,
     text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Das sind verschiedene Satzglieder, nicht gleichrangig. Probe: Kann „und“ dazwischen stehen, ohne dass sich der Satz ändert? Nein. Dann trennt hier nichts.",
@@ -139,7 +142,7 @@
 - { id: sz.sondern.anders, text: "Lücke {nr} (vor „{b}“): Dieses Zeichen passt hier nicht. Denk an den Gegensatz." }
 - {
     id: sz.ende.fehlt,
-    text: "Lücke {nr} (nach „{a}“): Hier könnte ein Satz enden. Probe: Hat der Satz sein gebeugtes Verb schon, und beginnt danach ein neuer Satz mit einem Großbuchstaben? Frage: Will der Satz etwas mitteilen, etwas wissen oder etwas verlangen?",
+    text: "Lücke {nr} (nach „{a}“): Probe: Ist der Satz hier zu Ende? Dann frag: Will er etwas mitteilen, etwas wissen oder etwas verlangen? Schau auf das gebeugte Verb und auf das erste Wort.",
   }
 - {
     id: sz.ende.anders,
@@ -169,7 +172,7 @@
   }
 - {
     id: sz.rede-schluss-vorn.anders,
-    text: "Lücke {nr} (nach „{a}“): Die Rede endet, und der Satz auch. Probe: Das Zeichen der Rede gehört zur Rede. Wo steht es im Verhältnis zum schließenden Anführungszeichen?",
+    text: "Lücke {nr} (nach „{a}“): Die Rede endet, und der Satz auch. Das Zeichen der Rede gehört zur Rede. Welches Zeichen passt zur Satzart der Rede, und wo steht es im Verhältnis zum schließenden Anführungszeichen?",
   }
 - {
     id: sz.rede-schluss-komma.fehlt,
@@ -177,7 +180,7 @@
   }
 - {
     id: sz.rede-schluss-komma.anders,
-    text: "Lücke {nr} (nach „{a}“): Die Rede endet, der Satz nicht. Probe: Ein Satz kann nicht mitten drin einen Punkt haben. Welche Zeichen stehen hier, und in welcher Reihenfolge?",
+    text: "Lücke {nr} (nach „{a}“): Die Rede endet, der Satz geht weiter. Welche Zeichen brauchst du hier, und in welcher Reihenfolge? Was zur Rede gehört, steht vor dem schließenden Anführungszeichen.",
   }
 - {
     id: sz.rede-mitte-komma.fehlt,
@@ -185,7 +188,7 @@
   }
 - {
     id: sz.rede-mitte-komma.anders,
-    text: "Lücke {nr} (nach „{a}“): Hier geht die Rede weiter. Probe: Der Begleitsatz ist eingeschoben, also gehört etwas vor und etwas nach ihn. Wie beginnt die Rede wieder?",
+    text: "Lücke {nr} (nach „{a}“): Hier geht die Rede weiter. Der Begleitsatz ist eingeschoben, also gehört etwas vor ihn und etwas nach ihm. Wie beginnt die Rede wieder?",
   }
 - { id: sz.rede-ende.fehlt, text: "Lücke {nr} (am Satzende): Frage: Wo endet der Satz, und was will er?" }
 - {
@@ -272,7 +275,7 @@
 # ---------- E04: Fehlertext (Kopie aus lernapps/deutsch-zeitformen, Texte für die Quelle zeichen). Platzhalter: {satz}, {wort}, {antwort}, {anzahl}, {richtig}
 - {
     id: fehlertext.auftrag.zeichen,
-    text: "Im Text fehlt ein Zeichen, oder es steht eines zu viel. Tipp das Wort an, bei dem etwas nicht stimmt, und schreib es mit dem richtigen Zeichen dahinter.",
+    text: "Im Text fehlt ein Zeichen, oder es steht eines zu viel. Tipp das Wort an, bei dem etwas nicht stimmt. Schreib es dann mit dem Zeichen, das dahinter stehen muss. Steht ein Zeichen zu viel, schreib das Wort ohne Zeichen.",
   }
 - { id: fehlertext.text, text: Text }
 - { id: fehlertext.angetippt, text: angetippt }
@@ -280,7 +283,7 @@
 - { id: fehlertext.keine, text: "Tipp zuerst ein Wort an, bei dem etwas nicht stimmt." }
 - {
     id: fehlertext.richtig,
-    text: "Satz {satz}: Hinter „{wort}“ steht schon das richtige Zeichen. Lass es stehen und tipp es noch einmal an.",
+    text: "Satz {satz}: Bei „{wort}“ ist nichts falsch. Tipp das Wort noch einmal an, dann ist es nicht mehr gewählt.",
   }
 - {
     id: fehlertext.leer,
@@ -288,7 +291,7 @@
   }
 - {
     id: fehlertext.form,
-    text: "Satz {satz}: Bei „{wort}“ ist die Stelle richtig. „{antwort}“ ist aber noch nicht richtig. Probe: Passt „und“ dazwischen? Zähle die Pfosten. Was steht danach?",
+    text: "Satz {satz}: Bei „{wort}“ ist die Stelle richtig. „{antwort}“ ist aber noch nicht richtig. Lies den Satz noch einmal mit den Fragen der Checkliste: Wo endet er, was steht gleichrangig, wo beginnt ein neuer Satz?",
   }
 - {
     id: fehlertext.fehlt.eine,

@@ -220,8 +220,11 @@ watch(task, () => {
 .cl-pruefen {
   margin: 0.75rem 0;
   padding: 0.5rem 0.75rem;
-  border: 2px solid var(--page-border);
-  border-radius: 0.4rem;
+  border: 0;
+  border-left: 4px solid var(--page-border);
+}
+.cl-pruefen legend {
+  padding: 0;
 }
 .cl-urteile,
 .cl-stelle {

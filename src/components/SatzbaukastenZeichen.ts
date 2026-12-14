@@ -201,6 +201,8 @@ function satzInArt(plan: Bauplan, art: string, seed: number, lex: Lexikon, plaen
     const pfosten = neu.woerter[neu.teilsaetze[0]?.finit ?? 0];
     if ((fw === "wer" || fw === "was") && neu.karten[0]?.rolle === "subjekt" && pfosten?.merkmale.numerus === "pl")
       continue;
+    // „Mal den Elefanten!“ wirkt wie das Adverb „mal“, nicht wie die Befehlsform von „malen“: überspringen.
+    if (neu.woerter[0]?.text.toLowerCase() === "mal") continue;
     return neu;
   }
   throw new Error(`Bauplan ${plan.id}: kein Satz in der Satzart ${art}`);
@@ -321,7 +323,8 @@ function rede(
     };
   }
   // mitte: Die Rede wird nach dem ersten oder zweiten Satzglied geteilt.
-  const k = z.wahl(teilungen);
+  // Lieber nach dem Pfosten teilen („Ich werde“ … besser: „Du siehst“, sagte die Mutter, „recht gut aus.“), selten nach dem Subjekt.
+  const k = teilungen.includes(2) && z.zahl() < 0.75 ? 2 : z.wahl(teilungen);
   karten.push(
     { text: texte.slice(0, k).join(" "), pfosten: false, rolle: "rede" },
     { text: hinten, pfosten: false, rolle: "begleit" },

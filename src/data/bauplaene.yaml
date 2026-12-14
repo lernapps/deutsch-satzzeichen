@@ -715,4 +715,4 @@
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
-    - { rolle: adverbiale, form: [adverb], adverbart: [art, zeit] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [ort] }
