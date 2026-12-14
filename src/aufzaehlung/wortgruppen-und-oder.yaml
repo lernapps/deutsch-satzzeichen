@@ -1,0 +1,108 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wortgruppen, „oder“ und Gegensatz
+description: "Auch Wortgruppen werden getrennt. Vor „aber“ und „sondern“ steht ein Komma, vor „und“ und „oder“ nicht."
+competencies: [komma-aufzaehlung]
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Diesmal sind die Glieder länger, oder sie stehen im Gegensatz. Setze die Kommas und den Punkt. Prüfe bei jeder
+          Lücke mit der „und“-Probe, ob die Karten gleichrangig sind.
+      - type: vue-component
+        id: gruppen-einstieg
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [reihe-gruppe, reihe-sondern]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["", "", ",", "", "."], seed: 1 }
+          rejected:
+            - { answer: ["", "", "", "", "."], seed: 1 }
+  - type: section
+    id: regel
+    title: Gegensatz trennt immer
+    blocks:
+      - type: text
+        text: |
+          Eine **Wortgruppe** wie „ein leises Klavier“ ist eine Karte und kann gleichrangig neben einer anderen stehen. Die
+          „und“-Probe gilt für die ganze Gruppe. Zwischen den Wörtern einer Gruppe steht nie ein Komma.
+
+          **„oder“** verbindet wie „und“. Davor steht kein Komma. Anders ist es bei **„aber“** und **„sondern“**: Sie
+          drücken einen **Gegensatz** aus. Die „und“-Probe passt hier nicht. Vor ihnen steht immer ein Komma. Dasselbe gilt
+          für „doch“ und „jedoch“.
+      - type: table
+        caption: Verbindungswörter und das Komma
+        header: ["Verbindungswort", "Beispiel", "Komma davor"]
+        rows:
+          - ["und, oder", "Der Igel kauft einen Apfel oder eine Birne.", "nein"]
+          - ["aber, doch, jedoch", "Der Igel kauft einen Apfel, aber keine Birne.", "ja"]
+          - ["nicht … sondern", "Der Igel kauft nicht einen Apfel, sondern eine Birne.", "ja"]
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: sondern-komma
+        text: Welcher Satz ist richtig geschrieben?
+        options:
+          - text: Der Hase kauft nicht Brot, sondern Milch.
+            correct: true
+            info: Vor „sondern“ steht ein Komma. „sondern“ drückt einen Gegensatz aus.
+          - text: Der Hase kauft nicht Brot sondern Milch.
+            correct: false
+            info: Vor „sondern“ fehlt das Komma. „sondern“ gehört nicht zu „und“ und „oder“.
+          - text: Der Hase kauft nicht, Brot sondern Milch.
+            correct: false
+            info: Das Komma steht an der falschen Stelle. Es trennt Gegensätze, nicht Verb und Objekt.
+        explanation: Vor „aber“, „doch“, „jedoch“ und „sondern“ steht immer ein Komma, weil sie einen Gegensatz ausdrücken.
+      - type: multiple-choice
+        id: oder-wortgruppen
+        text: Welche Sätze sind richtig geschrieben?
+        options:
+          - text: Die Eule sucht einen Ball, eine Mütze oder einen Hut.
+            correct: true
+            info: Das Komma trennt „einen Ball“ und „eine Mütze“. Vor „oder“ steht keins.
+          - text: Die Eule sucht einen Ball, eine Mütze, oder einen Hut.
+            correct: false
+            info: Vor „oder“ steht kein Komma. „oder“ verbindet schon.
+          - text: Die Eule sucht einen Ball eine Mütze oder einen Hut.
+            correct: false
+            info: Zwischen „einen Ball“ und „eine Mütze“ fehlt ein Komma. Dort passt „und“, und kein „und“ steht da.
+          - text: Die Eule sucht einen Ball, aber keinen Hut.
+            correct: true
+            info: Vor „aber“ steht ein Komma, weil es einen Gegensatz ausdrückt.
+        explanation: Ein Komma steht zwischen gleichrangigen Gruppen ohne „und“ oder „oder“ und immer vor „aber“ und „sondern“.
+  - type: section
+    id: rueckblick
+    title: Deine Checkliste wächst
+    blocks:
+      - type: text
+        text: |
+          Du hast jetzt drei Fragen, die du an jeden Text stellen kannst. Die neue Frage steht unten. Mit dieser Liste
+          prüfst du auf der nächsten Seite einen ganzen Text.
+      - type: vue-component
+        id: checkliste-anzeigen
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 3
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: |
+          Die Komma-Checkliste hat drei Fragen. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was
+          der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den
+          Begleitsatz? 3. Steht Gleichrangiges nebeneinander? Dann trennt ein Komma es, außer „und“ oder „oder“ verbindet es
+          schon. Die dritte Frage ist neu.

@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Komma bei Aufzählungen
 summary: Wenn Gleichrangiges nebeneinander steht, trennst du es mit einem Komma, außer „und“ oder „oder“ verbindet es schon.
-pages: [gleichrangig]
+pages: [gleichrangig, wortgruppen-und-oder, aufzaehlung-fehler]
