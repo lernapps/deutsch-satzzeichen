@@ -75,7 +75,7 @@ Zeichen bei wörtlicher Rede, wenn der Begleitsatz vorn oder hinten steht:
 - vorn | Der Igel sagt: „Ich komme morgen.“ | Doppelpunkt, „ vor der Rede, Punkt der Rede und “
 - hinten | „Ich komme morgen“, sagt der Igel. | „ vor der Rede, “ und Komma danach, Punkt nur am Ende
 
-Bild: Drei Zeilen aus Karten. Vorn: „Der Igel sagt“, Doppelpunkt, dann die Rede in Anführungszeichen mit Punkt. Hinten: die Rede in Anführungszeichen ohne Punkt, ein Komma, „sagt der Igel“ und ein Punkt. In der Mitte: „Ich komme“, Komma, „sagt der Igel“, Komma, „morgen.“. Der Begleitsatz hat einen gestrichelten Rahmen. Bildunterschrift: Der Begleitsatz (gestrichelt) vorn, hinten und in der Mitte. Die Zeichen wandern mit.
+Bild: Drei Zeilen aus Karten. Vorn: „Der Igel sagt“, Doppelpunkt, dann die Rede in Anführungszeichen mit Punkt. Hinten: die Rede in Anführungszeichen ohne Punkt, ein Komma, „sagt der Igel“ und ein Punkt. In der Mitte: „Ich komme“, Komma, „sagt der Igel“, Komma, „morgen.“. Der Begleitsatz hat einen gestrichelten Rahmen. Bildunterschrift: Der Begleitsatz (gestrichelt) vorn und hinten. Die Zeile „in der Mitte“ zeigt die nächste Seite.
 
 - **wörtliche Rede**: Wörtliche Rede gibt genau wieder, was jemand gesagt hat. Sie steht in Anführungszeichen.
 

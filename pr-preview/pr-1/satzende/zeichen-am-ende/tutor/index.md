@@ -279,11 +279,11 @@ Nr. | Satz | Lösung
 - Aufgabe: Welches Zeichen steht am Ende von „Der Igel fragt, ob der Zug pünktlich ist“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Punkt – Der ganze Satz teilt mit, was der Igel fragt. Die Frage steckt im Nebensatz, der Hauptsatz ist eine Aussage.
+  - ✓ Punkt – Der ganze Satz teilt mit, was der Igel fragt. Er stellt selbst keine Frage. Darum endet er mit einem Punkt.
   - ✗ Fragezeichen – Das Einleitewort „ob“ steht mitten im Satz und leitet einen Nebensatz ein. Der Pfosten „fragt“ steht an zweiter Stelle. Der Satz teilt etwas mit.
   - ✗ Ausrufezeichen – Nachdruck oder eine Aufforderung wird hier nicht verlangt.
 - Lösung: Punkt
-- Erklärung: Das Zeichen richtet sich nach dem ganzen Satz. Der Hauptsatz „Der Igel fragt“ teilt etwas mit, darum steht ein Punkt am Ende.
+- Erklärung: Das Zeichen richtet sich nach dem ganzen Satz. Der Satz teilt mit, was der Igel fragt, darum steht ein Punkt am Ende.
 - Link: [../?via=tutor#indirekte-frage](../?via=tutor#indirekte-frage)
 
 ### Aufgabe satzart-zeichen
@@ -291,5 +291,5 @@ Nr. | Satz | Lösung
 - Aufgabe: Welches Zeichen steht am Ende dieser Sätze?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Die Eule schläft heute – Punkt; Schläft die Eule heute – Fragezeichen; Hör sofort auf damit – Ausrufezeichen
-- Erklärung: Die Satzart bestimmt das Zeichen. Eine Aussage endet mit einem Punkt, eine Frage mit einem Fragezeichen und eine Aufforderung mit Nachdruck mit einem Ausrufezeichen.
+- Erklärung: Die Satzart bestimmt das Zeichen. Eine Aussage endet mit einem Punkt, eine Frage mit einem Fragezeichen. Bei einer dringenden Aufforderung steht ein Ausrufezeichen; eine ruhige Aufforderung darf mit einem Punkt enden.
 - Link: [../?via=tutor#satzart-zeichen](../?via=tutor#satzart-zeichen)

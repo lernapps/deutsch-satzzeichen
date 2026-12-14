@@ -267,7 +267,7 @@ Nr. | Satz | Lösung | F4 | F5 | F6 | F7
 
 ### Aufgabe probe-und
 
-- Aufgabe: Der Hase kauft Brot Milch und Eier. Zwischen welchen Karten steht ein Komma?
+- Aufgabe: Der Hase kauft Brot Milch und Eier. Zwischen welchen Karten gehört ein Komma hin?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Der Hase | kauft – Zwischen „Der Hase“ und „kauft“ passt „und“ nicht. Das sind verschiedene Satzglieder, nicht gleichrangig.
