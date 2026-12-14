@@ -292,12 +292,12 @@ Prüfbare Annahmen: `zeichen` hängt am Satzbaukasten-Kern (nur Hauptsatz-/`verb
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit; Checkpoints research, plan, Musterseite und Veröffentlichen bestätigt (durch den Orchestrator, Freigabe des Menschen zur Veröffentlichung); in Commit gemergt (344cb88), Deploy geprüft.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Vier Nachrichten des Orchestrators nach dem Plan: Freigabe der Musterseite, Satzarten, Nebensatz, Fehlertext bereit; Benennung „Satzzeichen-Checkliste“; Freigabe zum Veröffentlichen.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+Seitenzahl je Kapitel (14 Seiten statt der Kapitel allein); Fehlertext-Eingabe als Wort mit Zeichen („Äpfel,“); „!“ bei Aussage als freiwillig (später mit dem Orchestrator bestätigt); Komma vor „denn“ aus § 70 abgeleitet (bestätigt); `anzeigen` der Checkliste als eigene Komponente (README-Regel); Selbsteinschätzung je Kapitel mit je 2 bis 4 Schritten.
