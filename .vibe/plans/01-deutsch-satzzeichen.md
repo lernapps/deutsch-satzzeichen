@@ -229,8 +229,9 @@ Prüfbare Annahmen: `zeichen` hängt am Satzbaukasten-Kern (nur Hauptsatz-/`verb
 <!-- tasks: pattern (4 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Orchestrator: Die übrigen Seiten dürfen dem Muster folgen. Zweite Kartenaufgabe soll sich unterscheiden (reihe-gruppe oder oder-Aufzählungen). denn: Komma Pflicht, aus der Systematik des Regelwerks abgeleitet, in der Fachprüfung so nennen.
 - [ ] Checkliste (K-02) bauen: Checkliste.vue/.ts/.test.ts, Modi anzeigen und pruefen, Daten komma-checkliste.yaml (4 Fragen, Mängelkatalog); Seite aufzaehlung/wortgruppen-und-oder.
 - [ ] Kapitel aufzaehlung abschließen: Seite aufzaehlung-fehler (Checkliste pruefen, Frage 3); Fehlertext nur, wenn der Orchestrator ihn freigibt.
 - [ ] Kapitel woertliche-rede: SatzbaukastenZeichen um Rede mit Begleitsatz vorn/hinten/Mitte ergänzen, Baupläne begleit in YAML; Seiten begleitsatz-vorn-hinten, begleitsatz-mitte, zeichen-wandern; Frage 2 der Checkliste.

@@ -68,13 +68,17 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: text
+        text: |
+          Auch ganze Wortgruppen können gleichrangig sein, zum Beispiel „ein leises Klavier“. Eine Wortgruppe ist eine Karte.
+          Die „und“-Probe gilt für die ganze Karte.
       - type: vue-component
-        id: aufzaehlung-mit-konjunktion
+        id: aufzaehlung-gruppen
         component: SatzKarten
         props:
           modus: zeichen
           zeichen: [",", "."]
-          plaene: [reihe-wort]
+          plaene: [reihe-gruppe]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -85,9 +89,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["", "", ",", ",", "", "", "."], seed: 1 }
+            - { answer: ["", "", ",", ",", ",", "."], seed: 1 }
           rejected:
-            - { answer: ["", "", ",", ",", ",", "", "."], seed: 1 }
+            - { answer: ["", "", ",", ",", "", "."], seed: 1 }
       - type: single-choice
         id: probe-und
         text: "Der Hase kauft Brot Milch und Eier. Zwischen welchen Karten steht ein Komma?"
