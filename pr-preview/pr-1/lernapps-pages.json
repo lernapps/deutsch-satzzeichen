@@ -4,10 +4,97 @@
   "recapSkip": true,
   "pages": [
     {
+      "path": "satzende/satzarten-wiederholen/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/satzarten"
+    },
+    {
+      "path": "satzende/zeichen-am-ende/",
+      "title": "Welches Zeichen steht am Ende?",
+      "competencies": [
+        "satzschlusszeichen"
+      ]
+    },
+    {
+      "path": "satzende/saetze-trennen/",
+      "title": "Wo endet ein Satz?",
+      "competencies": [
+        "satzschlusszeichen"
+      ]
+    },
+    {
+      "path": "woertliche-rede/begleitsatz-vorn-hinten/",
+      "title": "Der Begleitsatz steht vorn oder hinten",
+      "competencies": [
+        "woertliche-rede-zeichensetzen"
+      ]
+    },
+    {
+      "path": "woertliche-rede/begleitsatz-mitte/",
+      "title": "Der Begleitsatz steht in der Mitte",
+      "competencies": [
+        "woertliche-rede-zeichensetzen"
+      ]
+    },
+    {
+      "path": "woertliche-rede/zeichen-wandern/",
+      "title": "Die Zeichen wandern mit",
+      "competencies": [
+        "woertliche-rede-zeichensetzen"
+      ]
+    },
+    {
       "path": "aufzaehlung/gleichrangig/",
       "title": "Gleichrangiges trennen",
       "competencies": [
         "komma-aufzaehlung"
+      ]
+    },
+    {
+      "path": "aufzaehlung/wortgruppen-und-oder/",
+      "title": "Wortgruppen, „oder“ und Gegensatz",
+      "competencies": [
+        "komma-aufzaehlung"
+      ]
+    },
+    {
+      "path": "aufzaehlung/aufzaehlung-fehler/",
+      "title": "Einen Text mit der Checkliste prüfen",
+      "competencies": [
+        "komma-aufzaehlung"
+      ]
+    },
+    {
+      "path": "komma-saetze/satzreihe-wiederholen/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/satzreihe-und-satzgefuege"
+    },
+    {
+      "path": "komma-saetze/pfosten-zaehlen/",
+      "title": "Wie viele Pfosten hat der Satz?",
+      "competencies": [
+        "komma-satzreihe-satzgefuege"
+      ]
+    },
+    {
+      "path": "komma-saetze/satzreihe/",
+      "title": "Zwei Hauptsätze",
+      "competencies": [
+        "komma-satzreihe-satzgefuege"
+      ]
+    },
+    {
+      "path": "komma-saetze/satzgefuege/",
+      "title": "Haupt- und Nebensatz",
+      "competencies": [
+        "komma-satzreihe-satzgefuege"
+      ]
+    },
+    {
+      "path": "komma-saetze/text-pruefen/",
+      "title": "Einen ganzen Text prüfen",
+      "competencies": [
+        "komma-satzreihe-satzgefuege"
       ]
     }
   ]
