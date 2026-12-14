@@ -91,3 +91,20 @@ blocks:
             correct: false
             info: Ein Punkt steht bei einer Mitteilung. Hier steht ein Fragewort vorn.
         explanation: Das Zeichen folgt der Form des Satzes. Ein Fragewort vorn macht ihn zur Frage.
+  - type: section
+    id: rueckblick
+    title: Deine Checkliste wächst
+    blocks:
+      - type: text
+        text: |
+          Die Frage dieses Kapitels kommt in deine Komma-Checkliste. Sie wächst mit jedem Kapitel. Die neue Frage steht unten
+          mit einem Etikett.
+      - type: vue-component
+        id: checkliste-anzeige-1
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 1
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: |
+          Die Komma-Checkliste hat eine Frage. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was der Satz will? Sie ist neu.

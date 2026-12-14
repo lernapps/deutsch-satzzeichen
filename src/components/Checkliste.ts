@@ -57,14 +57,19 @@ function kaputt(muss: string, wie: string): string {
   return "";
 }
 
-export function generate(seed: number, d: PropsCheckliste): Aufgabe {
-  const fragen = geltend(d);
+/** Ein Text aus Sätzen des Satzbaukastens mit ein bis drei Mängeln (für Checkliste und Fehlertext). */
+export function textMitMaengeln(
+  seed: number,
+  d: Pick<PropsCheckliste, "plaene" | "bauplaene" | "maengel" | "fragen" | "bisKapitel" | "anzahl" | "redeverben"> &
+    Omit<Props, "modus" | "plaene">,
+  anzahl = d.anzahl ?? 4,
+): { saetze: ZSatz[]; maengel: Mangel[]; fragen: Frage[] } {
+  const fragen = geltend(d as PropsCheckliste);
   const z = zufall(seed * 9973 + 5);
   z.zahl();
   z.zahl();
-  const anzahl = d.anzahl ?? 4;
   const plaene = d.plaene;
-  // Sätze bauen, bis es genug Mängel gibt, die zu den geprüften Fragen gehören.
+  // Sätze bauen, bis es einen Mangel gibt, der zu den geprüften Fragen gehört.
   for (let versuch = 0; versuch < 30; versuch++) {
     const saetze: ZSatz[] = [];
     for (let i = 0; i < anzahl; i++) {
@@ -93,14 +98,19 @@ export function generate(seed: number, d: PropsCheckliste): Aufgabe {
       if (gewaehlt) maengel.push(z.wahl(gewaehlt.k));
     }
     maengel.sort((a, b) => a.satz - b.satz);
-    const texte = saetze.map((s, si) => {
-      const antwort = s.luecken.map((l) => l.muss);
-      for (const m of maengel) if (m.satz === si + 1) antwort[m.luecke] = m.wert;
-      return satzMitZeichen(s, antwort);
-    });
-    return { modus: "pruefen", saetze: texte, fragen, maengel, absurd: saetze.some((s) => s.absurd) };
+    return { saetze, maengel, fragen };
   }
-  throw new Error("Checkliste: kein Text mit Mangel gefunden");
+  throw new Error("Kein Text mit Mangel gefunden");
+}
+
+export function generate(seed: number, d: PropsCheckliste): Aufgabe {
+  const { saetze, maengel, fragen } = textMitMaengeln(seed, d);
+  const texte = saetze.map((s, si) => {
+    const antwort = s.luecken.map((l) => l.muss);
+    for (const m of maengel) if (m.satz === si + 1) antwort[m.luecke] = m.wert;
+    return satzMitZeichen(s, antwort);
+  });
+  return { modus: "pruefen", saetze: texte, fragen, maengel, absurd: saetze.some((s) => s.absurd) };
 }
 
 const stellenVon = (task: Aufgabe, frage: string) => task.maengel.filter((m) => m.frage === frage).map((m) => m.satz);

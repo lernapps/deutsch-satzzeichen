@@ -1,0 +1,133 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Einen ganzen Text prüfen
+description: "Mit allen vier Fragen der Komma-Checkliste prüfst du einen Text."
+competencies: [komma-satzreihe-satzgefuege]
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Du kennst jetzt vier Fragen. Mit ihnen prüfst du einen Text. Lies ihn bei jeder Frage noch einmal und achte nur
+          auf diese eine Frage. Urteile bei jeder Frage mit „erfüllt“ oder „nicht erfüllt“ und zeige bei „nicht erfüllt“
+          den Satz.
+      - type: vue-component
+        id: checkliste-text
+        component: Checkliste
+        props:
+          bisKapitel: 4
+          plaene: [zs-satzreihe, zs-gefuege, reihe-wort, rede-arten, satzende]
+          fragen: { data: checkfragen }
+          maengel: { data: checkmaengel }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                answer:
+                  {
+                    "satzende": { "urteil": "nicht-erfuellt", "stelle": 1 },
+                    "rede": { "urteil": "erfuellt" },
+                    "aufzaehlung": { "urteil": "nicht-erfuellt", "stelle": 4 },
+                    "satz": { "urteil": "nicht-erfuellt", "stelle": 3 },
+                  },
+                seed: 1,
+              }
+          rejected:
+            - {
+                answer:
+                  {
+                    "satzende": { "urteil": "erfuellt" },
+                    "rede": { "urteil": "erfuellt" },
+                    "aufzaehlung": { "urteil": "nicht-erfuellt", "stelle": 4 },
+                    "satz": { "urteil": "nicht-erfuellt", "stelle": 3 },
+                  },
+                seed: 1,
+              }
+  - type: section
+    id: regel
+    title: Die Fragen im Überblick
+    blocks:
+      - type: text
+        text: |
+          Die vier Fragen gehören zusammen. Jede stellt eine Probe an den Text: das Satzende prüfst du an der Satzart, die
+          wörtliche Rede am Begleitsatz, die Aufzählung mit der „und“-Probe, die Sätze am Pfosten. Die neue Frage steht
+          unten.
+      - type: vue-component
+        id: checkliste-anzeige
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 4
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: |
+          Die Komma-Checkliste hat vier Fragen. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was
+          der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den
+          Begleitsatz? 3. Steht Gleichrangiges nebeneinander? Dann trennt ein Komma es, außer „und“ oder „oder“ verbindet es
+          schon. 4. Wie viele gebeugte Verben hat der Satz, und trennt ein Komma die Sätze? Die vierte Frage ist neu.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: fehler-text
+        component: Fehlertext
+        props:
+          quelle: zeichen
+          saetze: 4
+          bisKapitel: 4
+          plaene: [zs-satzreihe, zs-gefuege, reihe-wort, satzende]
+          fragen: { data: checkfragen }
+          maengel: { data: checkmaengel }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                answer:
+                  [
+                    { "wort": 5, "text": "Gitarre?" },
+                    { "wort": 23, "text": "schläft." },
+                    { "wort": 28, "text": "Lampe," },
+                  ],
+                seed: 1,
+              }
+          rejected:
+            - {
+                answer:
+                  [
+                    { "wort": 5, "text": "Gitarre" },
+                    { "wort": 23, "text": "schläft" },
+                    { "wort": 28, "text": "Lampe" },
+                  ],
+                seed: 1,
+              }
+      - type: single-choice
+        id: text-frage-4
+        text: "Der Text sagt: „Der Hase kauft Brot, denn die Eule hat Hunger.“ Ist Frage 4 erfüllt?"
+        options:
+          - text: Ja, zwei Pfosten und ein Komma dazwischen
+            correct: true
+            info: „kauft“ und „hat“ sind zwei gebeugte Verben. Die Hauptsätze sind durch „denn“ verbunden, und davor steht das Komma.
+          - text: Nein, das Komma gehört nicht vor „denn“
+            correct: false
+            info: Vor „denn“ steht ein Komma. „denn“ gehört nicht zu „und“ und „oder“.
+          - text: Nein, es fehlt ein zweites Komma am Ende
+            correct: false
+            info: Am Ende des Satzes steht der Punkt. Ein Komma gehört nur zwischen die beiden Sätze.
+        explanation: Zwei Pfosten bedeuten zwei Sätze, und zwischen zwei Hauptsätzen mit „denn“ steht ein Komma.

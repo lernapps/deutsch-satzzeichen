@@ -269,3 +269,33 @@
 - { id: chk.saetze, text: Der Text }
 - { id: chk.satz, text: "Satz {satz}" }
 - { id: chk.template, text: "Prüfe den Text mit der Komma-Checkliste: {Text}" }
+# ---------- E04: Fehlertext (Kopie aus lernapps/deutsch-zeitformen, Texte für die Quelle zeichen). Platzhalter: {satz}, {wort}, {antwort}, {anzahl}, {richtig}
+- {
+    id: fehlertext.auftrag.zeichen,
+    text: "Im Text fehlt ein Zeichen, oder es steht eines zu viel. Tipp das Wort an, bei dem etwas nicht stimmt, und schreib es mit dem richtigen Zeichen dahinter.",
+  }
+- { id: fehlertext.text, text: Text }
+- { id: fehlertext.angetippt, text: angetippt }
+- { id: fehlertext.feld, text: "„{wort}“ (Satz {satz}) mit dem richtigen Zeichen dahinter" }
+- { id: fehlertext.keine, text: "Tipp zuerst ein Wort an, bei dem etwas nicht stimmt." }
+- {
+    id: fehlertext.richtig,
+    text: "Satz {satz}: Hinter „{wort}“ steht schon das richtige Zeichen. Lass es stehen und tipp es noch einmal an.",
+  }
+- {
+    id: fehlertext.leer,
+    text: "Satz {satz}: Hinter „{wort}“ stimmt etwas nicht. Schreib das Wort mit dem Zeichen, das dahinter stehen muss, in das Feld.",
+  }
+- {
+    id: fehlertext.form,
+    text: "Satz {satz}: Bei „{wort}“ ist die Stelle richtig. „{antwort}“ ist aber noch nicht richtig. Probe: Passt „und“ dazwischen? Zähle die Pfosten. Was steht danach?",
+  }
+- {
+    id: fehlertext.fehlt.eine,
+    text: "Eine Stelle fehlt noch. Lies jeden Satz noch einmal und stell die Fragen der Checkliste.",
+  }
+- {
+    id: fehlertext.fehlt,
+    text: "{anzahl} Stellen fehlen noch. Lies jeden Satz noch einmal und stell die Fragen der Checkliste.",
+  }
+- { id: fehlertext.loesung, text: "Satz {satz}: statt „{wort}“ richtig „{richtig}“." }

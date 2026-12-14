@@ -65,6 +65,38 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: vue-component
+        id: fehler-aufzaehlung
+        component: Fehlertext
+        props:
+          quelle: zeichen
+          saetze: 4
+          bisKapitel: 3
+          plaene: [reihe-wort, reihe-gruppe, reihe-sondern]
+          fragen: { data: checkfragen }
+          maengel: { data: checkmaengel }
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - {
+                answer:
+                  [{ "wort": 6, "text": "Bilder." }, { "wort": 17, "text": "Hunde," }, { "wort": 27, "text": "Park," }],
+                seed: 1,
+              }
+          rejected:
+            - {
+                answer:
+                  [{ "wort": 6, "text": "Bilder" }, { "wort": 17, "text": "Hunde" }, { "wort": 27, "text": "Park" }],
+                seed: 1,
+              }
       - type: multiple-choice
         id: komma-zu-viel-oder-fehlt
         text: Welche Sätze erfüllen Frage 3 der Checkliste nicht?
