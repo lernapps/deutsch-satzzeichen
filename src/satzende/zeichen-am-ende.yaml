@@ -31,7 +31,7 @@ blocks:
           accepted:
             - { answer: ["."], seed: 1 }
           rejected:
-            - { answer: [""], seed: 1 }
+            - { answer: ["?"], seed: 1 }
   - type: section
     id: regel
     title: Was will der Satz?
@@ -45,7 +45,11 @@ blocks:
         caption: Das Zeichen am Satzende nach der Satzart
         header: ["Der Satz will …", "Beispiel", "Zeichen am Ende"]
         rows:
-          - ["etwas mitteilen (Aussage)", "Der Igel kauft einen Apfel.", "Punkt"]
+          - [
+              "etwas mitteilen (Aussage)",
+              "Der Igel kauft einen Apfel.",
+              "Punkt (bei besonderem Nachdruck auch Ausrufezeichen)",
+            ]
           - ["etwas wissen (Frage)", "Kauft der Igel einen Apfel? Was kauft der Igel?", "Fragezeichen"]
           - ["etwas verlangen (Aufforderung)", "Kauf einen Apfel!", "Ausrufezeichen oder Punkt"]
       - type: text
@@ -54,13 +58,13 @@ blocks:
           ist auch richtig, wenn die Aufforderung ruhig gemeint ist: „Komm bitte morgen.“
       - type: definition
         term: Zaun
-        explanation: Ein Zaun ist ein Satzzeichen. Er steht zwischen zwei Karten oder am Satzende und trennt oder schließt ab.
+        explanation: "Ein Zaun ist ein Satzzeichen (Fachwort: Satzzeichen). Er steht zwischen zwei Karten oder am Satzende und trennt oder schließt ab."
       - type: definition
         term: Pfosten
-        explanation: Der Pfosten ist das gebeugte Verb eines Satzes. Jeder Satz hat genau einen Pfosten.
+        explanation: "Der Pfosten ist das gebeugte Verb eines Satzes (Fachwort: Prädikat). Zu jedem Satz gehört ein Pfosten."
       - type: definition
         term: Karte
-        explanation: Eine Karte ist ein Satzglied. Was beim Umstellen zusammenbleibt, ist eine Karte.
+        explanation: "Eine Karte ist ein Satzglied (Fachwort: Satzglied). Was beim Umstellen zusammenbleibt, ist eine Karte."
   - type: section
     id: uebung
     title: Übung
@@ -85,14 +89,14 @@ blocks:
           accepted:
             - { answer: ["."], seed: 1 }
           rejected:
-            - { answer: [""], seed: 1 }
+            - { answer: ["?"], seed: 1 }
       - type: single-choice
         id: frage-oder-aussage
-        text: Welches Zeichen steht am Ende von „Wem schenkt der Pinguin den Wollschal“?
+        text: Welches Zeichen steht am Ende von „Wann fährt der Zug“?
         options:
           - text: Fragezeichen
             correct: true
-            info: „Wem“ ist ein Fragewort. Der Satz will etwas wissen. Darum steht am Ende ein Fragezeichen.
+            info: „Wann“ ist ein Fragewort. Der Satz will etwas wissen. Darum steht am Ende ein Fragezeichen.
           - text: Punkt
             correct: false
             info: Ein Punkt steht, wenn der Satz etwas mitteilt. Dieser Satz fragt aber.
@@ -109,7 +113,7 @@ blocks:
             info: Der ganze Satz teilt mit, was der Igel fragt. Die Frage steckt im Nebensatz, der Hauptsatz ist eine Aussage.
           - text: Fragezeichen
             correct: false
-            info: Das Fragewort „ob“ steht mitten im Satz. Der Pfosten „fragt“ steht an zweiter Stelle. Der Satz teilt etwas mit.
+            info: Das Einleitewort „ob“ steht mitten im Satz und leitet einen Nebensatz ein. Der Pfosten „fragt“ steht an zweiter Stelle. Der Satz teilt etwas mit.
           - text: Ausrufezeichen
             correct: false
             info: Nachdruck oder eine Aufforderung wird hier nicht verlangt.
@@ -118,10 +122,10 @@ blocks:
         id: satzart-zeichen
         text: Welches Zeichen steht am Ende dieser Sätze?
         pairs:
-          - left: Der Igel kauft einen Apfel
+          - left: Die Eule schläft heute
             right: Punkt
-          - left: Kauft der Igel einen Apfel
+          - left: Schläft die Eule heute
             right: Fragezeichen
-          - left: Kauf einen Apfel, bitte, jetzt gleich
+          - left: Hör sofort auf damit
             right: Ausrufezeichen
         explanation: Die Satzart bestimmt das Zeichen. Eine Aussage endet mit einem Punkt, eine Frage mit einem Fragezeichen und eine Aufforderung mit Nachdruck mit einem Ausrufezeichen.

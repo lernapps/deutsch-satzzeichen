@@ -683,14 +683,14 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz], teile: [einfach, einfach] }
+  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz], teile: [einfach-adverb, einfach] }
   glieder: []
   extra: { zeichen: { art: teilsaetze, stellung: [mitte] } }
 - id: zs-gefuege
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz], teile: [einfach, einfach] }
+  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz], teile: [einfach-adverb, einfach] }
   glieder: []
   extra: { zeichen: { art: teilsaetze, stellung: [vorn, hinten, mitte] } }
 - id: zs-dass
@@ -704,6 +704,15 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz, zeit], teile: [einfach, einfach] }
+  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz, zeit], teile: [einfach-adverb, einfach] }
   glieder: []
   extra: { zeichen: { art: teilsaetze, stellung: [vorn, hinten, mitte] } }
+# Hauptsatz mit Adverb hinter dem Pfosten, damit ein Nebensatz in der Mitte natürlich klingt („Der Igel schläft, weil die Eule wacht, tief.“).
+- id: einfach-adverb
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [art, zeit] }

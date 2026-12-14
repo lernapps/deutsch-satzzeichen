@@ -32,7 +32,7 @@ blocks:
           accepted:
             - { answer: ["„", "“,", ",„", ".“"], seed: 1 }
           rejected:
-            - { answer: ["„", "“,", ",", ".“"], seed: 1 }
+            - { answer: ["", "“,", ",„", ".“"], seed: 1 }
   - type: section
     id: regel
     title: Der Begleitsatz ist eingeschoben

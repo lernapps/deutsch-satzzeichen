@@ -194,7 +194,14 @@ function satzInArt(plan: Bauplan, art: string, seed: number, lex: Lexikon, plaen
   for (let k = 0; k < 60; k++) {
     const satz = baue(plan, seed + k * 7919, lex, plaene);
     const neu = inSatzart(satz, art as Satzart, seed + k, lex);
-    if (neu) return neu;
+    if (!neu) continue;
+    // „Wer“ und „was“ als Subjekt verlangen die dritte Person Singular („Wer trägt die Eier?“). Der Satz aus
+    // SatzbaukastenSatzarten.ts behält aber das Verb im Plural; solche Sätze werden hier übersprungen.
+    const fw = neu.extra?.["fragewort"];
+    const pfosten = neu.woerter[neu.teilsaetze[0]?.finit ?? 0];
+    if ((fw === "wer" || fw === "was") && neu.karten[0]?.rolle === "subjekt" && pfosten?.merkmale.numerus === "pl")
+      continue;
+    return neu;
   }
   throw new Error(`Bauplan ${plan.id}: kein Satz in der Satzart ${art}`);
 }
@@ -202,7 +209,9 @@ function satzInArt(plan: Bauplan, art: string, seed: number, lex: Lexikon, plaen
 /** Das Zeichen am Ende eines Satzes und die auch richtigen: Aufforderung mit Ausrufezeichen oder Punkt (§ 68 E1). */
 function endeZeichen(satz: Satz): { muss: string; darf: string[] } {
   const muss = satz.luecken[satz.luecken.length - 1]?.muss || ".";
-  return { muss, darf: muss === "!" ? ["."] : [] };
+  // Aufforderung: Ausrufezeichen oder Punkt (§ 68 E1, § 67 E1). Aussage: Punkt; mit besonderem Nachdruck darf ein
+  // Ausrufezeichen stehen (§ 68 E1).
+  return { muss, darf: muss === "!" ? ["."] : muss === "." ? ["!"] : [] };
 }
 
 /** Ein oder mehrere Sätze, nur am Satzende liegen Lücken (Satzschlusszeichen). */

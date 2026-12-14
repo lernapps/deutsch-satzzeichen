@@ -28,3 +28,12 @@ blocks:
     text: |
       Das Komma zwischen gleichrangigen Hauptsätzen kennst du schon von der Aufzählung: Es ist dieselbe Reihung, nur
       zwischen Sätzen. Die Seite [Gleichrangiges trennen](/aufzaehlung/gleichrangig/) zeigt die „und“-Probe.
+  - type: self-test
+    question: Welcher Satz ist ein Satzgefüge?
+    options:
+      - text: Der Igel schläft, die Eule wacht.
+        correct: false
+        info: Beide Teile sind Hauptsätze mit dem Pfosten an zweiter Stelle. Das ist eine Satzreihe.
+      - text: Der Igel schläft, weil die Eule wacht.
+        correct: true
+        info: „weil die Eule wacht“ ist ein Nebensatz. Er beginnt mit einem Einleitewort, und sein Pfosten steht am Ende.

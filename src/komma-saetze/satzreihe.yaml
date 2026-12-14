@@ -40,8 +40,8 @@ blocks:
       - type: text
         text: |
           Eine **Satzreihe** besteht aus zwei oder mehr Hauptsätzen. Die Hauptsätze sind gleichrangig, wie die Glieder
-          einer Aufzählung. Darum gilt hier dieselbe Regel: Ein Zaun trennt sie, außer „und“ oder „oder“ verbindet sie
-          schon.
+          einer Aufzählung. Darum gilt hier eine ähnliche Regel wie bei der Aufzählung: Ein Zaun trennt sie, außer „und“ oder „oder“ verbindet sie
+          schon. Für Sätze fragt die Frage 4 deiner Checkliste, für Wörter und Wortgruppen die Frage 3.
 
           Zwischen Hauptsätzen steht aber auch dann ein Komma, wenn **„aber“** oder **„denn“** sie verbindet. Diese
           Konjunktionen gehören nicht zu „und“ und „oder“. Vor „und“ und „oder“ zwischen zwei Hauptsätzen darfst du ein

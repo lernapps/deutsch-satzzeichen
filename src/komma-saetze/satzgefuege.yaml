@@ -38,7 +38,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ein **Nebensatz** ist an seinem Einleitewort und an seinem Verb am Ende zu erkennen. Er wird immer durch Komma
+          Ein **Nebensatz** ist an seinem Einleitewort (Fachwort: Konjunktion) und an seinem Verb am Ende zu erkennen. Er wird immer durch Komma
           vom Hauptsatz getrennt. Ein Komma trennt ihn auf jeder Seite, auf der der Hauptsatz weitergeht:
 
           - Steht der Nebensatz **hinten**, steht ein Komma davor.

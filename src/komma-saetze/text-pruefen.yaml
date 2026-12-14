@@ -72,7 +72,7 @@ blocks:
           Die Komma-Checkliste hat vier Fragen. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was
           der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den
           Begleitsatz? 3. Steht Gleichrangiges nebeneinander? Dann trennt ein Komma es, außer „und“ oder „oder“ verbindet es
-          schon. 4. Wie viele gebeugte Verben hat der Satz, und trennt ein Komma die Sätze? Die vierte Frage ist neu.
+          schon. 4. Wie viele gebeugte Verben mit eigenem Subjekt hat der Satz, und trennt ein Komma die Sätze? Die vierte Frage ist neu.
   - type: section
     id: uebung
     title: Übung
@@ -103,7 +103,7 @@ blocks:
                   [
                     { "wort": 5, "text": "Gitarre?" },
                     { "wort": 23, "text": "schläft." },
-                    { "wort": 28, "text": "Lampe," },
+                    { "wort": 27, "text": "immer," },
                   ],
                 seed: 1,
               }
@@ -113,7 +113,7 @@ blocks:
                   [
                     { "wort": 5, "text": "Gitarre" },
                     { "wort": 23, "text": "schläft" },
-                    { "wort": 28, "text": "Lampe" },
+                    { "wort": 27, "text": "immer" },
                   ],
                 seed: 1,
               }

@@ -31,7 +31,7 @@ blocks:
           accepted:
             - { answer: ["", "!", "", "", "."], seed: 1 }
           rejected:
-            - { answer: ["", "!", "", "", ""], seed: 1 }
+            - { answer: [",", "!", "", "", "."], seed: 1 }
   - type: section
     id: regel
     title: Den Satz am Pfosten finden
@@ -68,7 +68,7 @@ blocks:
     blocks:
       - type: single-choice
         id: grenzfall-aufforderung
-        text: „Räum bitte die Wolke in den Schrank“ ist eine Aufforderung. Welche Zeichen am Ende sind richtig?
+        text: „Bring bitte den Ball mit“ ist eine ruhige Aufforderung. Welche Zeichen am Ende sind richtig?
         options:
           - text: Nur das Ausrufezeichen
             correct: false
@@ -82,15 +82,15 @@ blocks:
         explanation: Bei einer Aufforderung entscheidet der Nachdruck, ob ein Ausrufezeichen oder ein Punkt steht.
       - type: single-choice
         id: grenzfall-frage
-        text: Welches Zeichen steht hinter „Wer will schon Hausaufgaben“?
+        text: Welches Zeichen steht hinter „Kommst du morgen“?
         options:
           - text: Fragezeichen
             correct: true
             info: "Die Form ist eine Frage: ein Fragewort vorn, der Pfosten an zweiter Stelle. Auch wenn niemand antwortet, steht ein Fragezeichen."
           - text: Punkt
             correct: false
-            info: Ein Punkt steht bei einer Mitteilung. Hier steht ein Fragewort vorn.
-        explanation: Das Zeichen folgt der Form des Satzes. Ein Fragewort vorn macht ihn zur Frage.
+            info: Ein Punkt steht bei einer Mitteilung. Hier steht der Pfosten vorn, der Satz will etwas wissen.
+        explanation: Das Zeichen folgt der Form des Satzes. Ein Pfosten vorn macht ihn zur Frage.
       - type: true-false
         id: zwei-pfosten
         text: Wenn ein Text nach einem gebeugten Verb ein neues gebeugtes Verb und einen neuen großen Anfangsbuchstaben hat, beginnt dort ein neuer Satz.

@@ -156,6 +156,8 @@ test.each(ENDE.map((p) => [p] as const))("%s: 1000 Seeds, Satzschlusszeichen nac
     // Der Satz endet nur mit dem Zeichen der Lösung.
     const text = show(solution(task), task, d, "de");
     expect(text).toMatch(/[.!?]$/);
+    // „Wer“ ist immer Subjekt im Singular, nie ein Verb im Plural („Wer tragen …“)
+    expect(satzMitZeichen(task, solution(task))).not.toMatch(/(^|[.!?] )Wer \w+en /);
   }
   expect(zeichen.has(".")).toBe(true);
 });
