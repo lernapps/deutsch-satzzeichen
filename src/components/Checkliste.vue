@@ -123,10 +123,15 @@ function zeige(id: string, satz: number): void {
   urteile.value = { ...urteile.value, [id]: { urteil: "nicht-erfuellt", stelle: satz } };
   melde();
 }
-watch(task, () => {
-  urteile.value = {};
-  emit("answer", undefined);
-});
+// Nur eine neue Aufgabennummer setzt die Eingaben zurück: Ein neu berechnetes `task` (etwa weil die Runtime Props neu
+// übergibt) darf die Wahl des Kindes nicht löschen.
+watch(
+  () => props.seed,
+  () => {
+    urteile.value = {};
+    emit("answer", undefined);
+  },
+);
 </script>
 
 <template>

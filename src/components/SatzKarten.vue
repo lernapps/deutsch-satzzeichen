@@ -174,10 +174,15 @@ function zuruecksetzen(): void {
   ansage.value = "";
 }
 zuruecksetzen();
-watch(task, () => {
-  zuruecksetzen();
-  emit("answer", undefined);
-});
+// Nur eine neue Aufgabennummer setzt die Eingaben zurück: Ein neu berechnetes `task` (etwa weil die Runtime Props neu
+// übergibt) darf die Wahl des Kindes nicht löschen.
+watch(
+  () => props.seed,
+  () => {
+    zuruecksetzen();
+    emit("answer", undefined);
+  },
+);
 
 const anzeige = (id: number, pos: number) => {
   const e = task.value.einheiten[id];

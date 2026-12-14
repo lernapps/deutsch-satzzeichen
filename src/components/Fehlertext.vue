@@ -118,9 +118,14 @@ const t = (key: string, werte: Record<string, string> = {}) =>
 /** Die angetippten Wörter in Textreihenfolge, mit der geschriebenen Form. */
 const gewaehlt = ref<{ wort: number; text: string }[]>([]);
 
-watch(task, () => {
-  gewaehlt.value = [];
-});
+// Nur eine neue Aufgabennummer setzt die Eingaben zurück: Ein neu berechnetes `task` (etwa weil die Runtime Props neu
+// übergibt) darf die Wahl des Kindes nicht löschen.
+watch(
+  () => props.seed,
+  () => {
+    gewaehlt.value = [];
+  },
+);
 
 function melde(): void {
   emit("answer", gewaehlt.value.length > 0 ? gewaehlt.value.map((g) => ({ ...g })) : undefined);
