@@ -23,7 +23,7 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 Die App übt Satzzeichen mit dem Kartenmodell: Jede Karte ist ein Satzglied, das gebeugte Verb ist ein fester Pfosten,
 ein Satzzeichen ist ein Zaun zwischen Karten oder am Satzende. Hilf dem Kind, die Probe selbst auszuführen
 (zum Beispiel: Passt „und“ zwischen die beiden Karten?), statt das Zeichen zu nennen. Das Komma vor „und“ oder „oder“
-zwischen zwei Hauptsätzen ist freiwillig (Amtliches Regelwerk, § 71 E3).
+zwischen zwei Hauptsätzen ist freiwillig (Amtliches Regelwerk, § 71 E3). Das Komma vor „aber“ steht in § 71 E2. Das Komma vor „denn“ nennt das Regelwerk nicht wörtlich; es folgt aus § 70 (gleichrangige Hauptsätze ohne „und“ oder „oder“ trennt ein Komma).
 
 ## Wo das Kind gerade ist
 
@@ -63,18 +63,18 @@ ersten Wort des Satzes.
 
 Das Zeichen am Satzende nach der Satzart:
 - Der Satz will … | Beispiel | Zeichen am Ende
-- etwas mitteilen (Aussage) | Der Igel kauft einen Apfel. | Punkt
+- etwas mitteilen (Aussage) | Der Igel kauft einen Apfel. | Punkt (bei besonderem Nachdruck auch Ausrufezeichen)
 - etwas wissen (Frage) | Kauft der Igel einen Apfel? Was kauft der Igel? | Fragezeichen
 - etwas verlangen (Aufforderung) | Kauf einen Apfel! | Ausrufezeichen oder Punkt
 
 Ein **Ausrufezeichen** gibt dem Satz besonderen Nachdruck. Bei einer Aufforderung darfst du es setzen. Ein Punkt
 ist auch richtig, wenn die Aufforderung ruhig gemeint ist: „Komm bitte morgen.“
 
-- **Zaun**: Ein Zaun ist ein Satzzeichen. Er steht zwischen zwei Karten oder am Satzende und trennt oder schließt ab.
+- **Zaun**: Ein Zaun ist ein Satzzeichen (Fachwort: Satzzeichen). Er steht zwischen zwei Karten oder am Satzende und trennt oder schließt ab.
 
-- **Pfosten**: Der Pfosten ist das gebeugte Verb eines Satzes. Jeder Satz hat genau einen Pfosten.
+- **Pfosten**: Der Pfosten ist das gebeugte Verb eines Satzes (Fachwort: Prädikat). Zu jedem Satz gehört ein Pfosten.
 
-- **Karte**: Eine Karte ist ein Satzglied. Was beim Umstellen zusammenbleibt, ist eine Karte.
+- **Karte**: Eine Karte ist ein Satzglied (Fachwort: Satzglied). Was beim Umstellen zusammenbleibt, ist eine Karte.
 
 ### Übung
 
@@ -205,7 +205,7 @@ Nr. | Satz | Lösung
 10 | Fangen / Lehrer / einen Rucksack (1) | (1) Fragezeichen. Fangen Lehrer einen Rucksack?
 11 | Finde / einen Rucksack (1) | (1) Ausrufezeichen. Finde einen Rucksack!
 12 | Gib / einer Lehrerin / einen Brief (1) | (1) Ausrufezeichen. Gib einer Lehrerin einen Brief!
-13 | Wer / finden / Lehrer (1) | (1) Fragezeichen. Wer finden Lehrer?
+13 | Was / wirft / ein Bruder (1) | (1) Fragezeichen. Was wirft ein Bruder?
 14 | Bauen / Lehrerinnen / die Badewanne (1) | (1) Fragezeichen. Bauen Lehrerinnen die Badewanne?
 15 | Babys / geben / einem Kaninchen / Briefe (1) | (1) Punkt. Babys geben einem Kaninchen Briefe.
 16 | Streichle / das Kaninchen (1) | (1) Ausrufezeichen. Streichle das Kaninchen!
@@ -219,7 +219,7 @@ Nr. | Satz | Lösung
 24 | Baut / der Freund / Regale (1) | (1) Fragezeichen. Baut der Freund Regale?
 25 | Fang / die Bälle (1) | (1) Ausrufezeichen. Fang die Bälle!
 26 | Wen / streichelt / der Opa (1) | (1) Fragezeichen. Wen streichelt der Opa?
-27 | Wer / kochen / die Möhre (1) | (1) Fragezeichen. Wer kochen die Möhre?
+27 | Wen / zeigen / die Schwestern / dem Bruder (1) | (1) Fragezeichen. Wen zeigen die Schwestern dem Bruder?
 28 | Kauft / der Freund / der Tante / die Möhren (1) | (1) Fragezeichen. Kauft der Freund der Tante die Möhren?
 29 | Ein Kind / gießt / die Blume (1) | (1) Punkt. Ein Kind gießt die Blume.
 30 | Schenken / die Nachbarn / einer Tante / einen Toaster (1) | (1) Fragezeichen. Schenken die Nachbarn einer Tante einen Toaster?
@@ -264,10 +264,10 @@ Nr. | Satz | Lösung
 
 ### Aufgabe frage-oder-aussage
 
-- Aufgabe: Welches Zeichen steht am Ende von „Wem schenkt der Pinguin den Wollschal“?
+- Aufgabe: Welches Zeichen steht am Ende von „Wann fährt der Zug“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Fragezeichen – „Wem“ ist ein Fragewort. Der Satz will etwas wissen. Darum steht am Ende ein Fragezeichen.
+  - ✓ Fragezeichen – „Wann“ ist ein Fragewort. Der Satz will etwas wissen. Darum steht am Ende ein Fragezeichen.
   - ✗ Punkt – Ein Punkt steht, wenn der Satz etwas mitteilt. Dieser Satz fragt aber.
   - ✗ Ausrufezeichen – Ein Ausrufezeichen steht bei Nachdruck oder bei einer Aufforderung. Dieser Satz fordert nichts.
 - Lösung: Fragezeichen
@@ -280,7 +280,7 @@ Nr. | Satz | Lösung
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Punkt – Der ganze Satz teilt mit, was der Igel fragt. Die Frage steckt im Nebensatz, der Hauptsatz ist eine Aussage.
-  - ✗ Fragezeichen – Das Fragewort „ob“ steht mitten im Satz. Der Pfosten „fragt“ steht an zweiter Stelle. Der Satz teilt etwas mit.
+  - ✗ Fragezeichen – Das Einleitewort „ob“ steht mitten im Satz und leitet einen Nebensatz ein. Der Pfosten „fragt“ steht an zweiter Stelle. Der Satz teilt etwas mit.
   - ✗ Ausrufezeichen – Nachdruck oder eine Aufforderung wird hier nicht verlangt.
 - Lösung: Punkt
 - Erklärung: Das Zeichen richtet sich nach dem ganzen Satz. Der Hauptsatz „Der Igel fragt“ teilt etwas mit, darum steht ein Punkt am Ende.
@@ -290,6 +290,6 @@ Nr. | Satz | Lösung
 
 - Aufgabe: Welches Zeichen steht am Ende dieser Sätze?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Der Igel kauft einen Apfel – Punkt; Kauft der Igel einen Apfel – Fragezeichen; Kauf einen Apfel, bitte, jetzt gleich – Ausrufezeichen
+- Lösung: Die Eule schläft heute – Punkt; Schläft die Eule heute – Fragezeichen; Hör sofort auf damit – Ausrufezeichen
 - Erklärung: Die Satzart bestimmt das Zeichen. Eine Aussage endet mit einem Punkt, eine Frage mit einem Fragezeichen und eine Aufforderung mit Nachdruck mit einem Ausrufezeichen.
 - Link: [../?via=tutor#satzart-zeichen](../?via=tutor#satzart-zeichen)

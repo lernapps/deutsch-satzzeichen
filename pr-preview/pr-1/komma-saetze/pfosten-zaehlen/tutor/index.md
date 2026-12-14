@@ -23,7 +23,7 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 Die App übt Satzzeichen mit dem Kartenmodell: Jede Karte ist ein Satzglied, das gebeugte Verb ist ein fester Pfosten,
 ein Satzzeichen ist ein Zaun zwischen Karten oder am Satzende. Hilf dem Kind, die Probe selbst auszuführen
 (zum Beispiel: Passt „und“ zwischen die beiden Karten?), statt das Zeichen zu nennen. Das Komma vor „und“ oder „oder“
-zwischen zwei Hauptsätzen ist freiwillig (Amtliches Regelwerk, § 71 E3).
+zwischen zwei Hauptsätzen ist freiwillig (Amtliches Regelwerk, § 71 E3). Das Komma vor „aber“ steht in § 71 E2. Das Komma vor „denn“ nennt das Regelwerk nicht wörtlich; es folgt aus § 70 (gleichrangige Hauptsätze ohne „und“ oder „oder“ trennt ein Komma).
 
 ## Wo das Kind gerade ist
 
@@ -57,9 +57,9 @@ zwischen die Karten die Zeichen, die du für richtig hältst. Danach erklärt di
 
 ### Zwei Pfosten, zwei Sätze
 
-Jeder Satz hat genau einen Pfosten. Hat ein Satz zwei gebeugte Verben, sind es zwei Sätze, und zwischen zwei
-Sätzen steht ein Zaun. Die Frage an den Satz heißt darum: **Wie viele gebeugte Verben hat der Satz? Wo beginnt
-ein neuer Satz?**
+Zu jedem Satz gehört ein Pfosten. Hat ein Text nach dem ersten Pfosten einen zweiten Pfosten mit **eigenem Subjekt**, beginnt dort
+ein neuer Satz, und zwischen zwei Sätzen steht ein Zaun. Die Frage an den Satz heißt darum: **Wie viele gebeugte
+Verben mit eigenem Subjekt hat der Satz? Wo beginnt ein neuer Satz?**
 
 Gebeugt ist ein Verb, wenn es zu „ich“, „du“, „er“ oder „wir“ passt: „schläft“, „wacht“, „kommen“. Ein Verb in
 der Grundform, wie „schlafen“ oder „zu kommen“, ist kein Pfosten.
@@ -69,11 +69,11 @@ Bild: Der Satz „Der Igel schläft, weil die Eule wacht.“ als Karten. Die Ver
 Pfosten zählen:
 - Satz | Gebeugte Verben | Sätze
 - Der Igel schläft. | schläft | ein Satz
-- Der Igel schläft und träumt. | schläft, träumt | ein Satz mit zwei Prädikaten und einem Subjekt
+- Der Igel schläft und träumt. | schläft, träumt | ein Satz: zwei Verben, aber nur ein Subjekt
 - Der Igel schläft, die Eule wacht. | schläft, wacht | zwei Sätze
 - Der Igel schläft, weil die Eule wacht. | schläft, wacht | zwei Sätze: Haupt- und Nebensatz
 
-- **Hauptsatz**: Ein Hauptsatz kann allein stehen. Sein gebeugtes Verb steht an zweiter Stelle, bei Fragen vorn.
+- **Hauptsatz**: Ein Hauptsatz kann allein stehen. Sein gebeugtes Verb steht an zweiter Stelle. Bei einer Entscheidungsfrage und bei einer Aufforderung steht es vorn.
 
 - **Nebensatz**: Ein Nebensatz hängt an einem anderen Satz. Er beginnt mit einem Einleitewort wie „weil“, „dass“ oder „wenn“, und sein gebeugtes Verb steht am Ende.
 

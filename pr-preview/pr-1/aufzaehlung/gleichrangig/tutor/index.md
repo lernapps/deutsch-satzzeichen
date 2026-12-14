@@ -23,7 +23,7 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 Die App übt Satzzeichen mit dem Kartenmodell: Jede Karte ist ein Satzglied, das gebeugte Verb ist ein fester Pfosten,
 ein Satzzeichen ist ein Zaun zwischen Karten oder am Satzende. Hilf dem Kind, die Probe selbst auszuführen
 (zum Beispiel: Passt „und“ zwischen die beiden Karten?), statt das Zeichen zu nennen. Das Komma vor „und“ oder „oder“
-zwischen zwei Hauptsätzen ist freiwillig (Amtliches Regelwerk, § 71 E3).
+zwischen zwei Hauptsätzen ist freiwillig (Amtliches Regelwerk, § 71 E3). Das Komma vor „aber“ steht in § 71 E2. Das Komma vor „denn“ nennt das Regelwerk nicht wörtlich; es folgt aus § 70 (gleichrangige Hauptsätze ohne „und“ oder „oder“ trennt ein Komma).
 
 ## Wo das Kind gerade ist
 
@@ -67,7 +67,7 @@ Wörter heißt **Aufzählung**.
 
 Mit der **„und“-Probe** findest du Gleichrangiges: Setze „und“ zwischen zwei Karten. Passt es, sind die Karten
 gleichrangig. Dann steht dort ein Zaun, ein **Komma**. Das gilt nur, wenn kein „und“ oder „oder“ schon dasteht.
-Diese beiden Wörter sind **Konjunktionen**: Sie verbinden Wörter oder Sätze. Wo eine Konjunktion verbindet,
+Diese beiden Wörter sind **Konjunktionen**: Sie verbinden Wörter oder Sätze. Wo „und“ oder „oder“ verbindet,
 steht kein Komma davor.
 
 Bild: Der Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ als Karten: Der Igel, kauft, Äpfel, Birnen, und, Nüsse. Ein Komma steht zwischen Äpfel und Birnen. Zwischen kauft und Äpfel steht nichts, weil „und“ dort nicht passt. Vor und nach „und“ steht kein Zeichen. Am Ende steht ein Punkt. Bildunterschrift: Ein Zaun steht nur dort, wo „und“ passt und keine Konjunktion schon verbindet.
