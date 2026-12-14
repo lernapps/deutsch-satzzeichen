@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "strand": "deutsch/schreiben",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "aufzaehlung/gleichrangig/",
+      "title": "Gleichrangiges trennen",
+      "competencies": [
+        "komma-aufzaehlung"
+      ]
+    }
+  ]
+}
