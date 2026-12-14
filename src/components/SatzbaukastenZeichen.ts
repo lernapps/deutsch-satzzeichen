@@ -4,6 +4,7 @@
 //
 // Ein `ZSatz` ist eine Kartenfolge. Nach jeder Karte liegt eine Lücke (`nach` = Index der Karte); bei wörtlicher Rede
 // liegt eine Lücke vor der ersten Karte (`nach` = -1). Der Bauplan nennt die Art im Feld `extra.zeichen`.
+import { nebensatzStellung, type Stellung } from "./SatzbaukastenNebensatz.ts";
 import { inSatzart, type Satzart } from "./SatzbaukastenSatzarten.ts";
 import {
   adjektivForm,
@@ -329,6 +330,42 @@ function rede(
   };
 }
 
+/**
+ * Satzreihe und Satzgefüge (§ 70, § 71 E2/E3, § 73 des Amtlichen Regelwerks): Zwei Teilsätze aus `baue` (Bauplan mit
+ * `verbunden`). Zwischen zwei Hauptsätzen ohne Konjunktion oder mit „aber“ und „denn“ steht ein Komma; vor „und“ und
+ * „oder“ darf es stehen, muss aber nicht (Kann-Komma, § 71 E3). Der Nebensatz steht vorn, hinten oder in der Mitte und
+ * bekommt das Komma auf jeder Seite, auf der der Hauptsatz weitergeht (§ 73 E1). Jede Karte hat eine Lücke dahinter.
+ */
+function teilsaetze(plan: Bauplan, zp: ZeichenPlan, seed: number, lex: Lexikon, plaene: Bauplan[]): ZSatz {
+  const z = zufall(seed * 2503 + 41);
+  z.zahl();
+  z.zahl();
+  const stellung = z.wahl(zp.stellung ?? ["hinten"]) as Stellung;
+  let satz: Satz | undefined;
+  for (let k = 0; k < 80 && !satz; k++) {
+    const roh = baue(plan, seed + k * 7919, lex, plaene);
+    satz = roh.teilsaetze.some((t) => t.art === "neben") ? nebensatzStellung(roh, stellung) : roh;
+  }
+  if (!satz) throw new Error(`Bauplan ${plan.id}: kein Satz mit dem Nebensatz ${stellung}`);
+  const gefuege = satz.teilsaetze.some((t) => t.art === "neben");
+  const pfosten = new Set(satz.teilsaetze.map((t) => satz.woerter[t.finit]?.karte));
+  const karten: ZKarte[] = satz.karten.map((k, i) => ({
+    text: kartenText(satz, i),
+    pfosten: pfosten.has(i),
+    rolle: k.rolle === "konjunktion" ? "konjunktion" : pfosten.has(i) ? "pfosten" : "glied",
+  }));
+  const arten = satz.luecken.map((l, i) => {
+    const karte = satz.woerter[l.nach]?.karte ?? i;
+    const letzte = karte === satz.karten.length - 1;
+    if (letzte) return { muss: l.muss || ".", art: "ende" };
+    if (satz.karten[karte]?.rolle === "konjunktion") return { muss: "", art: "nachkonj-satz" };
+    if (l.muss === ",") return { muss: ",", art: gefuege ? "gefuege-komma" : "satzreihe-komma" };
+    if (l.darf.includes(",")) return { muss: "", darf: [","], art: "satzreihe-kann" };
+    return { muss: l.muss, art: "teilglied" };
+  });
+  return { plan: plan.id, karten, luecken: luecken(karten, arten), absurd: satz.absurd };
+}
+
 /** Der Satz mit Lücken für einen Bauplan, der `extra.zeichen` trägt. */
 export function zeichenSatz(
   plan: Bauplan,
@@ -340,6 +377,7 @@ export function zeichenSatz(
   const zp = (plan.extra as { zeichen?: ZeichenPlan } | undefined)?.zeichen;
   if (!zp) throw new Error(`Bauplan ${plan.id} hat kein extra.zeichen`);
   if (zp.art === "reihe" || zp.art === "sondern") return reihe(plan, zp, seed, lex, plaene);
+  if (zp.art === "teilsaetze") return teilsaetze(plan, zp, seed, lex, plaene);
   if (zp.art === "ende") return endeSatz(plan, zp, seed, lex, plaene, false);
   if (zp.art === "text") return endeSatz(plan, zp, seed, lex, plaene, true);
   if (zp.art === "rede") return rede(plan, zp, seed, lex, plaene, redeverben);

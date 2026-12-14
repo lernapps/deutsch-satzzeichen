@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Komma zwischen Sätzen
+summary: Zwei Pfosten, zwei Sätze, ein Zaun. Du zählst die gebeugten Verben und findest so, wo ein neuer Satz beginnt.
+pages: [satzreihe-wiederholen, pfosten-zaehlen, satzreihe, satzgefuege]

@@ -200,3 +200,40 @@
     id: sz.satzmitte.anders,
     text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Hier geht der Satz weiter. Probe: Jeder Satz hat genau einen Pfosten, ein gebeugtes Verb. Beginnt nach „{a}“ schon ein neuer Satz?",
   }
+# E04: Komma zwischen Sätzen (Amtliches Regelwerk §§ 70, 71, 73). Die Meldungen fragen nach den Pfosten, sie nennen das Zeichen nicht.
+- {
+    id: sz.satzreihe-komma.fehlt,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Zähle die Pfosten, die gebeugten Verben. Wo beginnt ein zweiter Satz, der auch allein stehen könnte? Frage: Wie viele gebeugte Verben hat der Satz, und wo beginnt ein neuer Satz?",
+  }
+- {
+    id: sz.satzreihe-komma.anders,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Hier beginnt ein zweiter Hauptsatz, aber der Satz geht weiter. Welches Zeichen trennt zwei Hauptsätze, die gleichrangig sind?",
+  }
+- {
+    id: sz.satzreihe-kann.anders,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Dieses Zeichen passt hier nicht. Zwei Hauptsätze mit „und“ oder „oder“ verbindet die Konjunktion schon. Welches Zeichen darf hier stehen, und welches nicht?",
+  }
+- {
+    id: sz.gefuege-komma.fehlt,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Zähle die Pfosten. Welcher Teil ist ein Nebensatz? Du erkennst ihn am Einleitewort und am Verb am Ende. Wo beginnt oder endet er?",
+  }
+- {
+    id: sz.gefuege-komma.anders,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Hier wechselt der Satz zwischen Haupt- und Nebensatz. Das Zeichen passt nicht zu dem, was hier getrennt wird.",
+  }
+- {
+    id: sz.teilglied.zuviel,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Beide Karten gehören zu demselben Satz. Probe: Zähle die Pfosten links und rechts der Lücke. Ein neuer Satz braucht einen neuen Pfosten.",
+  }
+- {
+    id: sz.teilglied.anders,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Beide Karten gehören zu demselben Satz. Das Zeichen passt hier nicht.",
+  }
+- {
+    id: sz.nachkonj-satz.zuviel,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Die Konjunktion gehört zu dem Satz, den sie einleitet. Probe: Steht zwischen einem Einleitewort und dem Rest seines Satzes ein Zeichen?",
+  }
+- {
+    id: sz.nachkonj-satz.anders,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Die Konjunktion gehört zu dem Satz, den sie einleitet. Hier passt kein Zeichen.",
+  }

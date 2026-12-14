@@ -657,3 +657,53 @@
           satzart: [aussage, entscheidungsfrage, ergaenzungsfrage, aufforderung],
         },
     }
+# Satzreihe und Satzgefüge (E04): zwei Teilsätze; `extra.zeichen.stellung`: Stellung des Nebensatzes.
+- id: zs-satzreihe
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: nebenordnend, teile: [einfach, einfach] }
+  glieder: []
+  extra: { zeichen: { art: teilsaetze } }
+- id: zs-gefuege-hinten
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz], teile: [einfach, einfach] }
+  glieder: []
+  extra: { zeichen: { art: teilsaetze, stellung: [hinten] } }
+- id: zs-gefuege-vorn
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz], teile: [einfach, einfach] }
+  glieder: []
+  extra: { zeichen: { art: teilsaetze, stellung: [vorn] } }
+- id: zs-gefuege-mitte
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz], teile: [einfach, einfach] }
+  glieder: []
+  extra: { zeichen: { art: teilsaetze, stellung: [mitte] } }
+- id: zs-gefuege
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz], teile: [einfach, einfach] }
+  glieder: []
+  extra: { zeichen: { art: teilsaetze, stellung: [vorn, hinten, mitte] } }
+- id: zs-dass
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: unterordnend, bedeutung: [inhalt], teile: [meinen, einfach] }
+  glieder: []
+  extra: { zeichen: { art: teilsaetze, stellung: [vorn, hinten] } }
+- id: zs-alle
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz, zeit], teile: [einfach, einfach] }
+  glieder: []
+  extra: { zeichen: { art: teilsaetze, stellung: [vorn, hinten, mitte] } }

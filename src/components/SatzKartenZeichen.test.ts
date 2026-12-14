@@ -176,3 +176,54 @@ test("rede-arten: Frage- und Ausrufezeichen bleiben in der Rede, der Punkt entf�
   }
   expect([...gesehen].sort()).toEqual(["ausruf", "frage", "komma"]);
 });
+
+const TEIL = [
+  "zs-satzreihe",
+  "zs-gefuege-hinten",
+  "zs-gefuege-vorn",
+  "zs-gefuege-mitte",
+  "zs-gefuege",
+  "zs-dass",
+  "zs-alle",
+];
+test.each(TEIL.map((p) => [p] as const))("%s: 1000 Seeds, Komma zwischen Sätzen (§§ 70, 71, 73)", (plan) => {
+  const d = props([plan]);
+  for (let seed = 1; seed <= 1000; seed++) {
+    const task = generate(seed, d);
+    expect(generate(seed, d)).toEqual(task);
+    expect(check(task, solution(task))).toBe(true);
+    expect(check(task, wrong(task))).toBe(false);
+    fertig(reason(task, wrong(task), d));
+    const text = satzMitZeichen(task, solution(task));
+    const kommas = (text.match(/,/g) ?? []).length;
+    const nebensatz =
+      /\b(weil|wenn|obwohl|bevor|dass)\b/.test(text) || task.luecken.some((l) => l.art === "gefuege-komma");
+    const pfosten = task.karten.filter((k) => k.pfosten).length;
+    expect(pfosten, text).toBe(2);
+    if (task.luecken.some((l) => l.art === "gefuege-komma")) {
+      // Nebensatz: ein Komma (vorn, hinten) oder zwei (Mitte), nie keins
+      expect(kommas, text).toBeGreaterThanOrEqual(1);
+      expect(kommas, text).toBeLessThanOrEqual(2);
+      if (plan === "zs-gefuege-mitte") expect(kommas, text).toBe(2);
+    }
+    // Satzreihe: Komma Pflicht vor aber/denn, freiwillig vor und/oder
+    for (const [i, l] of task.luecken.entries()) {
+      const nach = task.karten[i + 1]?.text ?? "";
+      if (l.art === "satzreihe-kann") {
+        expect(["und", "oder"]).toContain(nach);
+        const mit = solution(task);
+        mit[i] = ",";
+        expect(check(task, mit), text).toBe(true);
+      }
+      if (l.art === "satzreihe-komma" && task.karten[i + 1]?.rolle === "konjunktion") {
+        expect(["aber", "denn"]).toContain(nach);
+      }
+      if (l.art === "gefuege-komma" || l.art === "satzreihe-komma" || l.art === "satzreihe-kann") {
+        const falsch = solution(task);
+        falsch[i] = ".";
+        expect(check(task, falsch)).toBe(false);
+      }
+    }
+    expect(nebensatz || plan === "zs-satzreihe", text).toBe(true);
+  }
+});
