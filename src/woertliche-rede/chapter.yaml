@@ -2,3 +2,17 @@
 title: Wörtliche Rede
 summary: Wer spricht, steht im Begleitsatz. Die Zeichen wandern mit dem Begleitsatz mit.
 pages: [begleitsatz-vorn-hinten, begleitsatz-mitte, zeichen-wandern]
+selfAssessment:
+  pages:
+    - exercises:
+        - /woertliche-rede/begleitsatz-vorn-hinten/#rede-uebung
+        - /woertliche-rede/begleitsatz-vorn-hinten/#rede-uebung
+        - /woertliche-rede/begleitsatz-vorn-hinten/#richtig-geschrieben
+    - exercises:
+        - /woertliche-rede/begleitsatz-mitte/#rede-gemischt-uebung
+        - /woertliche-rede/begleitsatz-mitte/#rede-gemischt-uebung
+        - /woertliche-rede/begleitsatz-mitte/#mitte-richtig
+    - exercises:
+        - /woertliche-rede/zeichen-wandern/#rede-arten-uebung
+        - /woertliche-rede/zeichen-wandern/#rede-arten-uebung
+        - /woertliche-rede/zeichen-wandern/#frage-hinten

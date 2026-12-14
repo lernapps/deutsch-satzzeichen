@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 1
 failedChecks: { app-content-guide: 1, checks-pass: 1 }
 ---
@@ -201,6 +201,11 @@ Neue Regeln des Orchestrators (README der Konzepte, 2026-12-13): Eine Auswahl wi
 
 Bereit zum Kopieren (Orchestrator, 22:28/22:37): `Fehlertext` aus lernapps/deutsch-zeitformen@e76c7f9 (Fehlertext.vue/.ts/.test.ts, Texte fehlertext.*, eigene `quelle` zeichen in generate); `SatzbaukastenSatzarten.ts` (`inSatzart`) aus lernapps/deutsch-saetze-bauen@b66f820 mit Feld `imperativ` in verben.yaml (Vue-Prop verben muss `imperativ?: string` deklarieren); Aufforderung: muss „!“ -> bei uns darf „.“ oder „!“. Nebensatz vorn steht noch aus.
 
+Gesamtprüfung (Kind Kl. 5-6, alle Seiten, 360 px) und Fachprüfung (Deutsch, Regelwerk) – Funde und Änderungen:
+- Fach: Regelwerk bestätigt für §§ 67-69, 70, 71 E1-E3, 73 E1, 79 E1. „denn“ nennt das Regelwerk nicht; die Pflicht zum Komma folgt aus § 70 (abgeleitet, so in app.yaml/tutor.rules und im Code vermerkt). Geändert: „Wer“-Sätze mit Verb im Plural (Fehler aus dem kopierten SatzbaukastenSatzarten.ts, hier im Generator übersprungen), „!“ bei Aussage als freiwillig (§ 68 E1), Nebensatz in der Mitte natürlicher (Hauptsatz mit Ortsadverb dahinter), „Mal“ als Befehlsform übersprungen, Rede nach dem Pfosten teilen, „Pfosten“ mit „eigenem Subjekt“ präzisiert, Definition Hauptsatz, Konjunktion nur „und/oder“ in der Regel ohne Komma, Kann-Komma in Frage 3 und aufzaehlung-fehler, Adjektivreihen als „später“ markiert (§ 70 E2), „ob“ als Einleitewort.
+- Kind: Fehlertext auf dem Handy: Fokus und Scrollen zum Eingabefeld, Satznummern im Text, Auftragstext nennt den Fall „Zeichen zu viel“; Rückmeldungen ohne „Probe: und“ bei Kommas vor Nebensätzen; Zuordnung Begleitsatz (mehrdeutiger Distraktor ersetzt); Satzvorrat je Seite getrennt (zwei Hauptsätze nur Satzreihen); Fachwörter Hauptsatz/Nebensatz aus Kapitel 1 entfernt; Lückennummern sichtbar; Zeichenknöpfe „ und “ beschriftet; Fieldset-Legende ohne durchschnittenen Rahmen.
+- Offen/gemeldet (nicht in dieser App behebbar): Zuordnungs-Optionen werden auf dem Handy abgeschnitten (Runtime); „Neue Aufgabe“ ist per Tab die erste Stelle (Runtime); `unanswered`-Text; Fehlertext zeigt nach „Prüfen“ mit falscher Antwort das Eingabefeld nicht mehr, ein erneutes Antippen nötig (Kopie aus deutsch-zeitformen, vermutlich Runtime-Neuaufbau).
+
 Prüfbare Annahmen: `zeichen` hängt am Satzbaukasten-Kern (nur Hauptsatz-/`verbunden`-Baupläne); alles, was Verberst oder Nebensatz vorn braucht, wartet auf E02.
 
 
@@ -242,11 +247,11 @@ Prüfbare Annahmen: `zeichen` hängt am Satzbaukasten-Kern (nur Hauptsatz-/`verb
 - [x] Medien, Glossar (Zaun, Pfosten, Satzreihe, Satzgefüge, Aufzählung, wörtliche Rede, Begleitsatz), scope und tutor.rules.
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 

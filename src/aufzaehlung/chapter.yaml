@@ -2,3 +2,16 @@
 title: Komma bei Aufzählungen
 summary: Wenn Gleichrangiges nebeneinander steht, trennst du es mit einem Komma, außer „und“ oder „oder“ verbindet es schon.
 pages: [gleichrangig, wortgruppen-und-oder, aufzaehlung-fehler]
+selfAssessment:
+  pages:
+    - exercises:
+        - /aufzaehlung/gleichrangig/#aufzaehlung-gruppen
+        - /aufzaehlung/gleichrangig/#aufzaehlung-gruppen
+        - /aufzaehlung/gleichrangig/#probe-und
+    - exercises:
+        - /aufzaehlung/wortgruppen-und-oder/#sondern-komma
+        - /aufzaehlung/wortgruppen-und-oder/#oder-wortgruppen
+    - exercises:
+        - /aufzaehlung/aufzaehlung-fehler/#fehler-aufzaehlung
+        - /aufzaehlung/aufzaehlung-fehler/#fehler-aufzaehlung
+        - /aufzaehlung/aufzaehlung-fehler/#checkliste-pruefen

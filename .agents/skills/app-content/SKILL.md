@@ -58,7 +58,8 @@ Amtliches Regelwerk des Rats für deutsche Rechtschreibung (2024): https://www.r
 3. Test ergänzen: `SatzKartenZeichen.test.ts` baut jeden Bauplan mit 1000 Seeds; die Lösung muss bestehen, `wrong` nicht, jede Meldung ein fertiger Text.
 4. Frage der Komma-Checkliste in `src/data/checkfragen.yaml` (Feld `kapitel` steigt um eins) und Mängel in `src/data/checkmaengel.yaml`; `Checkliste` und `Fehlertext` nehmen sie ohne Änderung.
 5. Seite nach dem Muster von `src/aufzaehlung/gleichrangig.yaml`: `einstieg` mit Aufgabe, `regel`, `uebung`. `examples` (accepted, rejected) je Komponente mit `seed`: die Lösung und die falsche Antwort des Generators für diesen Seed (am einfachsten über einen kurzen Test, der `solution` und `wrong` ausgibt).
-6. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit.
+6. 1 bis 3 ihrer Übungen in `selfAssessment` des Kapitels aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (Komponenten doppelt listen).
+7. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 

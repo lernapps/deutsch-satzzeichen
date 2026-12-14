@@ -2,3 +2,13 @@
 title: Satzschlusszeichen
 summary: Am Ende des Satzes steht ein Zaun. Welcher, hängt davon ab, was der Satz will.
 pages: [satzarten-wiederholen, zeichen-am-ende, saetze-trennen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /satzende/zeichen-am-ende/#ende-uebung
+        - /satzende/zeichen-am-ende/#ende-uebung
+        - /satzende/zeichen-am-ende/#frage-oder-aussage
+    - exercises:
+        - /satzende/saetze-trennen/#text-trennen
+        - /satzende/saetze-trennen/#text-trennen
+        - /satzende/saetze-trennen/#grenzfall-frage
