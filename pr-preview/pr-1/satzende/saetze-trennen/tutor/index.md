@@ -79,10 +79,10 @@ Grenzfälle am Satzende:
 
 ### Deine Checkliste wächst
 
-Die Frage dieses Kapitels kommt in deine Komma-Checkliste. Sie wächst mit jedem Kapitel. Die neue Frage steht unten
+Die Frage dieses Kapitels kommt in deine Satzzeichen-Checkliste. Sie wächst mit jedem Kapitel. Die neue Frage steht unten
 mit einem Etikett.
 
-Interaktiv: Die Komma-Checkliste hat eine Frage. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was der Satz will? Sie ist neu.
+Interaktiv: Die Satzzeichen-Checkliste hat eine Frage. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was der Satz will? Sie ist neu.
 
 ### Aufgabe text-trennen
 

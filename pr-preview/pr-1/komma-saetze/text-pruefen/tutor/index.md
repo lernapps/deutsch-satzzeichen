@@ -46,7 +46,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Einen ganzen Text prüfen“
 
-Mit allen vier Fragen der Komma-Checkliste prüfst du einen Text.
+Mit allen vier Fragen der Satzzeichen-Checkliste prüfst du einen Text.
 
 ### Probier es aus
 
@@ -62,7 +62,7 @@ Die vier Fragen gehören zusammen. Jede stellt eine Probe an den Text: das Satze
 wörtliche Rede am Begleitsatz, die Aufzählung mit der „und“-Probe, die Sätze am Pfosten. Die neue Frage steht
 unten.
 
-Interaktiv: Die Komma-Checkliste hat vier Fragen. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz? 3. Steht Gleichrangiges nebeneinander? Dann trennt ein Komma es, außer „und“ oder „oder“ verbindet es schon. 4. Wie viele gebeugte Verben mit eigenem Subjekt hat der Satz, und trennt ein Komma die Sätze? Die vierte Frage ist neu.
+Interaktiv: Die Satzzeichen-Checkliste hat vier Fragen. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz? 3. Steht Gleichrangiges nebeneinander? Dann trennt ein Komma es, außer „und“ oder „oder“ verbindet es schon. 4. Wie viele gebeugte Verben mit eigenem Subjekt hat der Satz, und trennt ein Komma die Sätze? Die vierte Frage ist neu.
 
 ### Übung
 
@@ -72,8 +72,8 @@ Interaktiv: Die Komma-Checkliste hat vier Fragen. 1. Wo endet jeder Satz, und st
 
 ### Aufgabe checkliste-text
 
-- Was zu tun ist: Das Kind liest einen kurzen Text aus mehreren Sätzen und prüft ihn Frage für Frage mit der Komma-Checkliste. Zu jeder Frage urteilt es „erfüllt“ oder „nicht erfüllt“. Bei „nicht erfüllt“ zeigt es den Satz, in dem es den Mangel findet. Danach drückt es „Prüfen“.
-- Aufgabe: „Prüfe den Text mit der Komma-Checkliste: {Text}“
+- Was zu tun ist: Das Kind liest einen kurzen Text aus mehreren Sätzen und prüft ihn Frage für Frage mit der Satzzeichen-Checkliste. Zu jeder Frage urteilt es „erfüllt“ oder „nicht erfüllt“. Bei „nicht erfüllt“ zeigt es den Satz, in dem es den Mangel findet. Danach drückt es „Prüfen“.
+- Aufgabe: „Prüfe den Text mit der Satzzeichen-Checkliste: {Text}“
 - Antwortformat: Je Frage ein Urteil und bei „nicht erfüllt“ die Nummer des Satzes.
 - Was als richtig zählt: Bei jeder Frage stimmt das Urteil. Bei „nicht erfüllt“ zeigt das Kind einen Satz, in dem der Mangel zu dieser Frage wirklich steht.
 - Typische Fehler (die Meldung der App passt zu einem davon):

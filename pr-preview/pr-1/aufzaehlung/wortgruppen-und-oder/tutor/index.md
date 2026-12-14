@@ -81,7 +81,7 @@ Verbindungswörter und das Komma:
 Du hast jetzt drei Fragen, die du an jeden Text stellen kannst. Die neue Frage steht unten. Mit dieser Liste
 prüfst du auf der nächsten Seite einen ganzen Text.
 
-Interaktiv: Die Komma-Checkliste hat drei Fragen. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz? 3. Steht Gleichrangiges nebeneinander? Dann trennt ein Komma es, außer „und“ oder „oder“ verbindet es schon. Die dritte Frage ist neu.
+Interaktiv: Die Satzzeichen-Checkliste hat drei Fragen. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz? 3. Steht Gleichrangiges nebeneinander? Dann trennt ein Komma es, außer „und“ oder „oder“ verbindet es schon. Die dritte Frage ist neu.
 
 ### Aufgabe gruppen-einstieg
 

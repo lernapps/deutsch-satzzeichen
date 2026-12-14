@@ -74,8 +74,8 @@ muss ein Komma stehen. Steht ein Komma vor „und“ oder „oder“ zwischen W�
 
 ### Aufgabe checkliste-pruefen
 
-- Was zu tun ist: Das Kind liest einen kurzen Text aus mehreren Sätzen und prüft ihn Frage für Frage mit der Komma-Checkliste. Zu jeder Frage urteilt es „erfüllt“ oder „nicht erfüllt“. Bei „nicht erfüllt“ zeigt es den Satz, in dem es den Mangel findet. Danach drückt es „Prüfen“.
-- Aufgabe: „Prüfe den Text mit der Komma-Checkliste: {Text}“
+- Was zu tun ist: Das Kind liest einen kurzen Text aus mehreren Sätzen und prüft ihn Frage für Frage mit der Satzzeichen-Checkliste. Zu jeder Frage urteilt es „erfüllt“ oder „nicht erfüllt“. Bei „nicht erfüllt“ zeigt es den Satz, in dem es den Mangel findet. Danach drückt es „Prüfen“.
+- Aufgabe: „Prüfe den Text mit der Satzzeichen-Checkliste: {Text}“
 - Antwortformat: Je Frage ein Urteil und bei „nicht erfüllt“ die Nummer des Satzes.
 - Was als richtig zählt: Bei jeder Frage stimmt das Urteil. Bei „nicht erfüllt“ zeigt das Kind einen Satz, in dem der Mangel zu dieser Frage wirklich steht.
 - Typische Fehler (die Meldung der App passt zu einem davon):
