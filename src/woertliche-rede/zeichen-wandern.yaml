@@ -125,3 +125,6 @@ blocks:
           texte: { data: meldungen }
         nojs: |
           Die Satzzeichen-Checkliste hat zwei Fragen. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz? Die zweite Frage ist neu.
+      - type: text
+        text: |
+          Im nächsten Kapitel lernst du, wann bei einer Aufzählung ein Komma steht.

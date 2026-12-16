@@ -110,7 +110,7 @@ blocks:
           - text: Der Esel trägt Äpfel, Birnen, und Nüsse.
             correct: true
             info: Vor „und“ steht ein Komma zu viel. „und“ verbindet schon.
-        explanation: Frage 3 ist verletzt, wenn zwischen Gleichrangigem ohne „und“ das Komma fehlt oder wenn vor „und“ und „oder“ eines steht.
+        explanation: Frage 3 ist verletzt, wenn zwischen Gleichrangigem ohne „und“ das Komma fehlt oder wenn ein Komma vor „und“ oder „oder“ steht.
       - type: matching
         id: satz-frage
         text: Welche Frage der Checkliste verletzt dieser Satz?

@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wortgruppen, „oder“ und Gegensatz
-description: "Auch Wortgruppen werden getrennt. Vor „aber“ und „sondern“ steht ein Komma, vor „und“ und „oder“ nicht."
+description: "Auch Wortgruppen trennst du. Vor „aber“ und „sondern“ steht ein Komma, vor „und“ und „oder“ nicht."
 competencies: [komma-aufzaehlung]
 blocks:
   - type: section
@@ -9,8 +9,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Diesmal sind die Glieder länger, oder sie stehen im Gegensatz. Setze die Kommas und den Punkt. Prüfe bei jeder
-          Lücke mit der „und“-Probe, ob die Karten gleichrangig sind.
+          Diesmal sind die Glieder länger, oder sie stehen im Gegensatz. Setze die Kommas und den Punkt. Prüfe mit der
+          „und“-Probe, ob die Karten gleichrangig sind.
       - type: vue-component
         id: gruppen-einstieg
         component: SatzKarten
@@ -67,7 +67,7 @@ blocks:
             info: Vor „sondern“ fehlt das Komma. „sondern“ gehört nicht zu „und“ und „oder“.
           - text: Der Hase kauft nicht, Brot sondern Milch.
             correct: false
-            info: Das Komma steht an der falschen Stelle. Es trennt Gegensätze, nicht Verb und Objekt.
+            info: Das Komma steht an der falschen Stelle. Es gehört vor „sondern“.
         explanation: Vor „aber“, „doch“, „jedoch“ und „sondern“ steht immer ein Komma, weil sie einen Gegensatz ausdrücken.
       - type: multiple-choice
         id: oder-wortgruppen
@@ -85,7 +85,7 @@ blocks:
           - text: Die Eule sucht einen Ball, aber keinen Hut.
             correct: true
             info: Vor „aber“ steht ein Komma, weil es einen Gegensatz ausdrückt.
-        explanation: Ein Komma steht zwischen gleichrangigen Gruppen ohne „und“ oder „oder“ und immer vor „aber“ und „sondern“.
+        explanation: Ein Komma steht zwischen gleichrangigen Gruppen, wenn kein „und“ oder „oder“ verbindet. Vor „aber“ und „sondern“ steht immer eins.
   - type: section
     id: rueckblick
     title: Deine Checkliste wächst

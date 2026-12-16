@@ -70,7 +70,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Auch ganze Wortgruppen können gleichrangig sein, zum Beispiel „ein leises Klavier“. Eine Wortgruppe ist eine Karte.
+          Auch ganze Wortgruppen können gleichrangig sein. Eine Wortgruppe ist eine Karte, zum Beispiel „ein leises Klavier“.
           Die „und“-Probe gilt für die ganze Karte.
       - type: vue-component
         id: aufzaehlung-gruppen
@@ -122,4 +122,7 @@ blocks:
           - text: Die Eule sucht einen Ball, eine Mütze, und einen Hut.
             correct: true
             info: Vor „und“ steht kein Komma. „und“ verbindet „eine Mütze“ und „einen Hut“ schon.
-        explanation: Zwischen gleichrangigen Karten steht ein Komma, wenn keine Konjunktion verbindet. Zwischen Verb und Objekt und vor „und“ steht keins.
+        explanation: Zwischen gleichrangigen Karten steht ein Komma, wenn keine Konjunktion verbindet. Zwischen Verb und Objekt steht keins. Vor „und“ steht keins.
+      - type: text
+        text: |
+          Auf der nächsten Seite trennst du auch ganze Wortgruppen.
