@@ -142,12 +142,13 @@ page, which a link. -->
 - [x] Kapitel aufzaehlung: Funde 4c, 4f, 9, 12, 13 und offene Aufgabe
 - [x] Kapitel komma-saetze: Funde 3, 4a, 4b, 4d, 10 und offene Aufgaben (Kapitel und App)
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
+- [x] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
+      Creator: Orchestrator (vom Creator gewünscht), kein Zwischen-Stopp vorgesehen: „Behebe seine Funde auf work. […] Leg einen Vorschau-PR nach main an […] Dann wartest du.“
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
