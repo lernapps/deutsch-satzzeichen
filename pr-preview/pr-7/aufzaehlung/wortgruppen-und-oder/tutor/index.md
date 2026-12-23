@@ -55,7 +55,7 @@ Lücke: Stehen die Karten gleichrangig in einer Reihe, oder bilden sie einen Geg
 
 - Aufgabe `gruppen-einstieg` (unten)
 
-### Gegensatz trennt immer
+### Ein Gegensatz braucht ein Komma
 
 Eine **Wortgruppe** wie „ein leises Klavier“ ist eine Karte und kann gleichrangig neben einer anderen stehen. Die
 „und“-Probe gilt für die ganze Gruppe. In den Gruppen dieser Seite steht zwischen den Wörtern, die zusammengehören, kein Komma („ein leises Klavier“).

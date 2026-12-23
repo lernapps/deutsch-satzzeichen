@@ -55,11 +55,11 @@ zwischen die Karten die Zeichen, die du für richtig hältst. Danach erklärt di
 
 - Aufgabe `pfosten-einstieg` (unten)
 
-### Zwei Pfosten, zwei Sätze
+### Zwei Pfosten, zwei Teilsätze
 
 Zu jedem Teilsatz gehört ein Pfosten. Hat ein Satz einen zweiten Pfosten mit **eigenem Subjekt**, besteht er aus zwei **Teilsätzen**,
 und zwischen zwei Teilsätzen steht meist ein Zaun. Die Frage an den Satz heißt darum: **Wie viele gebeugte
-Verben mit eigenem Subjekt hat der Satz? Wo beginnt ein neuer Satz?**
+Verben mit eigenem Subjekt hat der Satz? Wo beginnt ein neuer Teilsatz?**
 
 Gebeugt ist ein Verb, wenn es sich mit dem Subjekt ändert: „ich komme“, „du kommst“, „wir kommen“. In „Ich will
 kommen“ ändert sich nur „will“. „kommen“ bleibt in der Grundform und ist kein Pfosten.
