@@ -25,6 +25,8 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
@@ -38,12 +40,12 @@ blocks:
     blocks:
       - type: text
         text: |
-          Zu jedem Satz gehört ein Pfosten. Hat ein Text nach dem ersten Pfosten einen zweiten Pfosten mit **eigenem Subjekt**, beginnt dort
-          ein neuer Satz, und zwischen zwei Sätzen steht ein Zaun. Die Frage an den Satz heißt darum: **Wie viele gebeugte
+          Zu jedem Satz gehört ein Pfosten. Hat ein Satz einen zweiten Pfosten mit **eigenem Subjekt**, besteht er aus zwei **Teilsätzen**,
+          und zwischen zwei Teilsätzen steht meist ein Zaun. Die Frage an den Satz heißt darum: **Wie viele gebeugte
           Verben mit eigenem Subjekt hat der Satz? Wo beginnt ein neuer Satz?**
 
-          Gebeugt ist ein Verb, wenn es zu „ich“, „du“, „er“ oder „wir“ passt: „schläft“, „wacht“, „kommen“. Ein Verb in
-          der Grundform, wie „schlafen“ oder „zu kommen“, ist kein Pfosten.
+          Gebeugt ist ein Verb, wenn es sich mit dem Subjekt ändert: „ich komme“, „du kommst“, „wir kommen“. In „Ich will
+          kommen“ ändert sich nur „will“. „kommen“ bleibt in der Grundform und ist kein Pfosten.
       - type: figure
         image: images/pfosten-saetze.svg
         alt: "Der Satz „Der Igel schläft, weil die Eule wacht.“ als Karten. Die Verben „schläft“ und „wacht“ haben einen dicken Rahmen, sie sind die Pfosten. Ein Komma steht zwischen den beiden Sätzen. Eine Klammer nennt den Hauptsatz mit dem ersten Pfosten und den Nebensatz mit dem zweiten."
@@ -52,12 +54,19 @@ blocks:
         licence: CC0-1.0
       - type: table
         caption: Pfosten zählen
-        header: ["Satz", "Gebeugte Verben", "Sätze"]
+        header: ["Satz", "Gebeugte Verben", "Teile"]
         rows:
           - ["Der Igel schläft.", "schläft", "ein Satz"]
-          - ["Der Igel schläft und träumt.", "schläft, träumt", "ein Satz: zwei Verben, aber nur ein Subjekt"]
-          - ["Der Igel schläft, die Eule wacht.", "schläft, wacht", "zwei Sätze"]
-          - ["Der Igel schläft, weil die Eule wacht.", "schläft, wacht", "zwei Sätze: Haupt- und Nebensatz"]
+          - [
+              "Der Igel schläft und träumt.",
+              "schläft, träumt",
+              "ein Satz ohne Teilsätze: zwei Verben, aber nur ein Subjekt",
+            ]
+          - ["Der Igel schläft, die Eule wacht.", "schläft, wacht", "zwei Teilsätze"]
+          - ["Der Igel schläft, weil die Eule wacht.", "schläft, wacht", "zwei Teilsätze: Haupt- und Nebensatz"]
+      - type: definition
+        term: Teilsatz
+        explanation: Ein Teilsatz hat ein eigenes Subjekt und einen eigenen Pfosten. Ein Satz kann aus mehreren Teilsätzen bestehen.
       - type: definition
         term: Hauptsatz
         explanation: Ein Hauptsatz kann allein stehen. Sein gebeugtes Verb steht an zweiter Stelle. Bei einer Entscheidungsfrage und bei einer Aufforderung steht es vorn.
@@ -68,6 +77,28 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: vue-component
+        id: pfosten-finden
+        component: SatzKarten
+        props:
+          modus: pfosten
+          plaene: [zs-satzreihe, zs-gefuege]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [1, 5], seed: 1 }
+          rejected:
+            - { answer: [1], seed: 1 }
       - type: number
         id: pfosten-zaehlen-eins
         text: Wie viele gebeugte Verben hat der Satz „Die Kuh liest die Zeitung, und das Sofa schnarcht“?
@@ -85,6 +116,8 @@ blocks:
         answer: 1
         tolerance: 0
         mistakes:
+          - answer: 2
+            message: "Eines deiner beiden Wörter ändert sich nicht mit dem Subjekt. Probe: Setz „wir“ statt „der Igel“ ein. Welche Wörter ändern sich?"
           - answer: 3
             message: „schlafen“ und „gehen“ stehen in der Grundform. Nur ein Verb ist gebeugt, nämlich das, das zu „er“ passt.
         explanation: Nur „will“ ist gebeugt. „schlafen“ und „gehen“ sind Grundformen. Der Satz hat einen Pfosten, also einen Satz.

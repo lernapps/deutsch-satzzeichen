@@ -29,6 +29,8 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           texte: { data: meldungen }
         examples:
           accepted:
@@ -49,6 +51,9 @@ blocks:
           gleichrangig. Dann steht dort ein Zaun, ein **Komma**. Das gilt nur, wenn kein „und“ oder „oder“ schon dasteht.
           Diese beiden Wörter sind **Konjunktionen**: Sie verbinden Wörter oder Sätze. Wo „und“ oder „oder“ verbindet,
           steht kein Komma davor.
+
+          Eine Aufzählung kann auch vor dem Pfosten stehen: „Der Igel, die Eule und der Hase kaufen Brot.“ Zwischen die
+          Aufzählung und den Pfosten kommt kein Komma.
       - type: figure
         image: images/reihe-zaun.svg
         alt: "Der Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ als Karten: Der Igel, kauft, Äpfel, Birnen, und, Nüsse. Ein Komma steht zwischen Äpfel und Birnen. Zwischen kauft und Äpfel steht nichts, weil „und“ dort nicht passt. Vor und nach „und“ steht kein Zeichen. Am Ende steht ein Punkt."
@@ -86,12 +91,14 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["", "", ",", ",", ",", "."], seed: 1 }
+            - { answer: ["", "", ",", ",", "", "", "."], seed: 1 }
           rejected:
-            - { answer: ["", "", "", ",", ",", "."], seed: 1 }
+            - { answer: ["", "", "", ",", "", "", "."], seed: 1 }
       - type: single-choice
         id: probe-und
         text: "Der Hase kauft Brot Milch und Eier. Zwischen welchen Karten gehört ein Komma hin?"

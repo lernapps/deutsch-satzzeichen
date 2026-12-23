@@ -25,14 +25,16 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["", "", "", "", "", "."], seed: 1 }
             - { answer: ["", "", ",", "", "", "."], seed: 1 }
+            - { answer: ["", "", ",", "", "", "!"], seed: 1 }
           rejected:
-            - { answer: ["", "", "", "", "", ""], seed: 1 }
+            - { answer: ["", "", "", "", "", "."], seed: 1 }
   - type: section
     id: regel
     title: Wann steht das Komma?
@@ -53,6 +55,7 @@ blocks:
           - ["ohne Konjunktion", "Der Igel schläft, die Eule wacht.", "muss stehen"]
           - ["aber, denn", "Der Igel schläft, denn die Eule wacht.", "muss stehen"]
           - ["und, oder", "Der Igel schläft(,) und die Eule wacht.", "darf stehen, muss aber nicht"]
+          - ["und ohne zweites Subjekt", "Der Igel schläft und träumt.", "steht nicht"]
       - type: definition
         term: Satzreihe
         explanation: Eine Satzreihe besteht aus zwei oder mehr gleichrangigen Hauptsätzen. Zwischen ihnen steht meist ein Komma.
@@ -64,18 +67,18 @@ blocks:
         id: reihe-richtig
         text: Welche Schreibungen sind richtig?
         options:
-          - text: Der Igel schläft, denn die Eule wacht.
-            correct: true
-            info: Vor „denn“ steht ein Komma. „denn“ gehört nicht zu „und“ und „oder“.
-          - text: Der Igel schläft denn die Eule wacht.
-            correct: false
-            info: Zwischen zwei Hauptsätzen mit „denn“ fehlt das Komma. Zähle die Pfosten, „schläft“ und „wacht“.
           - text: Der Igel schläft, und die Eule wacht.
             correct: true
             info: Zwischen Hauptsätzen darf das Komma vor „und“ stehen.
           - text: Der Igel schläft und die Eule wacht.
             correct: true
             info: Das Komma vor „und“ ist zwischen Hauptsätzen freiwillig. Beide Schreibungen sind richtig.
+          - text: Der Igel schläft, denn die Eule wacht.
+            correct: true
+            info: Vor „denn“ steht ein Komma. „denn“ gehört nicht zu „und“ und „oder“.
+          - text: Der Igel schläft denn die Eule wacht.
+            correct: false
+            info: Zwischen zwei Hauptsätzen mit „denn“ fehlt das Komma. Zähle die Pfosten, „schläft“ und „wacht“.
         explanation: Vor „und“ und „oder“ zwischen Hauptsätzen darf das Komma stehen, muss aber nicht. Vor „denn“ und „aber“ muss es stehen.
       - type: vue-component
         id: satzreihe-uebung
@@ -91,13 +94,39 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["", "", ",", "", "", "."], seed: 2 }
+            - { answer: ["", "", ",", "", "", "", "."], seed: 2 }
           rejected:
-            - { answer: ["", "", "", "", "", "."], seed: 2 }
+            - { answer: ["", "", "", "", "", "", "."], seed: 2 }
+      - type: vue-component
+        id: satzreihe-ohne-rahmen
+        component: SatzKarten
+        props:
+          ohneRahmen: true
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [zs-satzreihe]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["", "", ",", "", "", "", "."], seed: 2 }
+          rejected:
+            - { answer: ["", "", "", "", "", "", "."], seed: 2 }
       - type: true-false
         id: denn-ohne-komma
         text: Vor „denn“ zwischen zwei Hauptsätzen steht kein Komma, weil „denn“ wie „und“ verbindet.

@@ -10,7 +10,8 @@ blocks:
       - type: text
         text: |
           Wenn du aufschreibst, was jemand genau gesagt hat, ist das **wörtliche Rede**. Der **Begleitsatz** sagt, wer
-          spricht, zum Beispiel „sagt der Igel“. In dieser App ist der Begleitsatz eine eigene Karte, und die Rede auch.
+          spricht, zum Beispiel „sagt der Igel“. In dieser App ist der Begleitsatz eine eigene Karte. Die Rede besteht aus mehreren
+          Karten. Nicht in jede Lücke gehört ein Zeichen.
 
           Setze die Zeichen in die Lücken. Du brauchst Anführungszeichen, den Doppelpunkt, das Komma und den Punkt. Tippe
           erst eine Lücke an und wähle dann ein oder mehrere Zeichen, eines nach dem anderen. Danach erklärt die Seite, woran
@@ -29,13 +30,15 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["„", "“,", "."], seed: 1 }
+            - { answer: ["„", "", "", "“,", "."], seed: 1 }
           rejected:
-            - { answer: ["", "“,", "."], seed: 1 }
+            - { answer: ["", "", "", "“,", "."], seed: 1 }
   - type: section
     id: regel
     title: Wo steht der Begleitsatz?
@@ -50,6 +53,13 @@ blocks:
 
           **Der Begleitsatz steht hinten.** Dann geht der Satz nach der Rede weiter. Der Punkt der Rede fällt weg. Nach dem
           schließenden “ steht ein **Komma**. Erst am Ende des ganzen Satzes steht der Punkt.
+      - type: text
+        text: |
+          **Groß oder klein?** Die Rede nach dem Doppelpunkt beginnt groß. Der Begleitsatz hinter der Rede beginnt klein,
+          auch nach einem Frage- oder Ausrufezeichen: „Kommst du?“, fragt der Igel.
+
+          **Die Weglassprobe:** Streich den Begleitsatz. Was dann noch gesagt wird, ist die Rede und gehört in die
+          Anführungszeichen. Der Begleitsatz steht außerhalb.
       - type: table
         caption: Zeichen bei wörtlicher Rede, wenn der Begleitsatz vorn oder hinten steht
         header: ["Begleitsatz", "So sieht der Satz aus", "Zeichen"]
@@ -76,6 +86,9 @@ blocks:
         id: richtig-geschrieben
         text: Welcher Satz ist richtig geschrieben?
         options:
+          - text: „Ich komme morgen“ sagt die Eule.
+            correct: false
+            info: Zwischen Rede und Begleitsatz fehlt ein Komma. Es trennt die beiden.
           - text: „Ich komme morgen.“, sagt die Eule.
             correct: false
             info: Der Punkt der Rede fällt weg, wenn der Begleitsatz folgt. Der Satz endet erst nach dem Begleitsatz.
@@ -85,9 +98,6 @@ blocks:
           - text: „Ich komme morgen,“ sagt die Eule.
             correct: false
             info: Das Komma gehört nicht zur Rede. Es steht nach dem schließenden Anführungszeichen.
-          - text: „Ich komme morgen“ sagt die Eule.
-            correct: false
-            info: Zwischen Rede und Begleitsatz fehlt ein Komma. Es trennt die beiden.
         explanation: Steht der Begleitsatz hinten, schließt die Rede ohne Punkt, dann folgt ein Komma.
       - type: single-choice
         id: vorn-erkennen
@@ -117,21 +127,29 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [":„", ".“"], seed: 1 }
+            - { answer: ["", ":„", "", "", ".“"], seed: 1 }
           rejected:
-            - { answer: ["", ".“"], seed: 1 }
-      - type: matching
-        id: stellung-zeichen
-        text: Welches Zeichen gehört zu welcher Stellung des Begleitsatzes?
-        pairs:
-          - left: Begleitsatz vorn
-            right: Doppelpunkt vor der Rede
-          - left: Begleitsatz hinten
-            right: Komma nach dem schließenden Anführungszeichen
-        distractors:
-          - Komma vor dem öffnenden Anführungszeichen
-        explanation: Steht der Begleitsatz vorn, kündigt er die Rede mit einem Doppelpunkt an. Steht er hinten, trennt ein Komma ihn von der geschlossenen Rede.
+            - { answer: ["", "", "", "", ".“"], seed: 1 }
+      - type: multiple-choice
+        id: weglassprobe
+        text: "Prüfe mit der Weglassprobe: Bei welchen Sätzen stehen die Anführungszeichen richtig?"
+        options:
+          - text: "Die Oma verspricht: „Morgen bringe ich Kuchen mit.“"
+            correct: true
+            info: Ohne „Die Oma verspricht“ bleibt genau das übrig, was die Oma sagt.
+          - text: „Morgen bringe ich Kuchen mit, verspricht die Oma.“
+            correct: false
+            info: „verspricht die Oma“ sagt, wer spricht. Die Oma spricht diese Wörter nicht selbst.
+          - text: Morgen „bringe ich Kuchen mit“, verspricht die Oma.
+            correct: false
+            info: Auch „Morgen“ sagt die Oma. Streich den Begleitsatz und lies, was übrig bleibt.
+          - text: „Morgen bringe ich Kuchen mit“, verspricht die Oma.
+            correct: true
+            info: Die Anführungszeichen umschließen genau die Rede.
+        explanation: Die Weglassprobe trennt Rede und Begleitsatz. Nur die Rede steht zwischen den Anführungszeichen.

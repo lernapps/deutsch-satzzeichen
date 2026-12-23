@@ -5,6 +5,8 @@ import { parse } from "yaml";
 import adjektive from "../data/adjektive.yaml?raw";
 import adverbien from "../data/adverbien.yaml?raw";
 import bauplaene from "../data/bauplaene.yaml?raw";
+import gegensaetze from "../data/gegensaetze.yaml?raw";
+import satzpaare from "../data/satzpaare.yaml?raw";
 import konjunktionen from "../data/konjunktionen.yaml?raw";
 import meldungen from "../data/meldungen.yaml?raw";
 import nomen from "../data/nomen.yaml?raw";
@@ -37,6 +39,8 @@ const basis = {
   bauplaene: parse(bauplaene),
   texte: parse(meldungen),
   redeverben: parse(redeverben),
+  satzpaare: parse(satzpaare),
+  gegensaetze: parse(gegensaetze),
 };
 const fertig = (s: string | undefined) => {
   expect(s).toBeTruthy();
@@ -69,9 +73,10 @@ test.each(PLAENE.map((p) => [p] as const))("%s: 1000 Seeds", (plan) => {
     // Die Reihe: Gleichrangiges ohne Konjunktion ist durch Komma getrennt, vor und nach „und“ steht keins.
     const text = show(solution(task), task, d, "de");
     expect(text).not.toMatch(/, (und|oder)\b/);
-    // Subjekt und Verb nie getrennt
-    expect(task.luecken[0]?.muss).toBe("");
-    expect(task.luecken[1]?.muss).toBe("");
+    // Subjekt und Verb nie getrennt: vor und nach dem Pfosten steht kein Komma
+    const p = task.karten.findIndex((k) => k.pfosten);
+    expect(task.luecken[p - 1]?.muss).toBe("");
+    expect(task.luecken[p]?.muss).toBe("");
     // mistakes: eine Antwort je Fehler von about, jede ist falsch
     const m = mistakes(task, d);
     expect(m.length).toBe(about.mistakes.length);
@@ -186,7 +191,8 @@ const TEIL = [
   "zs-gefuege-mitte",
   "zs-gefuege",
   "zs-dass",
-  "zs-alle",
+  "zs-umbau",
+  "zs-satzreihe-kurz",
 ];
 test.each(TEIL.map((p) => [p] as const))("%s: 1000 Seeds, Komma zwischen Sätzen (§§ 70, 71, 73)", (plan) => {
   const d = props([plan]);
@@ -202,6 +208,11 @@ test.each(TEIL.map((p) => [p] as const))("%s: 1000 Seeds, Komma zwischen Sätzen
       /\b(weil|wenn|obwohl|bevor|dass)\b/.test(text) || task.luecken.some((l) => l.art === "gefuege-komma");
     const pfosten = task.karten.filter((k) => k.pfosten).length;
     expect(pfosten, text).toBe(2);
+    if (plan === "zs-umbau") {
+      expect(task.vorher, text).toBeTruthy();
+      expect(task.vorher).not.toBe(text);
+      fertig(describe(task, d, "de").task);
+    }
     if (task.luecken.some((l) => l.art === "gefuege-komma")) {
       // Nebensatz: ein Komma (vorn, hinten) oder zwei (Mitte), nie keins
       expect(kommas, text).toBeGreaterThanOrEqual(1);
@@ -226,6 +237,31 @@ test.each(TEIL.map((p) => [p] as const))("%s: 1000 Seeds, Komma zwischen Sätzen
         expect(check(task, falsch)).toBe(false);
       }
     }
-    expect(nebensatz || plan === "zs-satzreihe", text).toBe(true);
+    expect(nebensatz || plan.startsWith("zs-satzreihe"), text).toBe(true);
+  }
+});
+
+test("Modus pfosten: genau die gebeugten Verben, 1000 Seeds", () => {
+  const d = { ...props(["zs-satzreihe", "zs-gefuege"]), modus: "pfosten" };
+  for (let seed = 1; seed <= 1000; seed++) {
+    const task = K.generate(seed, d) as unknown as { karten: string[]; pfosten: number[] };
+    const loesung = K.solution(task as never) as unknown as number[];
+    expect(task.pfosten.length).toBe(2);
+    expect(K.check(task as never, loesung as never)).toBe(true);
+    expect(K.check(task as never, K.wrong(task as never) as never)).toBe(false);
+    fertig(K.reason(task as never, K.wrong(task as never) as never, d));
+    fertig(K.describe(task as never, d, "de").task);
+    expect(K.mistakes(task as never, d).length).toBe(about.mistakes.length);
+  }
+  fertig(unanswered(d));
+});
+
+test("Umbau der wörtlichen Rede zeigt den Satz an anderer Stelle", () => {
+  const d = props(["rede-umbau"]);
+  for (let seed = 1; seed <= 500; seed++) {
+    const task = generate(seed, d);
+    expect(check(task, solution(task))).toBe(true);
+    expect(task.vorher).toBeTruthy();
+    expect(task.vorher).not.toBe(satzMitZeichen(task, solution(task)));
   }
 });

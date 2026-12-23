@@ -186,6 +186,8 @@ function pruefe(satz: Satz): void {
 test("jeder Bauplan baut mit 1000 Seeds richtige Sätze", () => {
   const ziele = plaene.filter(
     (p) =>
+      // E04: Die Satzpaar-Baupläne baut SatzbaukastenZeichen.ts, nicht `baue` (Test: SatzKartenZeichen.test.ts).
+      (p.extra as { zeichen?: { art: string } } | undefined)?.zeichen?.art !== "paare" &&
       !p.id.endsWith("-teil") &&
       !["einfach", "meinen", "fragen", "einfach-akk", "einfach-ding", "relativ-nom", "relativ-akk"].includes(p.id),
   );

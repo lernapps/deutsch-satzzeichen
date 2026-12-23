@@ -302,3 +302,28 @@
     text: "{anzahl} Stellen fehlen noch. Lies jeden Satz noch einmal und stell die Fragen der Checkliste.",
   }
 - { id: fehlertext.loesung, text: "Satz {satz}: statt „{wort}“ richtig „{richtig}“." }
+
+# ---------- E04: Umbau, Modus pfosten, leere Lücken ----------
+- { id: sk.auftrag.umbau, text: Der Satz wurde umgestellt. Setze die Zeichen neu. }
+- { id: sk.vorher, text: "Vorher stand da: {satz}" }
+- { id: sk.hilfe.zeichen.titel, text: So bedienst du die Karten }
+- { id: sk.auftrag.pfosten, text: Tippe alle gebeugten Verben an. }
+- {
+    id: sk.hilfe.pfosten,
+    text: "Ein gebeugtes Verb passt zu „ich“, „du“, „er“ oder „wir“. Tippe jedes an. Ein zweites Antippen nimmt die Wahl zurück.",
+  }
+- { id: sk.liste.pfosten, text: Die Karten des Satzes }
+- { id: sk.unanswered.pfosten, text: Du hast noch keine Karte angetippt. }
+- { id: sp.zuviel, text: "„{a}“ ist kein Pfosten. Probe: Ändert sich das Wort, wenn du „ich“ oder „wir“ davor setzt?" }
+- { id: sp.fehlt, text: "Es fehlen noch Pfosten: {n}. Frage jeden Teil des Satzes, was geschieht." }
+- { id: sp.template, text: "Tippe in diesem Satz alle gebeugten Verben an: {satz}" }
+- {
+    id: sz.rede-innen.zuviel,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Frage: Gehören beide Karten zur selben Rede? Dann trennt sie hier nichts.",
+  }
+- { id: sz.rede-innen.anders, text: "Lücke {nr}: Schau, ob hier die Rede beginnt oder endet." }
+- {
+    id: sz.einsubjekt.zuviel,
+    text: "Lücke {nr} (vor „{b}“): Frage: Hat der Teil nach „{b}“ ein eigenes Subjekt? Ohne eigenes Subjekt ist es kein neuer Satz.",
+  }
+- { id: sz.einsubjekt.anders, text: "Lücke {nr}: Zähle die Verben mit eigenem Subjekt." }

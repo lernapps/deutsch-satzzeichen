@@ -6,7 +6,7 @@
 // antippen, dann die Stelle antippen; Knöpfe „nach vorn“ und „nach hinten“; Tab und Pfeiltasten. Die Logik ist in
 // SatzKarten.ts; „Prüfen“, Rückmeldung und „Lösung zeigen“ zeichnet die Runtime.
 import { computed, nextTick, ref, watch } from "vue";
-import { generate, type Answer, type AnswerZeichen, type TaskZeichen } from "./SatzKarten.ts";
+import { generate, type Answer, type AnswerZeichen, type TaskZeichen, type TaskPfosten } from "./SatzKarten.ts";
 import { satzText } from "./SatzKartenKern.ts";
 import { zeichenName } from "./SatzKartenZeichen.ts";
 import { satzMitZeichen } from "./SatzbaukastenZeichen.ts";
@@ -20,6 +20,21 @@ const props = defineProps<{
   rollen?: string[];
   /** Modus zeichen: die Zeichen, die zur Wahl stehen (Standard: . ? ! , : „ “). @verbatim */
   zeichen?: string[];
+  /** Die Karten ohne den dicken Rahmen am Pfosten: Das Kind findet die Verben selbst. */
+  ohneRahmen?: boolean;
+  /** Sinnvolle Satzpaare für Satzreihe und Satzgefüge (src/data/satzpaare.yaml). */
+  satzpaare?: {
+    id: string;
+    absurd?: boolean;
+    v: string;
+    rest: string;
+    neben: { s: string; rest?: string; v: string };
+    trotz: { v: string; rest: string };
+    zweit: { s: string; v: string; rest: string };
+    auch: { v: string; rest: string };
+  }[];
+  /** Gegensätze zwischen zwei Wörtern (src/data/gegensaetze.yaml). */
+  gegensaetze?: { id: string; s: string; v: string; a: string; b: string }[];
   /** Modus zeichen, wörtliche Rede: die Redeverben für den Begleitsatz (src/data/redeverben.yaml). */
   redeverben?: { id: string; er: string; art: string[] }[];
   /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
@@ -76,6 +91,10 @@ const props = defineProps<{
         konj?: string[];
         stellung?: string[];
         satzart?: string[];
+        orte?: string[];
+        formen?: string[];
+        verben?: string[];
+        umbau?: boolean;
       };
     };
     glieder: {
@@ -120,6 +139,14 @@ const wurzel = ref<HTMLElement | null>(null);
 // ---------- schneiden: gesetzte Grenzen ----------
 const grenzen = ref<number[]>([]);
 
+// ---------- pfosten: die angetippten Karten (E04) ----------
+const pt = computed(() => (props.modus === "pfosten" ? (task.value as unknown as TaskPfosten) : undefined));
+const getippt = ref<number[]>([]);
+function tippe(i: number): void {
+  getippt.value = getippt.value.includes(i) ? getippt.value.filter((x) => x !== i) : [...getippt.value, i];
+  emit("answer", getippt.value.length > 0 ? [...getippt.value].sort((a, b) => a - b) : undefined);
+}
+
 // ---------- zeichen: je Lücke eine Zeichenfolge (E04) ----------
 const zt = computed(() => (props.modus === "zeichen" ? (task.value as unknown as TaskZeichen) : undefined));
 const werte = ref<string[]>([]);
@@ -162,6 +189,8 @@ function leere(): void {
 }
 
 function zuruecksetzen(): void {
+  getippt.value = [];
+  if (pt.value) return;
   if (zt.value) {
     werte.value = zt.value.luecken.map(() => "");
     offen.value = null;
@@ -252,8 +281,29 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
   <div ref="wurzel" class="satzkarten">
     <p class="sk-auftrag">{{ task.auftrag }}</p>
 
-    <template v-if="zt">
-      <p class="sk-hilfe">{{ t("sk.hilfe.zeichen") }}</p>
+    <template v-if="pt">
+      <p class="sk-hilfe">{{ t("sk.hilfe.pfosten") }}</p>
+      <div class="sk-zeile" role="group" :aria-label="t('sk.liste.pfosten')">
+        <button
+          v-for="(k, i) in pt.karten"
+          :key="i"
+          type="button"
+          class="sk-karte"
+          :class="{ 'sk-gewaehlt': getippt.includes(i) }"
+          :aria-pressed="getippt.includes(i)"
+          @click="tippe(i)"
+        >
+          <span v-if="getippt.includes(i)" aria-hidden="true">➜ </span>{{ k }}
+        </button>
+      </div>
+    </template>
+
+    <template v-else-if="zt">
+      <p v-if="zt.vorher" class="sk-vorher">{{ t("sk.vorher", { satz: zt.vorher }) }}</p>
+      <details class="sk-hilfe">
+        <summary>{{ t("sk.hilfe.zeichen.titel") }}</summary>
+        {{ t("sk.hilfe.zeichen") }}
+      </details>
       <ol class="sk-zeile" :aria-label="t('sk.liste.zeichen')">
         <template v-for="(l, i) in zt.luecken" :key="i">
           <li v-if="l.nach === -1" class="sk-platz">
@@ -274,8 +324,8 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
           <li class="sk-platz">
             <span
               class="sk-karte"
-              :class="{ 'sk-pfosten': k.pfosten }"
-              :aria-label="k.pfosten ? `${k.text}, ${t('sk.pfosten')}` : k.text"
+              :class="{ 'sk-pfosten': k.pfosten && !ohneRahmen }"
+              :aria-label="k.pfosten && !ohneRahmen ? `${k.text}, ${t('sk.pfosten')}` : k.text"
               >{{ k.text }}</span
             >
             <template v-for="(l, i) in zt.luecken" :key="i">
@@ -435,6 +485,17 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
 .sk-hilfe {
   color: var(--page-muted);
   margin-top: 0;
+}
+.sk-hilfe summary {
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+.sk-vorher {
+  font-size: 1.1rem;
+  padding: 0.4rem 0.6rem;
+  border-left: 3px solid var(--page-border);
 }
 .sk-zeile,
 .sk-reihe {

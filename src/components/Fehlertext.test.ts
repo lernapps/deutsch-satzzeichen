@@ -8,6 +8,9 @@ import adverbien from "../data/adverbien.yaml?raw";
 import bauplaene from "../data/bauplaene.yaml?raw";
 import checkfragen from "../data/checkfragen.yaml?raw";
 import checkmaengel from "../data/checkmaengel.yaml?raw";
+import gegensaetze from "../data/gegensaetze.yaml?raw";
+import redeverben from "../data/redeverben.yaml?raw";
+import satzpaare from "../data/satzpaare.yaml?raw";
 import konjunktionen from "../data/konjunktionen.yaml?raw";
 import meldungen from "../data/meldungen.yaml?raw";
 import nomen from "../data/nomen.yaml?raw";
@@ -24,6 +27,9 @@ const basis = {
   konjunktionen: parse(konjunktionen),
   bauplaene: parse(bauplaene),
   texte: parse(meldungen),
+  redeverben: parse(redeverben),
+  satzpaare: parse(satzpaare),
+  gegensaetze: parse(gegensaetze),
   fragen: parse(checkfragen),
   maengel: parse(checkmaengel),
 };

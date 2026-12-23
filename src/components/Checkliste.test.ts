@@ -11,6 +11,8 @@ import meldungen from "../data/meldungen.yaml?raw";
 import nomen from "../data/nomen.yaml?raw";
 import praepositionen from "../data/praepositionen.yaml?raw";
 import redeverben from "../data/redeverben.yaml?raw";
+import gegensaetze from "../data/gegensaetze.yaml?raw";
+import satzpaare from "../data/satzpaare.yaml?raw";
 import verben from "../data/verben.yaml?raw";
 import {
   about,
@@ -36,6 +38,8 @@ const basis = {
   bauplaene: parse(bauplaene),
   texte: parse(meldungen),
   redeverben: parse(redeverben),
+  satzpaare: parse(satzpaare),
+  gegensaetze: parse(gegensaetze),
   fragen: parse(checkfragen),
   maengel: parse(checkmaengel),
 };

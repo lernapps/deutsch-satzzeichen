@@ -26,13 +26,15 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [":„", "!“"], seed: 1 }
+            - { answer: ["", ":„", "", "!“"], seed: 1 }
           rejected:
-            - { answer: ["", "!“"], seed: 1 }
+            - { answer: ["", "", "", "!“"], seed: 1 }
   - type: section
     id: regel
     title: Was zur Rede gehört, bleibt in der Rede
@@ -60,9 +62,6 @@ blocks:
         id: frage-hinten
         text: Welcher Satz ist richtig geschrieben?
         options:
-          - text: „Kommst du morgen?“, fragt der Igel.
-            correct: true
-            info: Das Fragezeichen gehört zur Rede und bleibt. Danach folgt ein Komma und der Begleitsatz.
           - text: „Kommst du morgen“?, fragt der Igel.
             correct: false
             info: Das Fragezeichen gehört zur Rede. Es steht vor dem schließenden Anführungszeichen.
@@ -72,6 +71,9 @@ blocks:
           - text: „Kommst du morgen?“ fragt der Igel.
             correct: false
             info: Zwischen Rede und Begleitsatz steht ein Komma, auch nach einem Fragezeichen.
+          - text: „Kommst du morgen?“, fragt der Igel.
+            correct: true
+            info: Das Fragezeichen gehört zur Rede und bleibt. Danach folgt ein Komma und der Begleitsatz.
         explanation: Das Fragezeichen bleibt in der Rede, und danach folgt ein Komma vor dem Begleitsatz.
       - type: single-choice
         id: ausruf-vorn
@@ -101,13 +103,38 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["„", "“,", "."], seed: 3 }
+            - { answer: ["„", "", "", "“,", "."], seed: 3 }
           rejected:
-            - { answer: ["", "“,", "."], seed: 3 }
+            - { answer: ["", "", "", "“,", "."], seed: 3 }
+      - type: vue-component
+        id: rede-umbau-uebung
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [".", "?", "!", ",", ":", "„", "“"]
+          plaene: [rede-umbau]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["„", "", "", "“,", "."], seed: 3 }
+          rejected:
+            - { answer: ["", "", "", "“,", "."], seed: 3 }
   - type: section
     id: rueckblick
     title: Deine Checkliste wächst
@@ -125,3 +152,37 @@ blocks:
           texte: { data: meldungen }
         nojs: |
           Die Satzzeichen-Checkliste hat zwei Fragen. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz? Die zweite Frage ist neu.
+  - type: section
+    id: schreiben
+    title: Jetzt schreibst du
+    blocks:
+      - type: text
+        text: |
+          Zum Schluss des Kapitels lässt du selbst jemanden sprechen und prüfst mit Frage 2.
+      - type: open-task
+        id: rede-eigene-saetze
+        task: |
+          Jemand fragt nach dem Weg. Schreib diese Frage als wörtliche Rede dreimal: mit dem Begleitsatz vorn, hinten und in der Mitte.
+        points:
+          - {
+              text: "Vorn steht nach dem Begleitsatz ein Doppelpunkt.",
+              source: /woertliche-rede/begleitsatz-vorn-hinten/#regel,
+            }
+          - {
+              text: "Hinten steht nach dem schließenden Anführungszeichen ein Komma.",
+              source: /woertliche-rede/begleitsatz-vorn-hinten/#regel,
+            }
+          - {
+              text: "In der Mitte steht der Begleitsatz zwischen zwei Kommas, und die Rede wird davor geschlossen und danach wieder geöffnet.",
+              source: /woertliche-rede/begleitsatz-mitte/#regel,
+            }
+          - {
+              text: "Das Fragezeichen steht innerhalb der Anführungszeichen.",
+              source: /woertliche-rede/zeichen-wandern/#regel,
+            }
+        solution: |
+          So kann es aussehen:
+
+          - Das Kind fragt: „Wo ist der Bahnhof?“
+          - „Wo ist der Bahnhof?“, fragt das Kind.
+          - „Wo ist“, fragt das Kind, „der Bahnhof?“

@@ -6,7 +6,14 @@
 // Sätzen des Satzbaukastens (SatzbaukastenZeichen.ts), die Mängel sind weggelassene oder falsch gesetzte Zeichen.
 import { type Props } from "./SatzKartenKern.ts";
 import { lexikon } from "./Wortarten.ts";
-import { type Redeverb, satzMitZeichen, zeichenSatz, type ZSatz } from "./SatzbaukastenZeichen.ts";
+import {
+  type Gegensatz,
+  type Redeverb,
+  satzMitZeichen,
+  type Satzpaar,
+  zeichenSatz,
+  type ZSatz,
+} from "./SatzbaukastenZeichen.ts";
 import { zufall } from "./Satzbaukasten.ts";
 
 export interface Frage {
@@ -27,6 +34,8 @@ export type PropsCheckliste = Omit<Props, "modus"> & {
   bisKapitel: number;
   anzahl?: number | undefined;
   redeverben?: Redeverb[] | undefined;
+  satzpaare?: Satzpaar[] | undefined;
+  gegensaetze?: Gegensatz[] | undefined;
 };
 
 /** Ein Mangel: Er liegt in Satz `satz` (ab 1) an der Lücke `luecke` und verletzt genau eine Frage. */
@@ -53,6 +62,7 @@ const geltend = (d: PropsCheckliste) => d.fragen.filter((f) => f.kapitel <= d.bi
 /** Das Zeichen, das den Mangel ergibt. */
 function kaputt(muss: string, wie: string): string {
   if (wie === "komma") return ",";
+  if (wie === "falsch") return muss === "?" ? "." : muss === "." || muss === "!" ? "?" : muss;
   if (wie === "kuerzen") return muss.length > 1 ? muss.slice(0, -1) : "";
   return "";
 }
@@ -60,7 +70,10 @@ function kaputt(muss: string, wie: string): string {
 /** Ein Text aus Sätzen des Satzbaukastens mit ein bis drei Mängeln (für Checkliste und Fehlertext). */
 export function textMitMaengeln(
   seed: number,
-  d: Pick<PropsCheckliste, "plaene" | "bauplaene" | "maengel" | "fragen" | "bisKapitel" | "anzahl" | "redeverben"> &
+  d: Pick<
+    PropsCheckliste,
+    "plaene" | "bauplaene" | "maengel" | "fragen" | "bisKapitel" | "anzahl" | "redeverben" | "satzpaare" | "gegensaetze"
+  > &
     Omit<Props, "modus" | "plaene">,
   anzahl = d.anzahl ?? 4,
 ): { saetze: ZSatz[]; maengel: Mangel[]; fragen: Frage[] } {
@@ -76,26 +89,37 @@ export function textMitMaengeln(
       const id = z.wahl(plaene);
       const plan = d.bauplaene.find((p) => p.id === id);
       if (!plan) throw new Error(`Bauplan ${id} fehlt in den Daten`);
-      saetze.push(zeichenSatz(plan, seed * 131 + versuch * 17 + i * 7, lexikon(d), d.bauplaene, d.redeverben ?? []));
+      saetze.push(zeichenSatz(plan, seed * 131 + versuch * 17 + i * 7, lexikon(d), d.bauplaene, d));
     }
     // Kandidaten je Satz
     const kandidaten = saetze.map((s, si) =>
-      s.luecken.flatMap((l, li) => {
-        const m = d.maengel.find((x) => l.art.startsWith(x.art) && fragen.some((f) => f.id === x.frage));
-        if (!m) return [];
-        const wert = kaputt(l.muss, m.wie);
-        if (wert === l.muss || l.darf.includes(wert)) return [];
-        return [{ frage: m.frage, satz: si + 1, luecke: li, wert } as Mangel];
-      }),
+      s.luecken.flatMap((l, li) =>
+        d.maengel
+          .filter((x) => l.art.startsWith(x.art) && fragen.some((f) => f.id === x.frage))
+          .flatMap((m) => {
+            const wert = kaputt(l.muss, m.wie);
+            if (wert === l.muss || l.darf.includes(wert)) return [];
+            return [{ frage: m.frage, satz: si + 1, luecke: li, wert } as Mangel];
+          }),
+      ),
     );
-    const mitMangel = kandidaten.map((k, i) => ({ k, i })).filter(({ k }) => k.length > 0);
-    if (mitMangel.length < 1) continue;
-    const wieviele = Math.min(1 + z.ganz(3), mitMangel.length);
+    const alle = kandidaten.flat();
+    if (alle.length === 0) continue;
+    // Gewichtung: Der erste Mangel gehört meist zur neuen Frage des Kapitels; höchstens ein Mangel am Satzende; je
+    // Satz höchstens einer.
+    const neu = fragen.reduce((a, b) => (b.kapitel > a.kapitel ? b : a));
+    const zuNeu = alle.filter((m) => m.frage === neu.id);
+    if (fragen.length > 1 && zuNeu.length === 0 && versuch < 20) continue;
+    const wieviele = 1 + z.ganz(3);
     const maengel: Mangel[] = [];
-    const frei = [...mitMangel];
-    for (let k = 0; k < wieviele; k++) {
-      const gewaehlt = frei.splice(z.ganz(frei.length), 1)[0];
-      if (gewaehlt) maengel.push(z.wahl(gewaehlt.k));
+    let frei = alle;
+    for (let k = 0; k < wieviele && frei.length > 0; k++) {
+      const vorzug = k === 0 && z.zahl() < 0.8 ? frei.filter((m) => m.frage === neu.id) : [];
+      // Erst die Frage wählen, dann die Stelle: So überwiegt keine Art von Stellen.
+      const wahlFrage = z.wahl([...new Set((vorzug.length > 0 ? vorzug : frei).map((m) => m.frage))]);
+      const gewaehlt = z.wahl(frei.filter((m) => m.frage === wahlFrage));
+      maengel.push(gewaehlt);
+      frei = frei.filter((m) => m.satz !== gewaehlt.satz && !(gewaehlt.frage === "satzende" && m.frage === "satzende"));
     }
     maengel.sort((a, b) => a.satz - b.satz);
     return { saetze, maengel, fragen };

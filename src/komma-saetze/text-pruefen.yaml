@@ -27,6 +27,8 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
@@ -36,8 +38,8 @@ blocks:
                   {
                     "satzende": { "urteil": "nicht-erfuellt", "stelle": 1 },
                     "rede": { "urteil": "erfuellt" },
-                    "aufzaehlung": { "urteil": "nicht-erfuellt", "stelle": 4 },
-                    "satz": { "urteil": "nicht-erfuellt", "stelle": 3 },
+                    "aufzaehlung": { "urteil": "erfuellt" },
+                    "satz": { "urteil": "nicht-erfuellt", "stelle": 2 },
                   },
                 seed: 1,
               }
@@ -47,8 +49,8 @@ blocks:
                   {
                     "satzende": { "urteil": "erfuellt" },
                     "rede": { "urteil": "erfuellt" },
-                    "aufzaehlung": { "urteil": "nicht-erfuellt", "stelle": 4 },
-                    "satz": { "urteil": "nicht-erfuellt", "stelle": 3 },
+                    "aufzaehlung": { "urteil": "erfuellt" },
+                    "satz": { "urteil": "nicht-erfuellt", "stelle": 2 },
                   },
                 seed: 1,
               }
@@ -94,6 +96,8 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
@@ -102,32 +106,80 @@ blocks:
                 answer:
                   [
                     { "wort": 5, "text": "Gitarre?" },
-                    { "wort": 23, "text": "schläft." },
-                    { "wort": 27, "text": "unten," },
+                    { "wort": 9, "text": "singt," },
+                    { "wort": 35, "text": "scheint," },
                   ],
                 seed: 1,
               }
           rejected:
             - {
                 answer:
-                  [
-                    { "wort": 5, "text": "Gitarre" },
-                    { "wort": 23, "text": "schläft" },
-                    { "wort": 27, "text": "unten" },
-                  ],
+                  [{ "wort": 5, "text": "Gitarre" }, { "wort": 9, "text": "singt" }, { "wort": 35, "text": "scheint" }],
                 seed: 1,
               }
       - type: single-choice
         id: text-frage-4
-        text: "Der Text sagt: „Der Hase kauft Brot, denn die Eule hat Hunger.“ Ist Frage 4 erfüllt?"
+        text: "Ein Text enthält den Satz „Der Hase kauft Brot, weil die Eule hungrig ist und wartet.“ Ist Frage 4 erfüllt?"
         options:
-          - text: Ja, zwei Pfosten und ein Komma dazwischen
+          - text: Ja, die Kommas stehen richtig
             correct: true
-            info: „kauft“ und „hat“ sind zwei gebeugte Verben. Die Hauptsätze sind durch „denn“ verbunden, und davor steht das Komma.
-          - text: Nein, das Komma gehört nicht vor „denn“
+            info: Das Komma trennt den Nebensatz mit „weil“. „ist und wartet“ teilen sich ein Subjekt.
+          - text: Nein, vor „weil“ steht ein Komma zu viel
             correct: false
-            info: Vor „denn“ steht ein Komma. „denn“ gehört nicht zu „und“ und „oder“.
-          - text: Nein, es fehlt ein zweites Komma am Ende
+            info: Mit „weil“ beginnt ein Nebensatz. Davor gehört das Komma.
+          - text: Nein, vor „und“ fehlt ein Komma
             correct: false
-            info: Am Ende des Satzes steht der Punkt. Ein Komma gehört nur zwischen die beiden Sätze.
-        explanation: Zwei Pfosten bedeuten zwei Sätze, und zwischen zwei Hauptsätzen mit „denn“ steht ein Komma.
+            info: „wartet“ hat kein eigenes Subjekt. Mit „ist“ teilt es sich „die Eule“. Darum steht vor „und“ keines.
+        explanation: Zähle die Verben mit eigenem Subjekt. Vor jedem Nebensatz steht ein Komma, vor einem zweiten Verb ohne eigenes Subjekt nicht.
+  - type: section
+    id: schreiben
+    title: Jetzt schreibst du
+    blocks:
+      - type: text
+        text: |
+          Zum Schluss schreibst du selbst: erst zwei Sätze zu diesem Kapitel, dann einen eigenen Text mit allen vier Fragen.
+      - type: open-task
+        id: saetze-verbinden
+        task: |
+          Verbinde „Es regnet“ und „Wir bleiben im Haus“ dreimal: mit „denn“, mit „weil“ hinten und mit „weil“ vorn.
+        points:
+          - { text: "Vor „denn“ steht ein Komma.", source: /komma-saetze/satzreihe/#regel }
+          - {
+              text: "Vor „weil“ steht ein Komma, wenn der Nebensatz hinten steht.",
+              source: /komma-saetze/satzgefuege/#regel,
+            }
+          - {
+              text: "Steht der Nebensatz vorn, steht das Komma hinter seinem Verb.",
+              source: /komma-saetze/satzgefuege/#regel,
+            }
+          - { text: "Im Nebensatz steht das gebeugte Verb am Ende.", source: /komma-saetze/pfosten-zaehlen/#regel }
+        solution: |
+          So kann es aussehen:
+
+          - Wir bleiben im Haus, denn es regnet.
+          - Wir bleiben im Haus, weil es regnet.
+          - Weil es regnet, bleiben wir im Haus.
+      - type: open-task
+        id: eigener-text
+        task: |
+          Schreib eine kleine Geschichte mit mindestens fünf Sätzen. Darin soll jemand sprechen, etwas aufgezählt werden und ein Nebensatz vorkommen.
+          Prüfe deinen Text danach viermal, je einmal mit einer Frage der Checkliste.
+        points:
+          - {
+              text: "Jeder Satz endet mit dem Zeichen, das zu dem passt, was er will.",
+              source: /satzende/zeichen-am-ende/#regel,
+            }
+          - {
+              text: "Bei der wörtlichen Rede stehen Anführungszeichen, Doppelpunkt oder Komma richtig.",
+              source: /woertliche-rede/zeichen-wandern/#regel,
+            }
+          - {
+              text: "In der Aufzählung stehen die Kommas, und vor „und“ steht keines.",
+              source: /aufzaehlung/gleichrangig/#regel,
+            }
+          - { text: "Vor oder nach jedem Nebensatz steht ein Komma.", source: /komma-saetze/satzgefuege/#regel }
+          - { text: "Die Sätze hängen zusammen und erzählen etwas.", kind: form }
+        solution: |
+          So kann es aussehen:
+
+          Am Samstag ging Tom in den Wald. Er nahm ein Brot, eine Flasche und eine Lampe mit. Plötzlich raschelte es, weil ein Igel im Laub wühlte. „Wer ist da?“, fragte Tom. Der Igel schnaufte nur.

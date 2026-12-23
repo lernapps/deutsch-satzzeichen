@@ -25,6 +25,8 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
@@ -43,14 +45,15 @@ blocks:
 
           - Steht der Nebensatz **hinten**, steht ein Komma davor.
           - Steht der Nebensatz **vorn**, steht ein Komma dahinter.
-          - Steht der Nebensatz **in der Mitte**, steht auf beiden Seiten ein Komma, wie bei einem eingeschobenen Satz.
+          - Steht der Nebensatz **in der Mitte**, steht auf beiden Seiten ein Komma, wie bei einem eingeschobenen Satz. Der
+            typische Fehler ist, das zweite Komma zu vergessen.
       - type: table
         caption: Der Nebensatz an drei Stellen
         header: ["Stellung", "Beispiel", "Kommas"]
         rows:
           - ["hinten", "Der Igel schläft, weil die Eule wacht.", "ein Komma davor"]
           - ["vorn", "Weil die Eule wacht, schläft der Igel.", "ein Komma dahinter"]
-          - ["in der Mitte", "Der Igel schläft, weil die Eule wacht, draußen.", "ein Komma davor und eines dahinter"]
+          - ["in der Mitte", "Der Igel bleibt, weil es regnet, im Haus.", "ein Komma davor und eines dahinter"]
       - type: definition
         term: Satzgefüge
         explanation: Ein Satzgefüge besteht aus einem Hauptsatz und einem Nebensatz. Ein Komma trennt sie.
@@ -65,37 +68,48 @@ blocks:
         id: mitte-gefuege
         text: Welcher Satz ist richtig geschrieben?
         options:
-          - text: Der Igel schläft, weil die Eule wacht, draußen.
+          - text: Der Igel bleibt, weil es regnet, im Haus.
             correct: true
             info: Der Nebensatz steht in der Mitte des Hauptsatzes. Darum steht vor und nach ihm ein Komma.
-          - text: Der Igel schläft, weil die Eule wacht draußen.
+          - text: Der Igel bleibt, weil es regnet im Haus.
             correct: false
             info: Das zweite Komma fehlt. Der Hauptsatz geht nach dem Nebensatz weiter.
-          - text: Der Igel schläft weil die Eule wacht, draußen.
+          - text: Der Igel bleibt weil es regnet, im Haus.
             correct: false
             info: Das erste Komma fehlt. Vor dem Einleitewort „weil“ beginnt der Nebensatz.
         explanation: Steht ein Nebensatz in der Mitte, trennt ihn ein Komma auf beiden Seiten.
-      - type: single-choice
+      - type: number
         id: dass-vorn
-        text: Welches Komma fehlt in „Dass der Löwe träumt sagen die Nachbarn“?
+        text: Wie viele Kommas fehlen in „Die Oma sagt dass der Hund bellt weil er Hunger hat“?
+        answer: 2
+        tolerance: 0
+        mistakes:
+          - answer: 1
+            message: Es gibt mehr als einen Nebensatz. Suche jedes Einleitewort und jedes Verb am Ende.
+          - answer: 3
+            message: Zwischen Subjekt und Pfosten steht kein Komma. Zähle nur die Grenzen zwischen den Teilsätzen.
+        explanation: „dass der Hund bellt“ und „weil er Hunger hat“ sind zwei Nebensätze. Vor jedem steht ein Komma.
+      - type: single-choice
+        id: als-komma
+        text: Welches Komma fehlt in „Als der Hund bellte lief die Katze weg“?
         options:
-          - text: Nach „träumt“
+          - text: Nach „lief“
+            correct: false
+            info: „lief die Katze weg“ ist der Hauptsatz. Er wird nicht getrennt.
+          - text: Nach „bellte“
             correct: true
-            info: Der Nebensatz „Dass der Löwe träumt“ steht vorn. Sein Verb steht am Ende. Danach beginnt der Hauptsatz, und dazwischen steht das Komma.
-          - text: Vor „Dass“
+            info: Der Nebensatz mit „als“ steht vorn und endet mit seinem Verb „bellte“.
+          - text: Nach „Hund“
             correct: false
-            info: Vor „Dass“ beginnt der Satz. Dort steht kein Komma.
-          - text: Nach „sagen“
-            correct: false
-            info: „sagen die Nachbarn“ ist der Hauptsatz. Zwischen Pfosten und Subjekt steht kein Zeichen.
-        explanation: Der Nebensatz am Anfang endet mit seinem Verb. Danach beginnt der Hauptsatz, und das Komma trennt beide.
+            info: „Als der Hund“ ist noch kein ganzer Teilsatz. Sein Verb kommt erst danach.
+        explanation: Steht der Nebensatz vorn, kommt das Komma hinter sein Verb.
       - type: vue-component
         id: gefuege-uebung
         component: SatzKarten
         props:
           modus: zeichen
           zeichen: [",", "."]
-          plaene: [zs-alle]
+          plaene: [zs-gefuege]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -103,13 +117,15 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["", ",", "", "", ",", "."], seed: 1 }
+            - { answer: ["", "", ",", "", "", "."], seed: 1 }
           rejected:
-            - { answer: ["", "", "", "", ",", "."], seed: 1 }
+            - { answer: ["", "", "", "", "", "."], seed: 1 }
       - type: vue-component
         id: gefuege-dass
         component: SatzKarten
@@ -124,10 +140,35 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["", ",", "", "", "."], seed: 2 }
+            - { answer: ["", "", "", ",", "", "."], seed: 2 }
           rejected:
-            - { answer: ["", "", "", "", "."], seed: 2 }
+            - { answer: ["", "", "", "", "", "."], seed: 2 }
+      - type: vue-component
+        id: gefuege-umbau
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [zs-umbau]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["", "", "", ",", "", "", "."], seed: 2 }
+          rejected:
+            - { answer: ["", "", "", "", "", "", "."], seed: 2 }

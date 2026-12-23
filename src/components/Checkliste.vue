@@ -17,6 +17,19 @@ const props = defineProps<{
   redeverben?: { id: string; er: string; art: string[] }[];
   /** Modus pruefen: die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
   plaene: string[];
+  /** Sinnvolle Satzpaare (src/data/satzpaare.yaml). */
+  satzpaare?: {
+    id: string;
+    absurd?: boolean;
+    v: string;
+    rest: string;
+    neben: { s: string; rest?: string; v: string };
+    trotz: { v: string; rest: string };
+    zweit: { s: string; v: string; rest: string };
+    auch: { v: string; rest: string };
+  }[];
+  /** Gegensätze (src/data/gegensaetze.yaml). */
+  gegensaetze?: { id: string; s: string; v: string; a: string; b: string }[];
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */
   nomen: { id: string; grund: string; genus: string; plural?: string; genSg: string; obl?: string; gruppe: string }[];
   verben: {
@@ -69,6 +82,10 @@ const props = defineProps<{
         konj?: string[];
         stellung?: string[];
         satzart?: string[];
+        orte?: string[];
+        formen?: string[];
+        verben?: string[];
+        umbau?: boolean;
       };
     };
     glieder: {
