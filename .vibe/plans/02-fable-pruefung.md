@@ -136,11 +136,11 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Gemeinsam: satzpaare.yaml und Generator (paare, Gegensatz, Subjekt-Aufzählung, Rede je Satzglied, Umbau, Modus pfosten, gewichtete Mängel); kein Sub-Agent
-- [ ] Kapitel satzende: Funde 2, 7, 8, 9, 14 und offene Aufgabe
-- [ ] Kapitel woertliche-rede: Funde 4e, 5, 9, 14 und offene Aufgabe
-- [ ] Kapitel aufzaehlung: Funde 4c, 4f, 9, 12, 13 und offene Aufgabe
-- [ ] Kapitel komma-saetze: Funde 3, 4a, 4b, 4d, 10 und offene Aufgaben (Kapitel und App)
+- [x] Gemeinsam: satzpaare.yaml und Generator (paare, Gegensatz, Subjekt-Aufzählung, Rede je Satzglied, Umbau, Modus pfosten, gewichtete Mängel); kein Sub-Agent
+- [x] Kapitel satzende: Funde 2, 7, 8, 9, 14 und offene Aufgabe
+- [x] Kapitel woertliche-rede: Funde 4e, 5, 9, 14 und offene Aufgabe
+- [x] Kapitel aufzaehlung: Funde 4c, 4f, 9, 12, 13 und offene Aufgabe
+- [x] Kapitel komma-saetze: Funde 3, 4a, 4b, 4d, 10 und offene Aufgaben (Kapitel und App)
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
