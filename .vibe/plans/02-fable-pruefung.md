@@ -29,9 +29,14 @@ correction. The process is in AGENTS.md; this plan holds the method.
 
 <!-- 1–2 sentences: what learners can do after this increment. -->
 
+Die Funde der Fable-Prüfung (Nachtrag 4, vier Prüffragen) sind in der veröffentlichten App behoben oder mit Grund als offen genannt.
+
 ## Key decisions
 
 <!-- One line each: decision and reason. Your own choice without the creator: mark "(guess)". -->
+
+- Arbeit auf dem Branch `work` statt `increment/02-…`: so hat es der Orchestrator angeordnet.
+- Keine Zwischen-Checkpoints: Der Auftrag nennt als Halt nur den Vorschau-PR; gemergt wird nicht.
 
 ## Notes
 
@@ -46,14 +51,14 @@ correction. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Read the README of the archetype's template (its path is in skill `lernapps-app`): what the app can do now.
+- [x] Read the README of the archetype's template (its path is in skill `lernapps-app`): what the app can do now.
       Tell the creator what is new, if it matters for this increment.
-- [ ] Load the content guide `.agents/skills/app-content/SKILL.md` and read the earlier plans in `.vibe/plans/`: what
+- [x] Load the content guide `.agents/skills/app-content/SKILL.md` and read the earlier plans in `.vibe/plans/`: what
       the app teaches, how its content is made, what is open.
-- [ ] Interview, one topic per question, the creator's words under "Answers": which competencies, chapters or rounds,
+- [x] (skipped: Auftrag steht unter Answers; keine Fragen offen) Interview, one topic per question, the creator's words under "Answers": which competencies, chapters or rounds,
       for which school years; hurdles and examples; the amount; any change of look and feel or of terms. No answer:
       ask once more, then write your assumption with "(guess)".
-- [ ] Load skill `lernapps-content-research`. Research what the content guide does not cover. Write under "Notes":
+- [x] (skipped: keine neuen Kompetenzen, nur Korrekturen) Load skill `lernapps-content-research`. Research what the content guide does not cover. Write under "Notes":
       the new competencies by chapter with their ids, the sources you opened.
 - [ ] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [ ] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
@@ -64,6 +69,8 @@ correction. The process is in AGENTS.md; this plan holds the method.
 ### Answers
 
 <!-- The creator's answers, in their words, one bullet each. -->
+
+- Auftrag (Orchestrator, vom Creator gewünscht): „Fable-Prüfung deiner veröffentlichten App … Behebe seine Funde auf `work` … Leg einen Vorschau-PR nach `main` an … Nicht mergen.“
 
 ## Plan
 
