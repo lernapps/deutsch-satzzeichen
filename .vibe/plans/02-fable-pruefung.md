@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -42,6 +42,16 @@ Die Funde der Fable-Prüfung (Nachtrag 4, vier Prüffragen) sind in der veröffe
 
 <!-- New competencies by chapter (ids of the strand), didactic approach, scope, sources and licences, open questions. -->
 
+Fable-Bericht: 14 Funde an der App, 6 an Vorlage und Laufzeit (diese gehen an den Orchestrator). Keine neuen Kompetenzen.
+
+- Offene Aufgaben (`open-task`) je Kapitel und eine am App-Ende (Fund 1).
+- Satzreihe und Satzgefüge aus sinnvollen Satzpaaren (`src/data/satzpaare.yaml`): ohne Konjunktion, „und“ mit einem Subjekt, natürlicher Nebensatz in der Mitte, wenig Unsinn (Funde 3, 4a, 4b, 11).
+- Wörtliche Rede: jede Karte ein Satzglied, Anfangslücke immer, auch leere Lücken; Ich- und Du-Sätze (Funde 5, 11).
+- Aufzählung auch im Subjekt, Gegensatz mit „aber/doch/jedoch“, „keinen …, sondern“ (Funde 4c, 5, 12).
+- Neu: Pfosten finden (Karten ohne Rahmen), Umbau-Aufgabe „vorher – jetzt“ (Funde 4d, 4e, 5).
+- Text prüfen: Mängel zum Kapitelthema, höchstens einer am Satzende, neue Mängelarten (Funde 4f, 4g, 6).
+- Feste Fragen: falsche Rückmeldung, Reihenfolge der Optionen, schwache Fragen, Begriff „Teilsatz“ (Funde 2, 7–10, 13, 14).
+
 ## Explore
 
 <!--
@@ -60,11 +70,12 @@ Die Funde der Fable-Prüfung (Nachtrag 4, vier Prüffragen) sind in der veröffe
       ask once more, then write your assumption with "(guess)".
 - [x] (skipped: keine neuen Kompetenzen, nur Korrekturen) Load skill `lernapps-content-research`. Research what the content guide does not cover. Write under "Notes":
       the new competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
-- [ ] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
+- [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
+- [x] The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Orchestrator (vom Creator gewünscht), kein Zwischen-Stopp vorgesehen: „Behebe seine Funde auf work. […] Leg einen Vorschau-PR nach main an […] Dann wartest du.“
 
 ### Answers
 
@@ -81,21 +92,27 @@ Die Funde der Fable-Prüfung (Nachtrag 4, vier Prüffragen) sind in der veröffe
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] (skipped: Funde und Vorgehen stehen im Plan; der Auftrag sieht den Bericht erst mit dem Vorschau-PR vor) Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator (vom Creator gewünscht), kein Zwischen-Stopp vorgesehen: „Behebe seine Funde auf work. […] Leg einen Vorschau-PR nach main an […] Dann wartest du.“
 
 ### Content method
 
 <!-- One line each: the guide's patterns, figures and components used, and where; anything new, what it does and
 cannot. Something new goes into the guide in the slice that adds it. -->
+
+- Kapitel 1: Frage `grenzfall-frage` neu (rhetorische Frage), `indirekte-frage` auf `saetze-trennen`, Umstellprobe als Beispiel, offene Aufgabe.
+- Kapitel 2: Karten je Satzglied, Umbau-Aufgabe (`SatzKarten`, Feld `umbau`), Weglassprobe als Text und Frage, offene Aufgabe.
+- Kapitel 3: Aufzählung im Subjekt, Gegensatz-Sätze aus `satzpaare.yaml`, Mängel gewichtet, offene Aufgabe.
+- Kapitel 4: Plan-Art `paare`, Modus `pfosten` von `SatzKarten` (Pfosten antippen), Umbau-Aufgabe, offene Aufgaben für Kapitel und App.
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
@@ -111,15 +128,20 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] (skipped: Branch work laut Auftrag) `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] (skipped: Werkzeug-Update kam mit dem Merge von main; lernapps check grün) Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [ ] Gemeinsam: satzpaare.yaml und Generator (paare, Gegensatz, Subjekt-Aufzählung, Rede je Satzglied, Umbau, Modus pfosten, gewichtete Mängel); kein Sub-Agent
+- [ ] Kapitel satzende: Funde 2, 7, 8, 9, 14 und offene Aufgabe
+- [ ] Kapitel woertliche-rede: Funde 4e, 5, 9, 14 und offene Aufgabe
+- [ ] Kapitel aufzaehlung: Funde 4c, 4f, 9, 12, 13 und offene Aufgabe
+- [ ] Kapitel komma-saetze: Funde 3, 4a, 4b, 4d, 10 und offene Aufgaben (Kapitel und App)
+<!-- tasks: slices (5 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether

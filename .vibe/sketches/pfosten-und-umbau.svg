@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 170" font-family="sans-serif" font-size="13">
+<text x="4" y="14">Pfosten finden: Karten ohne Rahmen antippen</text>
+<g fill="none" stroke="#333" stroke-width="2"><rect x="4" y="24" width="70" height="30"/><rect x="80" y="24" width="70" height="30" stroke-width="4"/><rect x="156" y="24" width="70" height="30"/></g>
+<text x="12" y="44">der Igel</text><text x="86" y="44">➜ bleibt</text><text x="164" y="44">im Haus</text>
+<text x="4" y="86">Umbau: vorher zeigen, jetzt Zeichen setzen</text>
+<text x="4" y="108">Vorher: Der Igel sagt: „Ich komme.“</text>
+<g fill="none" stroke="#333" stroke-width="2"><rect x="24" y="120" width="70" height="30"/><rect x="120" y="120" width="100" height="30"/><rect x="4" y="122" width="16" height="26" stroke-dasharray="3"/><rect x="98" y="122" width="16" height="26" stroke-dasharray="3"/></g>
+<text x="30" y="140">Ich komme</text><text x="126" y="140">sagt der Igel</text>
+</svg>
