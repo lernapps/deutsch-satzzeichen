@@ -4,7 +4,7 @@
 archetype: explainer
 phase: commit
 prePushFailures: 1
-failedChecks: { app-content-guide: 1, checks-pass: 1 }
+failedChecks: { app-content-guide: 1, checks-pass: 2 }
 ---
 
 # Plan: deutsch-satzzeichen, first version
