@@ -206,7 +206,7 @@
 # E04: Komma zwischen Sätzen (Amtliches Regelwerk §§ 70, 71, 73). Die Meldungen fragen nach den Pfosten, sie nennen das Zeichen nicht.
 - {
     id: sz.satzreihe-komma.fehlt,
-    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Zähle die Pfosten, die gebeugten Verben. Wo beginnt ein zweiter Satz, der auch allein stehen könnte? Frage: Wie viele gebeugte Verben hat der Satz, und wo beginnt ein neuer Satz?",
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Zähle die Pfosten, die gebeugten Verben. Wo beginnt ein zweiter Teilsatz mit eigenem Subjekt? Frage: Wie viele gebeugte Verben hat der Satz, und wo beginnt ein neuer Teilsatz?",
   }
 - {
     id: sz.satzreihe-komma.anders,
@@ -226,15 +226,15 @@
   }
 - {
     id: sz.teilglied.zuviel,
-    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Beide Karten gehören zu demselben Satz. Probe: Zähle die Pfosten links und rechts der Lücke. Ein neuer Satz braucht einen neuen Pfosten.",
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Beide Karten gehören zu demselben Teilsatz. Probe: Zähle die Pfosten links und rechts der Lücke. Ein neuer Teilsatz braucht einen neuen Pfosten.",
   }
 - {
     id: sz.teilglied.anders,
-    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Beide Karten gehören zu demselben Satz. Das Zeichen passt hier nicht.",
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Beide Karten gehören zu demselben Teilsatz. Das Zeichen passt hier nicht.",
   }
 - {
     id: sz.nachkonj-satz.zuviel,
-    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Die Konjunktion gehört zu dem Satz, den sie einleitet. Probe: Steht zwischen einem Einleitewort und dem Rest seines Satzes ein Zeichen?",
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Die Konjunktion gehört zu dem Teilsatz, den sie einleitet. Probe: Steht zwischen einem Einleitewort und dem Rest seines Teilsatzes ein Zeichen?",
   }
 - {
     id: sz.nachkonj-satz.anders,
