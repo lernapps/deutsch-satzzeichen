@@ -232,7 +232,10 @@ function reihe(
   // Aufzählung im Subjekt: mehrere Tiere oder Personen, das Verb in der Mehrzahl (wie der Infinitiv).
   if (zp.art === "reihe" && z.wahl(zp.orte ?? ["objekt"]) === "subjekt" && verb.inf !== "sein") {
     const wer = lex.nomen.filter(
-      (n) => (n.gruppe === "tier" || n.gruppe === "person") && verb.subjekt.includes(n.gruppe),
+      (n) =>
+        (n.gruppe === "tier" || n.gruppe === "person") &&
+        verb.subjekt.includes(n.gruppe) &&
+        !satz.woerter.some((w) => w.karte === objektKarte && w.lex === n.id),
     );
     if (wer.length >= 3) {
       const gewaehlt: NomenEintrag[] = [];
@@ -275,6 +278,7 @@ function reihe(
     karten.push({ text: glieder[1]?.text ?? "", pfosten: false, rolle: "glied" });
     arten.push({ muss: ".", darf: ["!"], art: "ende" });
   } else {
+    arten[1] = { muss: "", art: "glied-nachpfosten" };
     let konj = z.wahl(zp.konj ?? ["und"]);
     // Ohne Konjunktion erst ab drei Gliedern: Zwei allein wirken wie ein abgebrochener Satz.
     if (konj === "keine" && glieder.length < 3) konj = "und";

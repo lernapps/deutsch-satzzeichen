@@ -62,16 +62,16 @@ blocks:
         id: frage-hinten
         text: Welcher Satz ist richtig geschrieben?
         options:
-          - text: „Kommst du morgen“?, fragt der Igel.
+          - text: „Wo ist mein Ball“?, fragt die Maus.
             correct: false
             info: Das Fragezeichen gehört zur Rede. Es steht vor dem schließenden Anführungszeichen.
-          - text: „Kommst du morgen.“, fragt der Igel.
+          - text: „Wo ist mein Ball.“, fragt die Maus.
             correct: false
             info: Die Rede ist eine Frage. Ihr Fragezeichen fällt nicht weg. Nur ein Punkt fällt vor dem Begleitsatz weg.
-          - text: „Kommst du morgen?“ fragt der Igel.
+          - text: „Wo ist mein Ball?“ fragt die Maus.
             correct: false
             info: Zwischen Rede und Begleitsatz steht ein Komma, auch nach einem Fragezeichen.
-          - text: „Kommst du morgen?“, fragt der Igel.
+          - text: „Wo ist mein Ball?“, fragt die Maus.
             correct: true
             info: Das Fragezeichen gehört zur Rede und bleibt. Danach folgt ein Komma und der Begleitsatz.
         explanation: Das Fragezeichen bleibt in der Rede, und danach folgt ein Komma vor dem Begleitsatz.
@@ -151,7 +151,7 @@ blocks:
           fragen: { data: checkfragen }
           texte: { data: meldungen }
         nojs: |
-          Die Satzzeichen-Checkliste hat zwei Fragen. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz? Die zweite Frage ist neu.
+          Die Satzzeichen-Checkliste hat zwei Fragen. 1. Steht am Ende jedes Satzes das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz? Die zweite Frage ist neu.
   - type: section
     id: schreiben
     title: Jetzt schreibst du

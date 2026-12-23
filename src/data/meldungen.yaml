@@ -137,7 +137,7 @@
   }
 - {
     id: sz.sondern.fehlt,
-    text: "Lücke {nr} (vor „{b}“): „{b}“ drückt einen Gegensatz aus. Anders als „und“ und „oder“ steht es nicht allein für eine Reihe. Prüfe: Steht Gleichrangiges nebeneinander, ohne „und“ oder „oder“?",
+    text: "Lücke {nr} (vor „{b}“): „{b}“ stellt zwei Dinge gegeneinander. Frage: Was gilt vor dem Verbindungswort bei einem Gegensatz?",
   }
 - { id: sz.sondern.anders, text: "Lücke {nr} (vor „{b}“): Dieses Zeichen passt hier nicht. Denk an den Gegensatz." }
 - {
@@ -197,11 +197,11 @@
   }
 - {
     id: sz.satzmitte.zuviel,
-    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Hier geht der Satz weiter. Probe: Jeder Satz hat genau einen Pfosten, ein gebeugtes Verb. Beginnt nach „{a}“ schon ein neuer Satz?",
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Hier geht der Satz weiter. Probe: In diesem Text hat jeder Satz genau einen Pfosten, ein gebeugtes Verb. Beginnt nach „{a}“ schon ein neuer Satz?",
   }
 - {
     id: sz.satzmitte.anders,
-    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Hier geht der Satz weiter. Probe: Jeder Satz hat genau einen Pfosten, ein gebeugtes Verb. Beginnt nach „{a}“ schon ein neuer Satz?",
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Hier geht der Satz weiter. Probe: In diesem Text hat jeder Satz genau einen Pfosten, ein gebeugtes Verb. Beginnt nach „{a}“ schon ein neuer Satz?",
   }
 # E04: Komma zwischen Sätzen (Amtliches Regelwerk §§ 70, 71, 73). Die Meldungen fragen nach den Pfosten, sie nennen das Zeichen nicht.
 - {
@@ -275,7 +275,7 @@
 # ---------- E04: Fehlertext (Kopie aus lernapps/deutsch-zeitformen, Texte für die Quelle zeichen). Platzhalter: {satz}, {wort}, {antwort}, {anzahl}, {richtig}
 - {
     id: fehlertext.auftrag.zeichen,
-    text: "Im Text fehlt ein Zeichen, oder es steht eines zu viel. Tipp das Wort an, bei dem etwas nicht stimmt. Schreib es dann mit dem Zeichen, das dahinter stehen muss. Steht ein Zeichen zu viel, schreib das Wort ohne Zeichen.",
+    text: "An ein bis drei Stellen fehlt ein Zeichen, steht eines zu viel oder steht das falsche. Tippe das Wort an, hinter dem etwas nicht stimmt, und schreib es richtig.",
   }
 - { id: fehlertext.text, text: Text }
 - { id: fehlertext.angetippt, text: angetippt }

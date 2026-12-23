@@ -61,7 +61,7 @@ blocks:
           Stelle die Fragen nacheinander. Lies den ganzen Text bei jeder Frage noch einmal und achte nur auf diese
           eine Frage. So übersiehst du weniger.
 
-          Bei Frage 3 hilft dir die „und“-Probe: Setze „und“ zwischen zwei Karten. Passt es, und kein „und“ steht dort,
+          Bei Frage 3 hilft dir die „und“-Probe: Setze „und“ zwischen zwei Teile. Passt es, und kein „und“ steht dort,
           muss ein Komma stehen. Steht ein Komma vor „und“ oder „oder“ zwischen Wörtern oder Wortgruppen, ist es überflüssig. Zwischen zwei Hauptsätzen darf es stehen, dazu kommst du im nächsten Kapitel.
   - type: section
     id: uebung
@@ -92,13 +92,17 @@ blocks:
           accepted:
             - {
                 answer:
-                  [{ "wort": 1, "text": "Buch" }, { "wort": 11, "text": "Lehrerin" }, { "wort": 29, "text": "Park," }],
+                  [
+                    { "wort": 5, "text": "spannend." },
+                    { "wort": 9, "text": "Pferd," },
+                    { "wort": 31, "text": "Woche," },
+                  ],
                 seed: 1,
               }
           rejected:
             - {
                 answer:
-                  [{ "wort": 1, "text": "Buch," }, { "wort": 11, "text": "Lehrerin," }, { "wort": 29, "text": "Park" }],
+                  [{ "wort": 5, "text": "spannend" }, { "wort": 9, "text": "Pferd" }, { "wort": 31, "text": "Woche" }],
                 seed: 1,
               }
       - type: multiple-choice

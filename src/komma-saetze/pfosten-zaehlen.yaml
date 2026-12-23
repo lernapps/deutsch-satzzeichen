@@ -40,7 +40,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Zu jedem Satz gehört ein Pfosten. Hat ein Satz einen zweiten Pfosten mit **eigenem Subjekt**, besteht er aus zwei **Teilsätzen**,
+          Zu jedem Teilsatz gehört ein Pfosten. Hat ein Satz einen zweiten Pfosten mit **eigenem Subjekt**, besteht er aus zwei **Teilsätzen**,
           und zwischen zwei Teilsätzen steht meist ein Zaun. Die Frage an den Satz heißt darum: **Wie viele gebeugte
           Verben mit eigenem Subjekt hat der Satz? Wo beginnt ein neuer Satz?**
 
@@ -119,22 +119,22 @@ blocks:
           - answer: 2
             message: "Eines deiner beiden Wörter ändert sich nicht mit dem Subjekt. Probe: Setz „wir“ statt „der Igel“ ein. Welche Wörter ändern sich?"
           - answer: 3
-            message: „schlafen“ und „gehen“ stehen in der Grundform. Nur ein Verb ist gebeugt, nämlich das, das zu „er“ passt.
+            message: „schlafen“ und „gehen“ stehen in der Grundform. Sie ändern sich nicht mit dem Subjekt und sind keine Pfosten.
         explanation: Nur „will“ ist gebeugt. „schlafen“ und „gehen“ sind Grundformen. Der Satz hat einen Pfosten, also einen Satz.
       - type: multiple-choice
         id: pfosten-und
         text: Welche Sätze sind richtig geschrieben?
         options:
-          - text: Der Igel schläft und träumt.
+          - text: Die Maus singt und tanzt.
             correct: true
-            info: "Es gibt nur ein Subjekt, „der Igel“, mit zwei Verben. Das ist ein Satz, und darum steht kein Komma."
-          - text: Der Igel schläft, und träumt.
+            info: "Es gibt nur ein Subjekt, „die Maus“, mit zwei Verben. Das ist ein Satz, und darum steht kein Komma."
+          - text: Die Maus singt, und tanzt.
             correct: false
-            info: "„und träumt“ ist kein neuer Satz, denn es hat kein eigenes Subjekt. Darum steht hier kein Komma."
-          - text: Der Igel schläft, und die Eule wacht.
+            info: "„und tanzt“ ist kein neuer Satz, denn es hat kein eigenes Subjekt. Darum steht hier kein Komma."
+          - text: Die Maus singt, und der Frosch tanzt.
             correct: true
             info: Zwei Hauptsätze mit je eigenem Subjekt und Pfosten. Vor „und“ darf ein Komma stehen.
-          - text: Der Igel schläft und die Eule wacht.
+          - text: Die Maus singt und der Frosch tanzt.
             correct: true
             info: Auch ohne Komma ist der Satz richtig. Vor „und“ zwischen zwei Hauptsätzen muss kein Komma stehen.
         explanation: Zwischen zwei Hauptsätzen mit „und“ darf ein Komma stehen, muss aber nicht. Hat der zweite Teil kein eigenes Subjekt, ist es kein neuer Satz, und kein Komma steht.

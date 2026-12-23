@@ -10,7 +10,7 @@ blocks:
       - type: text
         text: |
           Der Satz besteht aus einem Hauptsatz und einem Nebensatz. Der Nebensatz beginnt mit einem Einleitewort wie
-          „weil“ oder „wenn“. Setze die Zeichen. Du hast beide Sätze vor dir, finde den Nebensatz am Pfosten am Ende.
+          „weil“ oder „wenn“. Setze die Zeichen. Such den Teil, dessen Pfosten am Ende steht. Das ist der Nebensatz.
       - type: vue-component
         id: gefuege-einstieg
         component: SatzKarten
@@ -56,7 +56,7 @@ blocks:
           - ["in der Mitte", "Der Igel bleibt, weil es regnet, im Haus.", "ein Komma davor und eines dahinter"]
       - type: definition
         term: Satzgefüge
-        explanation: Ein Satzgefüge besteht aus einem Hauptsatz und einem Nebensatz. Ein Komma trennt sie.
+        explanation: Ein Satzgefüge besteht aus einem Hauptsatz und mindestens einem Nebensatz. Kommas trennen sie.
       - type: definition
         term: Einleitewort
         explanation: Das Einleitewort beginnt einen Nebensatz, zum Beispiel „weil“, „dass“, „wenn“, „als“, „ob“ oder „obwohl“.
@@ -68,15 +68,15 @@ blocks:
         id: mitte-gefuege
         text: Welcher Satz ist richtig geschrieben?
         options:
-          - text: Der Igel bleibt, weil es regnet, im Haus.
+          - text: Der Hase bleibt, wenn es schneit, im Bau.
             correct: true
             info: Der Nebensatz steht in der Mitte des Hauptsatzes. Darum steht vor und nach ihm ein Komma.
-          - text: Der Igel bleibt, weil es regnet im Haus.
+          - text: Der Hase bleibt, wenn es schneit im Bau.
             correct: false
             info: Das zweite Komma fehlt. Der Hauptsatz geht nach dem Nebensatz weiter.
-          - text: Der Igel bleibt weil es regnet, im Haus.
+          - text: Der Hase bleibt wenn es schneit, im Bau.
             correct: false
-            info: Das erste Komma fehlt. Vor dem Einleitewort „weil“ beginnt der Nebensatz.
+            info: Das erste Komma fehlt. Vor dem Einleitewort „wenn“ beginnt der Nebensatz.
         explanation: Steht ein Nebensatz in der Mitte, trennt ihn ein Komma auf beiden Seiten.
       - type: number
         id: dass-vorn

@@ -9,8 +9,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Diesmal sind die Glieder länger, oder sie stehen im Gegensatz. Setze die Kommas und den Punkt. Prüfe bei jeder
-          Lücke mit der „und“-Probe, ob die Karten gleichrangig sind.
+          Diesmal sind die Glieder länger, oder sie stehen im Gegensatz. Setze die Kommas und den Punkt. Frage dich bei jeder
+          Lücke: Stehen die Karten gleichrangig in einer Reihe, oder bilden sie einen Gegensatz?
       - type: vue-component
         id: gruppen-einstieg
         component: SatzKarten
@@ -41,7 +41,7 @@ blocks:
       - type: text
         text: |
           Eine **Wortgruppe** wie „ein leises Klavier“ ist eine Karte und kann gleichrangig neben einer anderen stehen. Die
-          „und“-Probe gilt für die ganze Gruppe. In den Gruppen dieser Seite steht zwischen den Wörtern, die zusammengehören, kein Komma („ein leises Klavier“). Mehrere Adjektive hintereinander lernst du später.
+          „und“-Probe gilt für die ganze Gruppe. In den Gruppen dieser Seite steht zwischen den Wörtern, die zusammengehören, kein Komma („ein leises Klavier“).
 
           **„oder“** verbindet wie „und“. Davor steht kein Komma. Anders ist es bei **„aber“** und **„sondern“**: Sie
           drücken einen **Gegensatz** aus. Die „und“-Probe passt hier nicht. Verbinden sie zwei gleichrangige Teile als
@@ -66,7 +66,7 @@ blocks:
         options:
           - text: Der Hase kauft nicht Brot sondern Milch.
             correct: false
-            info: Vor „sondern“ fehlt das Komma. „sondern“ gehört nicht zu „und“ und „oder“.
+            info: Vor „sondern“ fehlt das Komma. „sondern“ stellt zwei Dinge gegeneinander, anders als „und“.
           - text: Der Hase kauft nicht, Brot sondern Milch.
             correct: false
             info: Das Komma steht an der falschen Stelle. Es trennt Gegensätze, nicht Verb und Objekt.
@@ -131,7 +131,5 @@ blocks:
           fragen: { data: checkfragen }
           texte: { data: meldungen }
         nojs: |
-          Die Satzzeichen-Checkliste hat drei Fragen. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was
-          der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den
-          Begleitsatz? 3. Steht Gleichrangiges nebeneinander? Dann trennt ein Komma es, außer „und“ oder „oder“ verbindet es
-          schon. Die dritte Frage ist neu.
+          Die Satzzeichen-Checkliste hat drei Fragen. 1. Steht am Ende jedes Satzes das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den
+          Begleitsatz? 3. Steht zwischen Gleichrangigem ohne „und“ oder „oder“ ein Komma, und steht kein Komma zu viel? Die dritte Frage ist neu.

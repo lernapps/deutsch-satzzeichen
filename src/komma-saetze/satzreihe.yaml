@@ -45,8 +45,8 @@ blocks:
           einer Aufzählung. Darum gilt hier eine ähnliche Regel wie bei der Aufzählung: Ein Zaun trennt sie, außer „und“ oder „oder“ verbindet sie
           schon. Für Sätze fragt die Frage 4 deiner Checkliste, für Wörter und Wortgruppen die Frage 3.
 
-          Zwischen Hauptsätzen steht aber auch dann ein Komma, wenn **„aber“** oder **„denn“** sie verbindet. Diese
-          Konjunktionen gehören nicht zu „und“ und „oder“. Vor „und“ und „oder“ zwischen zwei Hauptsätzen darfst du ein
+          Zwischen Hauptsätzen steht aber auch dann ein Komma, wenn **„aber“** oder **„denn“** sie verbindet. „aber“ und „denn“ sind
+          nicht „und“ oder „oder“: Bei ihnen ist das Komma nie freiwillig. Vor „und“ und „oder“ zwischen zwei Hauptsätzen darfst du ein
           Komma setzen, damit man den Satz leichter liest. Du musst es nicht.
       - type: table
         caption: Das Komma zwischen zwei Hauptsätzen
@@ -75,10 +75,13 @@ blocks:
             info: Das Komma vor „und“ ist zwischen Hauptsätzen freiwillig. Beide Schreibungen sind richtig.
           - text: Der Igel schläft, denn die Eule wacht.
             correct: true
-            info: Vor „denn“ steht ein Komma. „denn“ gehört nicht zu „und“ und „oder“.
+            info: Vor „denn“ steht ein Komma. „denn“ ist nicht „und“ oder „oder“.
           - text: Der Igel schläft denn die Eule wacht.
             correct: false
             info: Zwischen zwei Hauptsätzen mit „denn“ fehlt das Komma. Zähle die Pfosten, „schläft“ und „wacht“.
+          - text: Bleibst du hier oder kommst du mit?
+            correct: true
+            info: Zwei Hauptsätze mit „oder“. Das Komma davor ist freiwillig.
         explanation: Vor „und“ und „oder“ zwischen Hauptsätzen darf das Komma stehen, muss aber nicht. Vor „denn“ und „aber“ muss es stehen.
       - type: vue-component
         id: satzreihe-uebung
@@ -131,7 +134,7 @@ blocks:
         id: denn-ohne-komma
         text: Vor „denn“ zwischen zwei Hauptsätzen steht kein Komma, weil „denn“ wie „und“ verbindet.
         answer: false
-        explanation: „denn“ gehört nicht zu „und“ und „oder“. Zwischen zwei Hauptsätzen mit „denn“ steht ein Komma.
+        explanation: „denn“ ist nicht „und“ oder „oder“. Zwischen zwei Hauptsätzen mit „denn“ steht ein Komma.
       - type: number
         id: kommas-zaehlen
         text: Wie viele Kommas müssen in „Der Igel schläft denn die Eule wacht aber der Hase gähnt“ mindestens stehen?

@@ -698,7 +698,7 @@
   verbstellung: zweit
   zeitform: praesens
   glieder: []
-  extra: { zeichen: { art: paare, formen: [ohne, ohne, und, oder, aber, denn, einsubjekt] } }
+  extra: { zeichen: { art: paare, formen: [ohne, ohne, und, und, aber, denn, einsubjekt] } }
 - id: zs-satzreihe-kurz
   satzart: aussage
   verbstellung: zweit

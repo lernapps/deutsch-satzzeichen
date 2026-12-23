@@ -80,3 +80,7 @@ Amtliches Regelwerk des Rats für deutsche Rechtschreibung (2024): https://www.r
 - Sätze aus zwei zufällig gewürfelten Teilsätzen klingen sinnlos und machen „weil“ und „denn“ zu leeren Signalwörtern: Teilsätze kommen aus `satzpaare.yaml`. Ein Nebensatz in der Mitte steht vor einer Ergänzung („bleibt, weil es regnet, im Haus“), nie vor einem nachklappenden Adverb.
 - Ein Text zum Prüfen trifft meist die neue Frage des Kapitels und hat höchstens einen Mangel am Satzende.
 - Eine Aufgabe darf nicht am Muster lösbar sein: Es gibt leere Lücken, und die Aufzählung steht auch im Subjekt.
+- Ein Mangel im Text zum Prüfen verletzt eindeutig seine Frage: Ein Komma zwischen Subjekt und Verb zählt nicht als Aufzählungsfehler, und ein Fragezeichen hinter einem Aussagesatz ist kein Mangel (es kann eine Nachfrage sein).
+- Die Fragen der Checkliste sind Ja-Nein-Fragen.
+- Eine feste Frage benutzt andere Sätze als die Tabelle darüber.
+- Satzpaare werden nicht mit „oder“ verbunden: Ohne echte Wahl klingt das sinnlos.

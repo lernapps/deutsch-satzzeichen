@@ -63,7 +63,7 @@ blocks:
         explanation: "Ein Zaun ist ein Satzzeichen (Fachwort: Satzzeichen). Er steht zwischen zwei Karten oder am Satzende und trennt oder schließt ab."
       - type: definition
         term: Pfosten
-        explanation: "Der Pfosten ist das gebeugte Verb eines Satzes (Fachwort: Prädikat). Zu jedem Satz gehört ein Pfosten."
+        explanation: "Der Pfosten ist das gebeugte Verb eines Satzes (Fachwort: Prädikat). Ein einfacher Satz hat einen Pfosten."
       - type: definition
         term: Karte
         explanation: "Eine Karte ist ein Satzglied (Fachwort: Satzglied). Was beim Umstellen zusammenbleibt, ist eine Karte."

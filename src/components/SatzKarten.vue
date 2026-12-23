@@ -158,7 +158,11 @@ function lueckenName(i: number): string {
   const l = zt.value?.luecken[i];
   if (!l) return "";
   const id =
-    l.nach === -1 ? "sk.luecke.anfang" : l.nach === (zt.value?.karten.length ?? 0) - 1 ? "sk.luecke.ende" : "sk.luecke";
+    l.nach === -1
+      ? "sk.luecke.anfang"
+      : l.nach === (zt.value?.karten.length ?? 0) - 1 || !l.b
+        ? "sk.luecke.ende"
+        : "sk.luecke";
   return t(id, { nr: String(i + 1), m: String(zt.value?.luecken.length ?? 0), a: l.a, b: l.b, inhalt: inhalt(i) });
 }
 function oeffne(i: number): void {

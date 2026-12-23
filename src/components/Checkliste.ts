@@ -62,7 +62,7 @@ const geltend = (d: PropsCheckliste) => d.fragen.filter((f) => f.kapitel <= d.bi
 /** Das Zeichen, das den Mangel ergibt. */
 function kaputt(muss: string, wie: string): string {
   if (wie === "komma") return ",";
-  if (wie === "falsch") return muss === "?" ? "." : muss === "." || muss === "!" ? "?" : muss;
+  if (wie === "falsch") return muss === "?" ? "." : muss;
   if (wie === "kuerzen") return muss.length > 1 ? muss.slice(0, -1) : "";
   return "";
 }

@@ -86,16 +86,16 @@ blocks:
         id: richtig-geschrieben
         text: Welcher Satz ist richtig geschrieben?
         options:
-          - text: „Ich komme morgen“ sagt die Eule.
+          - text: „Ich bin müde“ sagt die Eule.
             correct: false
             info: Zwischen Rede und Begleitsatz fehlt ein Komma. Es trennt die beiden.
-          - text: „Ich komme morgen.“, sagt die Eule.
+          - text: „Ich bin müde.“, sagt die Eule.
             correct: false
             info: Der Punkt der Rede fällt weg, wenn der Begleitsatz folgt. Der Satz endet erst nach dem Begleitsatz.
-          - text: „Ich komme morgen“, sagt die Eule.
+          - text: „Ich bin müde“, sagt die Eule.
             correct: true
             info: Die Rede ist geschlossen, danach folgt ein Komma und der Begleitsatz. Der Punkt steht am Ende.
-          - text: „Ich komme morgen,“ sagt die Eule.
+          - text: „Ich bin müde,“ sagt die Eule.
             correct: false
             info: Das Komma gehört nicht zur Rede. Es steht nach dem schließenden Anführungszeichen.
         explanation: Steht der Begleitsatz hinten, schließt die Rede ohne Punkt, dann folgt ein Komma.
