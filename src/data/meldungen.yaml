@@ -314,7 +314,10 @@
   }
 - { id: sk.liste.pfosten, text: Die Karten des Satzes }
 - { id: sk.unanswered.pfosten, text: Du hast noch keine Karte angetippt. }
-- { id: sp.zuviel, text: "„{a}“ ist kein Pfosten. Probe: Ändert sich das Wort, wenn du „ich“ oder „wir“ davor setzt?" }
+- {
+    id: sp.zuviel,
+    text: "„{a}“ ist kein Pfosten. Frage: Ist das ein Verb, und ändert es sich, wenn aus „er“ ein „wir“ wird?",
+  }
 - { id: sp.fehlt, text: "Es fehlen noch Pfosten: {n}. Frage jeden Teil des Satzes, was geschieht." }
 - { id: sp.template, text: "Tippe in diesem Satz alle gebeugten Verben an: {satz}" }
 - {

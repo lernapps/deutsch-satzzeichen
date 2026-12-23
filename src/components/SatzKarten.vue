@@ -488,9 +488,7 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
 }
 .sk-hilfe summary {
   cursor: pointer;
-  min-height: 44px;
-  display: flex;
-  align-items: center;
+  padding: 0.6rem 0;
 }
 .sk-vorher {
   font-size: 1.1rem;
