@@ -79,19 +79,27 @@ Eine Frage in der Rede, der Begleitsatz an drei Stellen:
 
 - Aufgabe `rede-arten-uebung` (unten)
 
+- Aufgabe `rede-umbau-uebung` (unten)
+
 ### Deine Checkliste wächst
 
 Die Frage dieses Kapitels kommt in deine Satzzeichen-Checkliste. Sie wächst mit jedem Kapitel. Die neue Frage steht unten
 mit einem Etikett.
 
-Interaktiv: Die Satzzeichen-Checkliste hat zwei Fragen. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz? Die zweite Frage ist neu.
+Interaktiv: Die Satzzeichen-Checkliste hat zwei Fragen. 1. Steht am Ende jedes Satzes das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz? Die zweite Frage ist neu.
+
+### Jetzt schreibst du
+
+Zum Schluss des Kapitels lässt du selbst jemanden sprechen und prüfst mit Frage 2.
+
+- Aufgabe `rede-eigene-saetze` (unten)
 
 ### Aufgabe rede-arten-einstieg
 
-- Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe) oder setzt Grenzen zwischen die Satzglieder. Danach drückt es „Prüfen“.
+- Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen oder Zeichen oder tippt die gebeugten Verben an. Danach drückt es „Prüfen“.
 - Aufgabe: „Setze die Satzzeichen in die Lücken des Satzes: {Satz}“
-- Antwortformat: Die neue Reihenfolge der Wörter oder Karten (umstellen), die gesetzten Grenzen (schneiden) oder je Lücke ein Zeichen oder keins (zeichen).
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz und mit allen seinen Wörtern; die übrigen Karten sind nicht zerrissen. Schneiden: Die Grenzen sind genau die Grenzen der Satzglieder. Zeichen: In jeder Lücke steht das Zeichen, das der Satzbau verlangt, oder keins; wo ein Zeichen freiwillig ist, gelten beide Antworten.
+- Antwortformat: Die neue Reihenfolge der Wörter oder Karten (umstellen), die gesetzten Grenzen (schneiden) oder je Lücke ein Zeichen oder keins (zeichen) oder die angetippten Karten (pfosten).
+- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz und mit allen seinen Wörtern; die übrigen Karten sind nicht zerrissen. Schneiden: Die Grenzen sind genau die Grenzen der Satzglieder. Zeichen: In jeder Lücke steht das Zeichen, das der Satzbau verlangt, oder keins; wo ein Zeichen freiwillig ist, gelten beide Antworten. Pfosten: genau die gebeugten Verben sind angetippt.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
   - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
@@ -100,78 +108,80 @@ Interaktiv: Die Satzzeichen-Checkliste hat zwei Fragen. 1. Wo endet jeder Satz, 
   - F5: Zeichen: Ein Komma zwischen gleichrangigen Gliedern ohne „und“ vergessen.
   - F6: Zeichen: Ein Komma zwischen Subjekt, Verb und Objekt gesetzt, weil man beim Sprechen Luft holt.
   - F7: Zeichen: Das Zeichen am Satzende vergessen.
+  - F8: Pfosten: ein gebeugtes Verb übersehen.
+  - F9: Pfosten: ein Wort angetippt, das kein gebeugtes Verb ist.
 - Link zu Nummer n: `../?rede-arten-einstieg=n&via=tutor#rede-arten-einstieg`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
 Nr. | Satz | Lösung
-1 | Die Lehrerin bittet (1) / Such ein Mädchen (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben. Die Lehrerin bittet: „Such ein Mädchen!“
-2 | Der Igel murmelt (1) / Was gießt die Schwester (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Der Igel murmelt: „Was gießt die Schwester?“
-3 | (1) / Ein Bruder sucht Opas (2) / flüstert der Hamster (3) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Punkt. „Ein Bruder sucht Opas“, flüstert der Hamster.
-4 | (1) / Die Nachbarn gießen (2) / erklärt das Krokodil (3) / eine Blume (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Die Nachbarn gießen“, erklärt das Krokodil, „eine Blume.“
-5 | (1) / Wer gießt eine Blume (2) / sagt die Giraffe (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Wer gießt eine Blume?“, sagt die Giraffe.
-6 | (1) / Was bauen (2) / sagt die Giraffe (3) / die Nachbarn (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Fragezeichen + Anführungszeichen oben. „Was bauen“, sagt die Giraffe, „die Nachbarn?“
-7 | (1) / Was reparieren (2) / flüstert die Oma (3) / Tanten (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Fragezeichen + Anführungszeichen oben. „Was reparieren“, flüstert die Oma, „Tanten?“
-8 | (1) / Was gießt (2) / flüstert das Kaninchen (3) / ein Lehrer (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Fragezeichen + Anführungszeichen oben. „Was gießt“, flüstert das Kaninchen, „ein Lehrer?“
-9 | (1) / Das Baby holt (2) / flüstert der Bruder (3) / die Schuhe (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Das Baby holt“, flüstert der Bruder, „die Schuhe.“
-10 | (1) / Iss die Suppe (2) / flüstert das Kind (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Iss die Suppe!“, flüstert das Kind.
-11 | (1) / Putzen die Affen die Klaviere (2) / sagt der Lehrer (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Putzen die Affen die Klaviere?“, sagt der Lehrer.
-12 | (1) / Die Freundin (2) / erklärt der Nachbar (3) / baut die Badewanne (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Die Freundin“, erklärt der Nachbar, „baut die Badewanne.“
-13 | Die Katze sagt (1) / Ein Kind gießt einen Baum (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Punkt + Anführungszeichen oben. Die Katze sagt: „Ein Kind gießt einen Baum.“
-14 | (1) / Lies Bücher (2) / sagt das Kaninchen (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Lies Bücher!“, sagt das Kaninchen.
-15 | Der Bruder ruft (1) / Was gießt der Onkel (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Der Bruder ruft: „Was gießt der Onkel?“
-16 | (1) / Hol das Brot (2) / sagt der Hund (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Hol das Brot!“, sagt der Hund.
-17 | (1) / Die Lehrerinnen putzen (2) / sagt der Bruder (3) / das Sofa (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Die Lehrerinnen putzen“, sagt der Bruder, „das Sofa.“
-18 | Der Frosch flüstert (1) / Malt eine Lehrerin ein Klavier (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Der Frosch flüstert: „Malt eine Lehrerin ein Klavier?“
-19 | (1) / Eine Maus putzt Rucksäcke (2) / antwortet die Ziege (3) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Punkt. „Eine Maus putzt Rucksäcke“, antwortet die Ziege.
-20 | (1) / Wer streichelt einen Frosch (2) / fragt die Schwester (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Wer streichelt einen Frosch?“, fragt die Schwester.
-21 | Der Igel ruft (1) / Sucht das Pferd die Nachbarin (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Der Igel ruft: „Sucht das Pferd die Nachbarin?“
-22 | (1) / Was malen (2) / ruft der Hund (3) / die Schuhe (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Fragezeichen + Anführungszeichen oben. „Was malen“, ruft der Hund, „die Schuhe?“
-23 | (1) / Ein Hund sucht (2) / sagt die Freundin (3) / Giraffen (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Ein Hund sucht“, sagt die Freundin, „Giraffen.“
-24 | (1) / Repariere das Klavier (2) / ruft das Krokodil (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Repariere das Klavier!“, ruft das Krokodil.
-25 | (1) / Liest ein Pferd ein Buch (2) / ruft der Opa (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Liest ein Pferd ein Buch?“, ruft der Opa.
-26 | (1) / Lies die Zeitungen (2) / flüstert die Schwester (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Lies die Zeitungen!“, flüstert die Schwester.
-27 | (1) / Die Tanten gießen die Blume (2) / antwortet die Ziege (3) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Punkt. „Die Tanten gießen die Blume“, antwortet die Ziege.
-28 | (1) / Die Schnecke trägt (2) / murmelt der Lehrer (3) / Bananen (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Die Schnecke trägt“, murmelt der Lehrer, „Bananen.“
-29 | Der Nachbar fragt (1) / Waschen die Giraffen den Toaster (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Der Nachbar fragt: „Waschen die Giraffen den Toaster?“
-30 | (1) / Sucht ein Frosch die Tomate (2) / sagt der Esel (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Sucht ein Frosch die Tomate?“, sagt der Esel.
-31 | (1) / Wer füttert ein Kaninchen (2) / fragt die Lehrerin (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Wer füttert ein Kaninchen?“, fragt die Lehrerin.
-32 | (1) / Finde Rucksäcke (2) / ruft das Kind (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Finde Rucksäcke!“, ruft das Kind.
-33 | Der Opa bittet (1) / Iss den Apfel (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben. Der Opa bittet: „Iss den Apfel!“
-34 | (1) / Repariere die Badewannen (2) / sagt die Schwester (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Repariere die Badewannen!“, sagt die Schwester.
-35 | (1) / Repariere die Toaster (2) / bittet die Giraffe (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Repariere die Toaster!“, bittet die Giraffe.
-36 | Der Affe ruft (1) / Eine Schwester trägt eine Tomate (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Punkt + Anführungszeichen oben. Der Affe ruft: „Eine Schwester trägt eine Tomate.“
-37 | Der Opa flüstert (1) / Füttere ein Kaninchen (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben. Der Opa flüstert: „Füttere ein Kaninchen!“
-38 | (1) / Wer findet einen Igel (2) / flüstert die Schnecke (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Wer findet einen Igel?“, flüstert die Schnecke.
-39 | Der Bruder antwortet (1) / Die Lehrerinnen lesen das Buch (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Punkt + Anführungszeichen oben. Der Bruder antwortet: „Die Lehrerinnen lesen das Buch.“
-40 | (1) / Such eine Giraffe (2) / ruft die Kuh (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Such eine Giraffe!“, ruft die Kuh.
-41 | Die Tante erklärt (1) / Ein Baby repariert ein Regal (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Punkt + Anführungszeichen oben. Die Tante erklärt: „Ein Baby repariert ein Regal.“
-42 | (1) / Trägt ein Frosch (2) / fragt der Hund (3) / eine Suppe (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Fragezeichen + Anführungszeichen oben. „Trägt ein Frosch“, fragt der Hund, „eine Suppe?“
-43 | (1) / Eine Oma (2) / murmelt die Lehrerin (3) / sucht einen Esel (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Eine Oma“, murmelt die Lehrerin, „sucht einen Esel.“
-44 | (1) / Eine Lehrerin repariert (2) / antwortet der Opa (3) / eine Gitarre (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Eine Lehrerin repariert“, antwortet der Opa, „eine Gitarre.“
-45 | Der Onkel flüstert (1) / Das Pferd repariert einen Regenschirm (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Punkt + Anführungszeichen oben. Der Onkel flüstert: „Das Pferd repariert einen Regenschirm.“
-46 | (1) / Wer fängt die Tasse (2) / fragt die Eule (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Wer fängt die Tasse?“, fragt die Eule.
-47 | Der Elefant ruft (1) / Wer isst die Nudel (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Der Elefant ruft: „Wer isst die Nudel?“
-48 | (1) / Ein Kuchen gießt (2) / sagt die Nachbarin (3) / Kakteen (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Ein Kuchen gießt“, sagt die Nachbarin, „Kakteen.“
-49 | (1) / Was putzt einen Schrank (2) / flüstert der Esel (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Was putzt einen Schrank?“, flüstert der Esel.
-50 | (1) / Der Opa streichelt (2) / erklärt die Freundin (3) / den Elefanten (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Der Opa streichelt“, erklärt die Freundin, „den Elefanten.“
-51 | (1) / Ein Onkel repariert Schränke (2) / erklärt die Kuh (3) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Punkt. „Ein Onkel repariert Schränke“, erklärt die Kuh.
-52 | Das Mädchen antwortet (1) / Ein Opa holt Fahrräder (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Punkt + Anführungszeichen oben. Das Mädchen antwortet: „Ein Opa holt Fahrräder.“
-53 | Die Katze fragt (1) / Liest die Nachbarin den Brief (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Die Katze fragt: „Liest die Nachbarin den Brief?“
-54 | (1) / Malen die Opas die Giraffe (2) / ruft der Onkel (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Malen die Opas die Giraffe?“, ruft der Onkel.
-55 | Das Mädchen sagt (1) / Trägt eine Ziege das Buch (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Das Mädchen sagt: „Trägt eine Ziege das Buch?“
-56 | (1) / Ein Pinguin holt (2) / murmelt der Affe (3) / die Zeitung (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Ein Pinguin holt“, murmelt der Affe, „die Zeitung.“
-57 | (1) / Kaufen Mädchen die Gitarre (2) / murmelt die Giraffe (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Kaufen Mädchen die Gitarre?“, murmelt die Giraffe.
-58 | (1) / Wer kauft die Lampe (2) / ruft das Pferd (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Wer kauft die Lampe?“, ruft das Pferd.
-59 | Die Giraffe fragt (1) / Was malt eine Lampe (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Die Giraffe fragt: „Was malt eine Lampe?“
-60 | Der Bruder flüstert (1) / Putz eine Badewanne (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben. Der Bruder flüstert: „Putz eine Badewanne!“
-61 | Die Giraffe fragt (1) / Wer kauft einen Schuh (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Die Giraffe fragt: „Wer kauft einen Schuh?“
-62 | Die Maus flüstert (1) / Wer kocht die Nudeln (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Die Maus flüstert: „Wer kocht die Nudeln?“
-63 | (1) / Hamster gießen die Rose (2) / murmelt die Ziege (3) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Punkt. „Hamster gießen die Rose“, murmelt die Ziege.
-64 | Der Bruder erklärt (1) / Der Freund wäscht die Löwen (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Punkt + Anführungszeichen oben. Der Bruder erklärt: „Der Freund wäscht die Löwen.“
-65 | (1) / Die Maus fängt Bilder (2) / ruft die Eule (3) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Punkt. „Die Maus fängt Bilder“, ruft die Eule.
-66 | (1) / Nachbarn reparieren die Kiste (2) / ruft der Hamster (3) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Punkt. „Nachbarn reparieren die Kiste“, ruft der Hamster.
-67 | Die Katze sagt (1) / Holt ein Opa Bilder (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Die Katze sagt: „Holt ein Opa Bilder?“
+1 | (1) / Die Lehrerin bittet (2) / Such (3) / ein Mädchen (4) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) Ausrufezeichen + Anführungszeichen oben. Die Lehrerin bittet: „Such ein Mädchen!“
+2 | (1) / Der Igel murmelt (2) / Was (3) / gießt (4) / die Schwester (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Igel murmelt: „Was gießt die Schwester?“
+3 | (1) / Ein Bruder (2) / sucht (3) / Opas (4) / flüstert der Hamster (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Ein Bruder sucht Opas“, flüstert der Hamster.
+4 | (1) / Die Nachbarn (2) / gießen (3) / erklärt das Krokodil (4) / eine Blume (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Die Nachbarn gießen“, erklärt das Krokodil, „eine Blume.“
+5 | (1) / Wer (2) / gießt (3) / eine Blume (4) / sagt die Giraffe (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer gießt eine Blume?“, sagt die Giraffe.
+6 | (1) / Was (2) / bauen (3) / sagt die Giraffe (4) / die Nachbarn (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Fragezeichen + Anführungszeichen oben. „Was bauen“, sagt die Giraffe, „die Nachbarn?“
+7 | (1) / Was (2) / reparieren (3) / flüstert die Oma (4) / Tanten (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Fragezeichen + Anführungszeichen oben. „Was reparieren“, flüstert die Oma, „Tanten?“
+8 | (1) / Was (2) / flüstert das Kaninchen (3) / gießt (4) / ein Lehrer (5) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) leer; (5) Fragezeichen + Anführungszeichen oben. „Was“, flüstert das Kaninchen, „gießt ein Lehrer?“
+9 | (1) / Das Baby (2) / holt (3) / flüstert der Bruder (4) / die Schuhe (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Das Baby holt“, flüstert der Bruder, „die Schuhe.“
+10 | (1) / Iss (2) / flüstert das Kind (3) / die Suppe (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Ausrufezeichen + Anführungszeichen oben. „Iss“, flüstert das Kind, „die Suppe!“
+11 | (1) / Putzen (2) / die Affen (3) / die Klaviere (4) / sagt der Lehrer (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Putzen die Affen die Klaviere?“, sagt der Lehrer.
+12 | (1) / Die Freundin (2) / erklärt der Nachbar (3) / baut (4) / die Badewanne (5) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) leer; (5) Punkt + Anführungszeichen oben. „Die Freundin“, erklärt der Nachbar, „baut die Badewanne.“
+13 | (1) / Die Katze sagt (2) / Ein Kind (3) / gießt (4) / einen Baum (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Die Katze sagt: „Ein Kind gießt einen Baum.“
+14 | (1) / Gieß (2) / die Blume (3) / sagt das Kaninchen (4) | (1) Anführungszeichen unten; (2) leer; (3) Ausrufezeichen + Anführungszeichen oben + Komma; (4) Punkt. „Gieß die Blume!“, sagt das Kaninchen.
+15 | (1) / Der Bruder ruft (2) / Was (3) / gießt (4) / der Onkel (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Bruder ruft: „Was gießt der Onkel?“
+16 | (1) / Hol (2) / sagt der Hund (3) / das Brot (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Ausrufezeichen + Anführungszeichen oben. „Hol“, sagt der Hund, „das Brot!“
+17 | (1) / Die Lehrerinnen (2) / putzen (3) / sagt der Bruder (4) / das Sofa (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Die Lehrerinnen putzen“, sagt der Bruder, „das Sofa.“
+18 | (1) / Der Frosch flüstert (2) / Malt (3) / eine Lehrerin (4) / ein Klavier (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Frosch flüstert: „Malt eine Lehrerin ein Klavier?“
+19 | (1) / Eine Maus (2) / putzt (3) / Rucksäcke (4) / antwortet die Ziege (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Eine Maus putzt Rucksäcke“, antwortet die Ziege.
+20 | (1) / Wer (2) / streichelt (3) / einen Frosch (4) / fragt die Schwester (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer streichelt einen Frosch?“, fragt die Schwester.
+21 | (1) / Der Igel ruft (2) / Sucht (3) / das Pferd (4) / die Nachbarin (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Igel ruft: „Sucht das Pferd die Nachbarin?“
+22 | (1) / Was (2) / malen (3) / ruft der Hund (4) / die Lehrerinnen (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Fragezeichen + Anführungszeichen oben. „Was malen“, ruft der Hund, „die Lehrerinnen?“
+23 | (1) / Ein Hund (2) / sucht (3) / sagt die Freundin (4) / Giraffen (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Ein Hund sucht“, sagt die Freundin, „Giraffen.“
+24 | (1) / Repariere (2) / das Klavier (3) / ruft das Krokodil (4) | (1) Anführungszeichen unten; (2) leer; (3) Ausrufezeichen + Anführungszeichen oben + Komma; (4) Punkt. „Repariere das Klavier!“, ruft das Krokodil.
+25 | (1) / Liest (2) / ein Onkel (3) / ein Buch (4) / ruft der Opa (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Liest ein Onkel ein Buch?“, ruft der Opa.
+26 | (1) / Lies (2) / die Zeitungen (3) / flüstert die Schwester (4) | (1) Anführungszeichen unten; (2) leer; (3) Ausrufezeichen + Anführungszeichen oben + Komma; (4) Punkt. „Lies die Zeitungen!“, flüstert die Schwester.
+27 | (1) / Die Tanten (2) / gießen (3) / die Blume (4) / antwortet die Ziege (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Die Tanten gießen die Blume“, antwortet die Ziege.
+28 | (1) / Die Schnecke (2) / trägt (3) / murmelt der Lehrer (4) / Bananen (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Die Schnecke trägt“, murmelt der Lehrer, „Bananen.“
+29 | (1) / Der Nachbar fragt (2) / Waschen (3) / die Giraffen (4) / den Toaster (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Nachbar fragt: „Waschen die Giraffen den Toaster?“
+30 | (1) / Sucht (2) / ein Frosch (3) / die Tomate (4) / sagt der Esel (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Sucht ein Frosch die Tomate?“, sagt der Esel.
+31 | (1) / Wer (2) / füttert (3) / ein Kaninchen (4) / fragt die Lehrerin (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer füttert ein Kaninchen?“, fragt die Lehrerin.
+32 | (1) / Kauf (2) / eine Nudel (3) / ruft das Kind (4) | (1) Anführungszeichen unten; (2) leer; (3) Ausrufezeichen + Anführungszeichen oben + Komma; (4) Punkt. „Kauf eine Nudel!“, ruft das Kind.
+33 | (1) / Der Opa bittet (2) / Iss (3) / den Apfel (4) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) Ausrufezeichen + Anführungszeichen oben. Der Opa bittet: „Iss den Apfel!“
+34 | (1) / Repariere (2) / die Badewannen (3) / sagt die Schwester (4) | (1) Anführungszeichen unten; (2) leer; (3) Ausrufezeichen + Anführungszeichen oben + Komma; (4) Punkt. „Repariere die Badewannen!“, sagt die Schwester.
+35 | (1) / Repariere (2) / bittet die Giraffe (3) / die Toaster (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Ausrufezeichen + Anführungszeichen oben. „Repariere“, bittet die Giraffe, „die Toaster!“
+36 | (1) / Der Affe ruft (2) / Eine Schwester (3) / trägt (4) / eine Tomate (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Der Affe ruft: „Eine Schwester trägt eine Tomate.“
+37 | (1) / Der Opa flüstert (2) / Füttere (3) / ein Kaninchen (4) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) Ausrufezeichen + Anführungszeichen oben. Der Opa flüstert: „Füttere ein Kaninchen!“
+38 | (1) / Wer (2) / findet (3) / einen Igel (4) / flüstert die Schnecke (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer findet einen Igel?“, flüstert die Schnecke.
+39 | (1) / Der Bruder antwortet (2) / Die Lehrerinnen (3) / lesen (4) / das Buch (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Der Bruder antwortet: „Die Lehrerinnen lesen das Buch.“
+40 | (1) / Such (2) / ruft die Kuh (3) / eine Giraffe (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Ausrufezeichen + Anführungszeichen oben. „Such“, ruft die Kuh, „eine Giraffe!“
+41 | (1) / Die Tante erklärt (2) / Ein Baby (3) / repariert (4) / ein Regal (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Die Tante erklärt: „Ein Baby repariert ein Regal.“
+42 | (1) / Trägt (2) / ein Frosch (3) / fragt der Hund (4) / eine Suppe (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Fragezeichen + Anführungszeichen oben. „Trägt ein Frosch“, fragt der Hund, „eine Suppe?“
+43 | (1) / Eine Oma (2) / murmelt die Lehrerin (3) / sucht (4) / einen Esel (5) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) leer; (5) Punkt + Anführungszeichen oben. „Eine Oma“, murmelt die Lehrerin, „sucht einen Esel.“
+44 | (1) / Eine Lehrerin (2) / repariert (3) / antwortet der Opa (4) / eine Gitarre (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Eine Lehrerin repariert“, antwortet der Opa, „eine Gitarre.“
+45 | (1) / Die Tante flüstert (2) / Der Onkel (3) / repariert (4) / einen Regenschirm (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Die Tante flüstert: „Der Onkel repariert einen Regenschirm.“
+46 | (1) / Wer (2) / fängt (3) / die Tasse (4) / fragt die Eule (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer fängt die Tasse?“, fragt die Eule.
+47 | (1) / Der Elefant ruft (2) / Wer (3) / isst (4) / die Nudel (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Elefant ruft: „Wer isst die Nudel?“
+48 | (1) / Ein Kuchen (2) / gießt (3) / sagt die Nachbarin (4) / Kakteen (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Ein Kuchen gießt“, sagt die Nachbarin, „Kakteen.“
+49 | (1) / Was (2) / putzt (3) / einen Schrank (4) / flüstert der Esel (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Was putzt einen Schrank?“, flüstert der Esel.
+50 | (1) / Der Opa (2) / streichelt (3) / erklärt die Freundin (4) / den Elefanten (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Der Opa streichelt“, erklärt die Freundin, „den Elefanten.“
+51 | (1) / Ein Onkel (2) / repariert (3) / Schränke (4) / erklärt die Kuh (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Ein Onkel repariert Schränke“, erklärt die Kuh.
+52 | (1) / Das Mädchen antwortet (2) / Ein Opa (3) / holt (4) / Fahrräder (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Das Mädchen antwortet: „Ein Opa holt Fahrräder.“
+53 | (1) / Die Katze fragt (2) / Liest (3) / die Nachbarin (4) / den Brief (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Die Katze fragt: „Liest die Nachbarin den Brief?“
+54 | (1) / Malen (2) / die Opas (3) / die Giraffe (4) / ruft der Onkel (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Malen die Opas die Giraffe?“, ruft der Onkel.
+55 | (1) / Das Mädchen sagt (2) / Trägt (3) / eine Ziege (4) / das Buch (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Das Mädchen sagt: „Trägt eine Ziege das Buch?“
+56 | (1) / Ein Pinguin (2) / holt (3) / murmelt der Affe (4) / die Zeitung (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Ein Pinguin holt“, murmelt der Affe, „die Zeitung.“
+57 | (1) / Kaufen (2) / Mädchen (3) / die Gitarre (4) / murmelt die Giraffe (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Kaufen Mädchen die Gitarre?“, murmelt die Giraffe.
+58 | (1) / Wer (2) / kauft (3) / die Lampe (4) / ruft das Pferd (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer kauft die Lampe?“, ruft das Pferd.
+59 | (1) / Die Giraffe fragt (2) / Wer (3) / malt (4) / eine Kiste (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Die Giraffe fragt: „Wer malt eine Kiste?“
+60 | (1) / Der Bruder flüstert (2) / Putz (3) / eine Badewanne (4) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) Ausrufezeichen + Anführungszeichen oben. Der Bruder flüstert: „Putz eine Badewanne!“
+61 | (1) / Die Giraffe fragt (2) / Wer (3) / kauft (4) / einen Schuh (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Die Giraffe fragt: „Wer kauft einen Schuh?“
+62 | (1) / Die Maus flüstert (2) / Wer (3) / kocht (4) / die Nudeln (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Die Maus flüstert: „Wer kocht die Nudeln?“
+63 | (1) / Hamster (2) / gießen (3) / die Rose (4) / murmelt die Ziege (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Hamster gießen die Rose“, murmelt die Ziege.
+64 | (1) / Der Bruder erklärt (2) / Der Freund (3) / wäscht (4) / die Löwen (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Der Bruder erklärt: „Der Freund wäscht die Löwen.“
+65 | (1) / Die Maus (2) / fängt (3) / Bilder (4) / ruft die Eule (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Die Maus fängt Bilder“, ruft die Eule.
+66 | (1) / Nachbarn (2) / reparieren (3) / die Kiste (4) / ruft der Hamster (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Nachbarn reparieren die Kiste“, ruft der Hamster.
+67 | (1) / Die Katze sagt (2) / Holt (3) / ein Opa (4) / Bilder (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Die Katze sagt: „Holt ein Opa Bilder?“
 ```
 
 ### Aufgabe frage-hinten
@@ -179,11 +189,11 @@ Nr. | Satz | Lösung
 - Aufgabe: Welcher Satz ist richtig geschrieben?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „Kommst du morgen?“, fragt der Igel. – Das Fragezeichen gehört zur Rede und bleibt. Danach folgt ein Komma und der Begleitsatz.
-  - ✗ „Kommst du morgen“?, fragt der Igel. – Das Fragezeichen gehört zur Rede. Es steht vor dem schließenden Anführungszeichen.
-  - ✗ „Kommst du morgen.“, fragt der Igel. – Die Rede ist eine Frage. Ihr Fragezeichen fällt nicht weg. Nur ein Punkt fällt vor dem Begleitsatz weg.
-  - ✗ „Kommst du morgen?“ fragt der Igel. – Zwischen Rede und Begleitsatz steht ein Komma, auch nach einem Fragezeichen.
-- Lösung: „Kommst du morgen?“, fragt der Igel.
+  - ✗ „Wo ist mein Ball“?, fragt die Maus. – Das Fragezeichen gehört zur Rede. Es steht vor dem schließenden Anführungszeichen.
+  - ✗ „Wo ist mein Ball.“, fragt die Maus. – Die Rede ist eine Frage. Ihr Fragezeichen fällt nicht weg. Nur ein Punkt fällt vor dem Begleitsatz weg.
+  - ✗ „Wo ist mein Ball?“ fragt die Maus. – Zwischen Rede und Begleitsatz steht ein Komma, auch nach einem Fragezeichen.
+  - ✓ „Wo ist mein Ball?“, fragt die Maus. – Das Fragezeichen gehört zur Rede und bleibt. Danach folgt ein Komma und der Begleitsatz.
+- Lösung: „Wo ist mein Ball?“, fragt die Maus.
 - Erklärung: Das Fragezeichen bleibt in der Rede, und danach folgt ein Komma vor dem Begleitsatz.
 - Link: [../?via=tutor#frage-hinten](../?via=tutor#frage-hinten)
 
@@ -201,10 +211,10 @@ Nr. | Satz | Lösung
 
 ### Aufgabe rede-arten-uebung
 
-- Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe) oder setzt Grenzen zwischen die Satzglieder. Danach drückt es „Prüfen“.
+- Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen oder Zeichen oder tippt die gebeugten Verben an. Danach drückt es „Prüfen“.
 - Aufgabe: „Setze die Satzzeichen in die Lücken des Satzes: {Satz}“
-- Antwortformat: Die neue Reihenfolge der Wörter oder Karten (umstellen), die gesetzten Grenzen (schneiden) oder je Lücke ein Zeichen oder keins (zeichen).
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz und mit allen seinen Wörtern; die übrigen Karten sind nicht zerrissen. Schneiden: Die Grenzen sind genau die Grenzen der Satzglieder. Zeichen: In jeder Lücke steht das Zeichen, das der Satzbau verlangt, oder keins; wo ein Zeichen freiwillig ist, gelten beide Antworten.
+- Antwortformat: Die neue Reihenfolge der Wörter oder Karten (umstellen), die gesetzten Grenzen (schneiden) oder je Lücke ein Zeichen oder keins (zeichen) oder die angetippten Karten (pfosten).
+- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz und mit allen seinen Wörtern; die übrigen Karten sind nicht zerrissen. Schneiden: Die Grenzen sind genau die Grenzen der Satzglieder. Zeichen: In jeder Lücke steht das Zeichen, das der Satzbau verlangt, oder keins; wo ein Zeichen freiwillig ist, gelten beide Antworten. Pfosten: genau die gebeugten Verben sind angetippt.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
   - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
@@ -213,76 +223,181 @@ Nr. | Satz | Lösung
   - F5: Zeichen: Ein Komma zwischen gleichrangigen Gliedern ohne „und“ vergessen.
   - F6: Zeichen: Ein Komma zwischen Subjekt, Verb und Objekt gesetzt, weil man beim Sprechen Luft holt.
   - F7: Zeichen: Das Zeichen am Satzende vergessen.
+  - F8: Pfosten: ein gebeugtes Verb übersehen.
+  - F9: Pfosten: ein Wort angetippt, das kein gebeugtes Verb ist.
 - Link zu Nummer n: `../?rede-arten-uebung=n&via=tutor#rede-arten-uebung`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
 Nr. | Satz | Lösung
-1 | Die Lehrerin bittet (1) / Such ein Mädchen (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben. Die Lehrerin bittet: „Such ein Mädchen!“
-2 | Der Igel murmelt (1) / Was gießt die Schwester (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Der Igel murmelt: „Was gießt die Schwester?“
-3 | (1) / Ein Bruder sucht Opas (2) / flüstert der Hamster (3) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Punkt. „Ein Bruder sucht Opas“, flüstert der Hamster.
-4 | (1) / Die Nachbarn gießen (2) / erklärt das Krokodil (3) / eine Blume (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Die Nachbarn gießen“, erklärt das Krokodil, „eine Blume.“
-5 | (1) / Wer gießt eine Blume (2) / sagt die Giraffe (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Wer gießt eine Blume?“, sagt die Giraffe.
-6 | (1) / Was bauen (2) / sagt die Giraffe (3) / die Nachbarn (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Fragezeichen + Anführungszeichen oben. „Was bauen“, sagt die Giraffe, „die Nachbarn?“
-7 | (1) / Was reparieren (2) / flüstert die Oma (3) / Tanten (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Fragezeichen + Anführungszeichen oben. „Was reparieren“, flüstert die Oma, „Tanten?“
-8 | (1) / Was gießt (2) / flüstert das Kaninchen (3) / ein Lehrer (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Fragezeichen + Anführungszeichen oben. „Was gießt“, flüstert das Kaninchen, „ein Lehrer?“
-9 | (1) / Das Baby holt (2) / flüstert der Bruder (3) / die Schuhe (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Das Baby holt“, flüstert der Bruder, „die Schuhe.“
-10 | (1) / Iss die Suppe (2) / flüstert das Kind (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Iss die Suppe!“, flüstert das Kind.
-11 | (1) / Putzen die Affen die Klaviere (2) / sagt der Lehrer (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Putzen die Affen die Klaviere?“, sagt der Lehrer.
-12 | (1) / Die Freundin (2) / erklärt der Nachbar (3) / baut die Badewanne (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Die Freundin“, erklärt der Nachbar, „baut die Badewanne.“
-13 | Die Katze sagt (1) / Ein Kind gießt einen Baum (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Punkt + Anführungszeichen oben. Die Katze sagt: „Ein Kind gießt einen Baum.“
-14 | (1) / Lies Bücher (2) / sagt das Kaninchen (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Lies Bücher!“, sagt das Kaninchen.
-15 | Der Bruder ruft (1) / Was gießt der Onkel (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Der Bruder ruft: „Was gießt der Onkel?“
-16 | (1) / Hol das Brot (2) / sagt der Hund (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Hol das Brot!“, sagt der Hund.
-17 | (1) / Die Lehrerinnen putzen (2) / sagt der Bruder (3) / das Sofa (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Die Lehrerinnen putzen“, sagt der Bruder, „das Sofa.“
-18 | Der Frosch flüstert (1) / Malt eine Lehrerin ein Klavier (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Der Frosch flüstert: „Malt eine Lehrerin ein Klavier?“
-19 | (1) / Eine Maus putzt Rucksäcke (2) / antwortet die Ziege (3) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Punkt. „Eine Maus putzt Rucksäcke“, antwortet die Ziege.
-20 | (1) / Wer streichelt einen Frosch (2) / fragt die Schwester (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Wer streichelt einen Frosch?“, fragt die Schwester.
-21 | Der Igel ruft (1) / Sucht das Pferd die Nachbarin (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Der Igel ruft: „Sucht das Pferd die Nachbarin?“
-22 | (1) / Was malen (2) / ruft der Hund (3) / die Schuhe (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Fragezeichen + Anführungszeichen oben. „Was malen“, ruft der Hund, „die Schuhe?“
-23 | (1) / Ein Hund sucht (2) / sagt die Freundin (3) / Giraffen (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Ein Hund sucht“, sagt die Freundin, „Giraffen.“
-24 | (1) / Repariere das Klavier (2) / ruft das Krokodil (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Repariere das Klavier!“, ruft das Krokodil.
-25 | (1) / Liest ein Pferd ein Buch (2) / ruft der Opa (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Liest ein Pferd ein Buch?“, ruft der Opa.
-26 | (1) / Lies die Zeitungen (2) / flüstert die Schwester (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Lies die Zeitungen!“, flüstert die Schwester.
-27 | (1) / Die Tanten gießen die Blume (2) / antwortet die Ziege (3) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Punkt. „Die Tanten gießen die Blume“, antwortet die Ziege.
-28 | (1) / Die Schnecke trägt (2) / murmelt der Lehrer (3) / Bananen (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Die Schnecke trägt“, murmelt der Lehrer, „Bananen.“
-29 | Der Nachbar fragt (1) / Waschen die Giraffen den Toaster (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Der Nachbar fragt: „Waschen die Giraffen den Toaster?“
-30 | (1) / Sucht ein Frosch die Tomate (2) / sagt der Esel (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Sucht ein Frosch die Tomate?“, sagt der Esel.
-31 | (1) / Wer füttert ein Kaninchen (2) / fragt die Lehrerin (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Wer füttert ein Kaninchen?“, fragt die Lehrerin.
-32 | (1) / Finde Rucksäcke (2) / ruft das Kind (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Finde Rucksäcke!“, ruft das Kind.
-33 | Der Opa bittet (1) / Iss den Apfel (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben. Der Opa bittet: „Iss den Apfel!“
-34 | (1) / Repariere die Badewannen (2) / sagt die Schwester (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Repariere die Badewannen!“, sagt die Schwester.
-35 | (1) / Repariere die Toaster (2) / bittet die Giraffe (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Repariere die Toaster!“, bittet die Giraffe.
-36 | Der Affe ruft (1) / Eine Schwester trägt eine Tomate (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Punkt + Anführungszeichen oben. Der Affe ruft: „Eine Schwester trägt eine Tomate.“
-37 | Der Opa flüstert (1) / Füttere ein Kaninchen (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben. Der Opa flüstert: „Füttere ein Kaninchen!“
-38 | (1) / Wer findet einen Igel (2) / flüstert die Schnecke (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Wer findet einen Igel?“, flüstert die Schnecke.
-39 | Der Bruder antwortet (1) / Die Lehrerinnen lesen das Buch (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Punkt + Anführungszeichen oben. Der Bruder antwortet: „Die Lehrerinnen lesen das Buch.“
-40 | (1) / Such eine Giraffe (2) / ruft die Kuh (3) | (1) Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Such eine Giraffe!“, ruft die Kuh.
-41 | Die Tante erklärt (1) / Ein Baby repariert ein Regal (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Punkt + Anführungszeichen oben. Die Tante erklärt: „Ein Baby repariert ein Regal.“
-42 | (1) / Trägt ein Frosch (2) / fragt der Hund (3) / eine Suppe (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Fragezeichen + Anführungszeichen oben. „Trägt ein Frosch“, fragt der Hund, „eine Suppe?“
-43 | (1) / Eine Oma (2) / murmelt die Lehrerin (3) / sucht einen Esel (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Eine Oma“, murmelt die Lehrerin, „sucht einen Esel.“
-44 | (1) / Eine Lehrerin repariert (2) / antwortet der Opa (3) / eine Gitarre (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Eine Lehrerin repariert“, antwortet der Opa, „eine Gitarre.“
-45 | Der Onkel flüstert (1) / Das Pferd repariert einen Regenschirm (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Punkt + Anführungszeichen oben. Der Onkel flüstert: „Das Pferd repariert einen Regenschirm.“
-46 | (1) / Wer fängt die Tasse (2) / fragt die Eule (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Wer fängt die Tasse?“, fragt die Eule.
-47 | Der Elefant ruft (1) / Wer isst die Nudel (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Der Elefant ruft: „Wer isst die Nudel?“
-48 | (1) / Ein Kuchen gießt (2) / sagt die Nachbarin (3) / Kakteen (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Ein Kuchen gießt“, sagt die Nachbarin, „Kakteen.“
-49 | (1) / Was putzt einen Schrank (2) / flüstert der Esel (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Was putzt einen Schrank?“, flüstert der Esel.
-50 | (1) / Der Opa streichelt (2) / erklärt die Freundin (3) / den Elefanten (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Der Opa streichelt“, erklärt die Freundin, „den Elefanten.“
-51 | (1) / Ein Onkel repariert Schränke (2) / erklärt die Kuh (3) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Punkt. „Ein Onkel repariert Schränke“, erklärt die Kuh.
-52 | Das Mädchen antwortet (1) / Ein Opa holt Fahrräder (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Punkt + Anführungszeichen oben. Das Mädchen antwortet: „Ein Opa holt Fahrräder.“
-53 | Die Katze fragt (1) / Liest die Nachbarin den Brief (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Die Katze fragt: „Liest die Nachbarin den Brief?“
-54 | (1) / Malen die Opas die Giraffe (2) / ruft der Onkel (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Malen die Opas die Giraffe?“, ruft der Onkel.
-55 | Das Mädchen sagt (1) / Trägt eine Ziege das Buch (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Das Mädchen sagt: „Trägt eine Ziege das Buch?“
-56 | (1) / Ein Pinguin holt (2) / murmelt der Affe (3) / die Zeitung (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Punkt + Anführungszeichen oben. „Ein Pinguin holt“, murmelt der Affe, „die Zeitung.“
-57 | (1) / Kaufen Mädchen die Gitarre (2) / murmelt die Giraffe (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Kaufen Mädchen die Gitarre?“, murmelt die Giraffe.
-58 | (1) / Wer kauft die Lampe (2) / ruft das Pferd (3) | (1) Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben + Komma; (3) Punkt. „Wer kauft die Lampe?“, ruft das Pferd.
-59 | Die Giraffe fragt (1) / Was malt eine Lampe (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Die Giraffe fragt: „Was malt eine Lampe?“
-60 | Der Bruder flüstert (1) / Putz eine Badewanne (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Ausrufezeichen + Anführungszeichen oben. Der Bruder flüstert: „Putz eine Badewanne!“
-61 | Die Giraffe fragt (1) / Wer kauft einen Schuh (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Die Giraffe fragt: „Wer kauft einen Schuh?“
-62 | Die Maus flüstert (1) / Wer kocht die Nudeln (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Die Maus flüstert: „Wer kocht die Nudeln?“
-63 | (1) / Hamster gießen die Rose (2) / murmelt die Ziege (3) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Punkt. „Hamster gießen die Rose“, murmelt die Ziege.
-64 | Der Bruder erklärt (1) / Der Freund wäscht die Löwen (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Punkt + Anführungszeichen oben. Der Bruder erklärt: „Der Freund wäscht die Löwen.“
-65 | (1) / Die Maus fängt Bilder (2) / ruft die Eule (3) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Punkt. „Die Maus fängt Bilder“, ruft die Eule.
-66 | (1) / Nachbarn reparieren die Kiste (2) / ruft der Hamster (3) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Punkt. „Nachbarn reparieren die Kiste“, ruft der Hamster.
-67 | Die Katze sagt (1) / Holt ein Opa Bilder (2) | (1) Doppelpunkt + Anführungszeichen unten; (2) Fragezeichen + Anführungszeichen oben. Die Katze sagt: „Holt ein Opa Bilder?“
+1 | (1) / Die Lehrerin bittet (2) / Such (3) / ein Mädchen (4) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) Ausrufezeichen + Anführungszeichen oben. Die Lehrerin bittet: „Such ein Mädchen!“
+2 | (1) / Der Igel murmelt (2) / Was (3) / gießt (4) / die Schwester (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Igel murmelt: „Was gießt die Schwester?“
+3 | (1) / Ein Bruder (2) / sucht (3) / Opas (4) / flüstert der Hamster (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Ein Bruder sucht Opas“, flüstert der Hamster.
+4 | (1) / Die Nachbarn (2) / gießen (3) / erklärt das Krokodil (4) / eine Blume (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Die Nachbarn gießen“, erklärt das Krokodil, „eine Blume.“
+5 | (1) / Wer (2) / gießt (3) / eine Blume (4) / sagt die Giraffe (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer gießt eine Blume?“, sagt die Giraffe.
+6 | (1) / Was (2) / bauen (3) / sagt die Giraffe (4) / die Nachbarn (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Fragezeichen + Anführungszeichen oben. „Was bauen“, sagt die Giraffe, „die Nachbarn?“
+7 | (1) / Was (2) / reparieren (3) / flüstert die Oma (4) / Tanten (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Fragezeichen + Anführungszeichen oben. „Was reparieren“, flüstert die Oma, „Tanten?“
+8 | (1) / Was (2) / flüstert das Kaninchen (3) / gießt (4) / ein Lehrer (5) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) leer; (5) Fragezeichen + Anführungszeichen oben. „Was“, flüstert das Kaninchen, „gießt ein Lehrer?“
+9 | (1) / Das Baby (2) / holt (3) / flüstert der Bruder (4) / die Schuhe (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Das Baby holt“, flüstert der Bruder, „die Schuhe.“
+10 | (1) / Iss (2) / flüstert das Kind (3) / die Suppe (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Ausrufezeichen + Anführungszeichen oben. „Iss“, flüstert das Kind, „die Suppe!“
+11 | (1) / Putzen (2) / die Affen (3) / die Klaviere (4) / sagt der Lehrer (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Putzen die Affen die Klaviere?“, sagt der Lehrer.
+12 | (1) / Die Freundin (2) / erklärt der Nachbar (3) / baut (4) / die Badewanne (5) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) leer; (5) Punkt + Anführungszeichen oben. „Die Freundin“, erklärt der Nachbar, „baut die Badewanne.“
+13 | (1) / Die Katze sagt (2) / Ein Kind (3) / gießt (4) / einen Baum (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Die Katze sagt: „Ein Kind gießt einen Baum.“
+14 | (1) / Gieß (2) / die Blume (3) / sagt das Kaninchen (4) | (1) Anführungszeichen unten; (2) leer; (3) Ausrufezeichen + Anführungszeichen oben + Komma; (4) Punkt. „Gieß die Blume!“, sagt das Kaninchen.
+15 | (1) / Der Bruder ruft (2) / Was (3) / gießt (4) / der Onkel (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Bruder ruft: „Was gießt der Onkel?“
+16 | (1) / Hol (2) / sagt der Hund (3) / das Brot (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Ausrufezeichen + Anführungszeichen oben. „Hol“, sagt der Hund, „das Brot!“
+17 | (1) / Die Lehrerinnen (2) / putzen (3) / sagt der Bruder (4) / das Sofa (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Die Lehrerinnen putzen“, sagt der Bruder, „das Sofa.“
+18 | (1) / Der Frosch flüstert (2) / Malt (3) / eine Lehrerin (4) / ein Klavier (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Frosch flüstert: „Malt eine Lehrerin ein Klavier?“
+19 | (1) / Eine Maus (2) / putzt (3) / Rucksäcke (4) / antwortet die Ziege (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Eine Maus putzt Rucksäcke“, antwortet die Ziege.
+20 | (1) / Wer (2) / streichelt (3) / einen Frosch (4) / fragt die Schwester (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer streichelt einen Frosch?“, fragt die Schwester.
+21 | (1) / Der Igel ruft (2) / Sucht (3) / das Pferd (4) / die Nachbarin (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Igel ruft: „Sucht das Pferd die Nachbarin?“
+22 | (1) / Was (2) / malen (3) / ruft der Hund (4) / die Lehrerinnen (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Fragezeichen + Anführungszeichen oben. „Was malen“, ruft der Hund, „die Lehrerinnen?“
+23 | (1) / Ein Hund (2) / sucht (3) / sagt die Freundin (4) / Giraffen (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Ein Hund sucht“, sagt die Freundin, „Giraffen.“
+24 | (1) / Repariere (2) / das Klavier (3) / ruft das Krokodil (4) | (1) Anführungszeichen unten; (2) leer; (3) Ausrufezeichen + Anführungszeichen oben + Komma; (4) Punkt. „Repariere das Klavier!“, ruft das Krokodil.
+25 | (1) / Liest (2) / ein Onkel (3) / ein Buch (4) / ruft der Opa (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Liest ein Onkel ein Buch?“, ruft der Opa.
+26 | (1) / Lies (2) / die Zeitungen (3) / flüstert die Schwester (4) | (1) Anführungszeichen unten; (2) leer; (3) Ausrufezeichen + Anführungszeichen oben + Komma; (4) Punkt. „Lies die Zeitungen!“, flüstert die Schwester.
+27 | (1) / Die Tanten (2) / gießen (3) / die Blume (4) / antwortet die Ziege (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Die Tanten gießen die Blume“, antwortet die Ziege.
+28 | (1) / Die Schnecke (2) / trägt (3) / murmelt der Lehrer (4) / Bananen (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Die Schnecke trägt“, murmelt der Lehrer, „Bananen.“
+29 | (1) / Der Nachbar fragt (2) / Waschen (3) / die Giraffen (4) / den Toaster (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Nachbar fragt: „Waschen die Giraffen den Toaster?“
+30 | (1) / Sucht (2) / ein Frosch (3) / die Tomate (4) / sagt der Esel (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Sucht ein Frosch die Tomate?“, sagt der Esel.
+31 | (1) / Wer (2) / füttert (3) / ein Kaninchen (4) / fragt die Lehrerin (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer füttert ein Kaninchen?“, fragt die Lehrerin.
+32 | (1) / Kauf (2) / eine Nudel (3) / ruft das Kind (4) | (1) Anführungszeichen unten; (2) leer; (3) Ausrufezeichen + Anführungszeichen oben + Komma; (4) Punkt. „Kauf eine Nudel!“, ruft das Kind.
+33 | (1) / Der Opa bittet (2) / Iss (3) / den Apfel (4) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) Ausrufezeichen + Anführungszeichen oben. Der Opa bittet: „Iss den Apfel!“
+34 | (1) / Repariere (2) / die Badewannen (3) / sagt die Schwester (4) | (1) Anführungszeichen unten; (2) leer; (3) Ausrufezeichen + Anführungszeichen oben + Komma; (4) Punkt. „Repariere die Badewannen!“, sagt die Schwester.
+35 | (1) / Repariere (2) / bittet die Giraffe (3) / die Toaster (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Ausrufezeichen + Anführungszeichen oben. „Repariere“, bittet die Giraffe, „die Toaster!“
+36 | (1) / Der Affe ruft (2) / Eine Schwester (3) / trägt (4) / eine Tomate (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Der Affe ruft: „Eine Schwester trägt eine Tomate.“
+37 | (1) / Der Opa flüstert (2) / Füttere (3) / ein Kaninchen (4) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) Ausrufezeichen + Anführungszeichen oben. Der Opa flüstert: „Füttere ein Kaninchen!“
+38 | (1) / Wer (2) / findet (3) / einen Igel (4) / flüstert die Schnecke (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer findet einen Igel?“, flüstert die Schnecke.
+39 | (1) / Der Bruder antwortet (2) / Die Lehrerinnen (3) / lesen (4) / das Buch (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Der Bruder antwortet: „Die Lehrerinnen lesen das Buch.“
+40 | (1) / Such (2) / ruft die Kuh (3) / eine Giraffe (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Ausrufezeichen + Anführungszeichen oben. „Such“, ruft die Kuh, „eine Giraffe!“
+41 | (1) / Die Tante erklärt (2) / Ein Baby (3) / repariert (4) / ein Regal (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Die Tante erklärt: „Ein Baby repariert ein Regal.“
+42 | (1) / Trägt (2) / ein Frosch (3) / fragt der Hund (4) / eine Suppe (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Fragezeichen + Anführungszeichen oben. „Trägt ein Frosch“, fragt der Hund, „eine Suppe?“
+43 | (1) / Eine Oma (2) / murmelt die Lehrerin (3) / sucht (4) / einen Esel (5) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) leer; (5) Punkt + Anführungszeichen oben. „Eine Oma“, murmelt die Lehrerin, „sucht einen Esel.“
+44 | (1) / Eine Lehrerin (2) / repariert (3) / antwortet der Opa (4) / eine Gitarre (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Eine Lehrerin repariert“, antwortet der Opa, „eine Gitarre.“
+45 | (1) / Die Tante flüstert (2) / Der Onkel (3) / repariert (4) / einen Regenschirm (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Die Tante flüstert: „Der Onkel repariert einen Regenschirm.“
+46 | (1) / Wer (2) / fängt (3) / die Tasse (4) / fragt die Eule (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer fängt die Tasse?“, fragt die Eule.
+47 | (1) / Der Elefant ruft (2) / Wer (3) / isst (4) / die Nudel (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Elefant ruft: „Wer isst die Nudel?“
+48 | (1) / Ein Kuchen (2) / gießt (3) / sagt die Nachbarin (4) / Kakteen (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Ein Kuchen gießt“, sagt die Nachbarin, „Kakteen.“
+49 | (1) / Was (2) / putzt (3) / einen Schrank (4) / flüstert der Esel (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Was putzt einen Schrank?“, flüstert der Esel.
+50 | (1) / Der Opa (2) / streichelt (3) / erklärt die Freundin (4) / den Elefanten (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Der Opa streichelt“, erklärt die Freundin, „den Elefanten.“
+51 | (1) / Ein Onkel (2) / repariert (3) / Schränke (4) / erklärt die Kuh (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Ein Onkel repariert Schränke“, erklärt die Kuh.
+52 | (1) / Das Mädchen antwortet (2) / Ein Opa (3) / holt (4) / Fahrräder (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Das Mädchen antwortet: „Ein Opa holt Fahrräder.“
+53 | (1) / Die Katze fragt (2) / Liest (3) / die Nachbarin (4) / den Brief (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Die Katze fragt: „Liest die Nachbarin den Brief?“
+54 | (1) / Malen (2) / die Opas (3) / die Giraffe (4) / ruft der Onkel (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Malen die Opas die Giraffe?“, ruft der Onkel.
+55 | (1) / Das Mädchen sagt (2) / Trägt (3) / eine Ziege (4) / das Buch (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Das Mädchen sagt: „Trägt eine Ziege das Buch?“
+56 | (1) / Ein Pinguin (2) / holt (3) / murmelt der Affe (4) / die Zeitung (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Ein Pinguin holt“, murmelt der Affe, „die Zeitung.“
+57 | (1) / Kaufen (2) / Mädchen (3) / die Gitarre (4) / murmelt die Giraffe (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Kaufen Mädchen die Gitarre?“, murmelt die Giraffe.
+58 | (1) / Wer (2) / kauft (3) / die Lampe (4) / ruft das Pferd (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer kauft die Lampe?“, ruft das Pferd.
+59 | (1) / Die Giraffe fragt (2) / Wer (3) / malt (4) / eine Kiste (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Die Giraffe fragt: „Wer malt eine Kiste?“
+60 | (1) / Der Bruder flüstert (2) / Putz (3) / eine Badewanne (4) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) Ausrufezeichen + Anführungszeichen oben. Der Bruder flüstert: „Putz eine Badewanne!“
+61 | (1) / Die Giraffe fragt (2) / Wer (3) / kauft (4) / einen Schuh (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Die Giraffe fragt: „Wer kauft einen Schuh?“
+62 | (1) / Die Maus flüstert (2) / Wer (3) / kocht (4) / die Nudeln (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Die Maus flüstert: „Wer kocht die Nudeln?“
+63 | (1) / Hamster (2) / gießen (3) / die Rose (4) / murmelt die Ziege (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Hamster gießen die Rose“, murmelt die Ziege.
+64 | (1) / Der Bruder erklärt (2) / Der Freund (3) / wäscht (4) / die Löwen (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Der Bruder erklärt: „Der Freund wäscht die Löwen.“
+65 | (1) / Die Maus (2) / fängt (3) / Bilder (4) / ruft die Eule (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Die Maus fängt Bilder“, ruft die Eule.
+66 | (1) / Nachbarn (2) / reparieren (3) / die Kiste (4) / ruft der Hamster (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Nachbarn reparieren die Kiste“, ruft der Hamster.
+67 | (1) / Die Katze sagt (2) / Holt (3) / ein Opa (4) / Bilder (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Die Katze sagt: „Holt ein Opa Bilder?“
 ```
+
+### Aufgabe rede-umbau-uebung
+
+- Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen oder Zeichen oder tippt die gebeugten Verben an. Danach drückt es „Prüfen“.
+- Aufgabe: „Setze die Satzzeichen in die Lücken des Satzes: {Satz}“
+- Antwortformat: Die neue Reihenfolge der Wörter oder Karten (umstellen), die gesetzten Grenzen (schneiden) oder je Lücke ein Zeichen oder keins (zeichen) oder die angetippten Karten (pfosten).
+- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz und mit allen seinen Wörtern; die übrigen Karten sind nicht zerrissen. Schneiden: Die Grenzen sind genau die Grenzen der Satzglieder. Zeichen: In jeder Lücke steht das Zeichen, das der Satzbau verlangt, oder keins; wo ein Zeichen freiwillig ist, gelten beide Antworten. Pfosten: genau die gebeugten Verben sind angetippt.
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
+  - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
+  - F3: Beim Schneiden eine Wortgruppe getrennt, die beim Umstellen zusammen wandert.
+  - F4: Zeichen: Ein Komma vor „und“ oder „oder“ gesetzt, obwohl die Konjunktion schon verbindet.
+  - F5: Zeichen: Ein Komma zwischen gleichrangigen Gliedern ohne „und“ vergessen.
+  - F6: Zeichen: Ein Komma zwischen Subjekt, Verb und Objekt gesetzt, weil man beim Sprechen Luft holt.
+  - F7: Zeichen: Das Zeichen am Satzende vergessen.
+  - F8: Pfosten: ein gebeugtes Verb übersehen.
+  - F9: Pfosten: ein Wort angetippt, das kein gebeugtes Verb ist.
+- Link zu Nummer n: `../?rede-umbau-uebung=n&via=tutor#rede-umbau-uebung`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+
+```
+Nr. | Satz | Lösung
+1 | (1) / Die Lehrerin bittet (2) / Such (3) / ein Mädchen (4) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) Ausrufezeichen + Anführungszeichen oben. Die Lehrerin bittet: „Such ein Mädchen!“
+2 | (1) / Der Igel murmelt (2) / Was (3) / gießt (4) / die Schwester (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Igel murmelt: „Was gießt die Schwester?“
+3 | (1) / Ein Bruder (2) / sucht (3) / Opas (4) / flüstert der Hamster (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Ein Bruder sucht Opas“, flüstert der Hamster.
+4 | (1) / Die Nachbarn (2) / gießen (3) / erklärt das Krokodil (4) / eine Blume (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Die Nachbarn gießen“, erklärt das Krokodil, „eine Blume.“
+5 | (1) / Wer (2) / gießt (3) / eine Blume (4) / sagt die Giraffe (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer gießt eine Blume?“, sagt die Giraffe.
+6 | (1) / Was (2) / bauen (3) / sagt die Giraffe (4) / die Nachbarn (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Fragezeichen + Anführungszeichen oben. „Was bauen“, sagt die Giraffe, „die Nachbarn?“
+7 | (1) / Was (2) / reparieren (3) / flüstert die Oma (4) / Tanten (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Fragezeichen + Anführungszeichen oben. „Was reparieren“, flüstert die Oma, „Tanten?“
+8 | (1) / Was (2) / flüstert das Kaninchen (3) / gießt (4) / ein Lehrer (5) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) leer; (5) Fragezeichen + Anführungszeichen oben. „Was“, flüstert das Kaninchen, „gießt ein Lehrer?“
+9 | (1) / Das Baby (2) / holt (3) / flüstert der Bruder (4) / die Schuhe (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Das Baby holt“, flüstert der Bruder, „die Schuhe.“
+10 | (1) / Iss (2) / flüstert das Kind (3) / die Suppe (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Ausrufezeichen + Anführungszeichen oben. „Iss“, flüstert das Kind, „die Suppe!“
+11 | (1) / Putzen (2) / die Affen (3) / die Klaviere (4) / sagt der Lehrer (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Putzen die Affen die Klaviere?“, sagt der Lehrer.
+12 | (1) / Die Freundin (2) / erklärt der Nachbar (3) / baut (4) / die Badewanne (5) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) leer; (5) Punkt + Anführungszeichen oben. „Die Freundin“, erklärt der Nachbar, „baut die Badewanne.“
+13 | (1) / Die Katze sagt (2) / Ein Kind (3) / gießt (4) / einen Baum (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Die Katze sagt: „Ein Kind gießt einen Baum.“
+14 | (1) / Gieß (2) / die Blume (3) / sagt das Kaninchen (4) | (1) Anführungszeichen unten; (2) leer; (3) Ausrufezeichen + Anführungszeichen oben + Komma; (4) Punkt. „Gieß die Blume!“, sagt das Kaninchen.
+15 | (1) / Der Bruder ruft (2) / Was (3) / gießt (4) / der Onkel (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Bruder ruft: „Was gießt der Onkel?“
+16 | (1) / Hol (2) / sagt der Hund (3) / das Brot (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Ausrufezeichen + Anführungszeichen oben. „Hol“, sagt der Hund, „das Brot!“
+17 | (1) / Die Lehrerinnen (2) / putzen (3) / sagt der Bruder (4) / das Sofa (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Die Lehrerinnen putzen“, sagt der Bruder, „das Sofa.“
+18 | (1) / Der Frosch flüstert (2) / Malt (3) / eine Lehrerin (4) / ein Klavier (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Frosch flüstert: „Malt eine Lehrerin ein Klavier?“
+19 | (1) / Eine Maus (2) / putzt (3) / Rucksäcke (4) / antwortet die Ziege (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Eine Maus putzt Rucksäcke“, antwortet die Ziege.
+20 | (1) / Wer (2) / streichelt (3) / einen Frosch (4) / fragt die Schwester (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer streichelt einen Frosch?“, fragt die Schwester.
+21 | (1) / Der Igel ruft (2) / Sucht (3) / das Pferd (4) / die Nachbarin (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Igel ruft: „Sucht das Pferd die Nachbarin?“
+22 | (1) / Was (2) / malen (3) / ruft der Hund (4) / die Lehrerinnen (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Fragezeichen + Anführungszeichen oben. „Was malen“, ruft der Hund, „die Lehrerinnen?“
+23 | (1) / Ein Hund (2) / sucht (3) / sagt die Freundin (4) / Giraffen (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Ein Hund sucht“, sagt die Freundin, „Giraffen.“
+24 | (1) / Repariere (2) / das Klavier (3) / ruft das Krokodil (4) | (1) Anführungszeichen unten; (2) leer; (3) Ausrufezeichen + Anführungszeichen oben + Komma; (4) Punkt. „Repariere das Klavier!“, ruft das Krokodil.
+25 | (1) / Liest (2) / ein Onkel (3) / ein Buch (4) / ruft der Opa (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Liest ein Onkel ein Buch?“, ruft der Opa.
+26 | (1) / Lies (2) / die Zeitungen (3) / flüstert die Schwester (4) | (1) Anführungszeichen unten; (2) leer; (3) Ausrufezeichen + Anführungszeichen oben + Komma; (4) Punkt. „Lies die Zeitungen!“, flüstert die Schwester.
+27 | (1) / Die Tanten (2) / gießen (3) / die Blume (4) / antwortet die Ziege (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Die Tanten gießen die Blume“, antwortet die Ziege.
+28 | (1) / Die Schnecke (2) / trägt (3) / murmelt der Lehrer (4) / Bananen (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Die Schnecke trägt“, murmelt der Lehrer, „Bananen.“
+29 | (1) / Der Nachbar fragt (2) / Waschen (3) / die Giraffen (4) / den Toaster (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Nachbar fragt: „Waschen die Giraffen den Toaster?“
+30 | (1) / Sucht (2) / ein Frosch (3) / die Tomate (4) / sagt der Esel (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Sucht ein Frosch die Tomate?“, sagt der Esel.
+31 | (1) / Wer (2) / füttert (3) / ein Kaninchen (4) / fragt die Lehrerin (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer füttert ein Kaninchen?“, fragt die Lehrerin.
+32 | (1) / Kauf (2) / eine Nudel (3) / ruft das Kind (4) | (1) Anführungszeichen unten; (2) leer; (3) Ausrufezeichen + Anführungszeichen oben + Komma; (4) Punkt. „Kauf eine Nudel!“, ruft das Kind.
+33 | (1) / Der Opa bittet (2) / Iss (3) / den Apfel (4) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) Ausrufezeichen + Anführungszeichen oben. Der Opa bittet: „Iss den Apfel!“
+34 | (1) / Repariere (2) / die Badewannen (3) / sagt die Schwester (4) | (1) Anführungszeichen unten; (2) leer; (3) Ausrufezeichen + Anführungszeichen oben + Komma; (4) Punkt. „Repariere die Badewannen!“, sagt die Schwester.
+35 | (1) / Repariere (2) / bittet die Giraffe (3) / die Toaster (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Ausrufezeichen + Anführungszeichen oben. „Repariere“, bittet die Giraffe, „die Toaster!“
+36 | (1) / Der Affe ruft (2) / Eine Schwester (3) / trägt (4) / eine Tomate (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Der Affe ruft: „Eine Schwester trägt eine Tomate.“
+37 | (1) / Der Opa flüstert (2) / Füttere (3) / ein Kaninchen (4) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) Ausrufezeichen + Anführungszeichen oben. Der Opa flüstert: „Füttere ein Kaninchen!“
+38 | (1) / Wer (2) / findet (3) / einen Igel (4) / flüstert die Schnecke (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer findet einen Igel?“, flüstert die Schnecke.
+39 | (1) / Der Bruder antwortet (2) / Die Lehrerinnen (3) / lesen (4) / das Buch (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Der Bruder antwortet: „Die Lehrerinnen lesen das Buch.“
+40 | (1) / Such (2) / ruft die Kuh (3) / eine Giraffe (4) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) Ausrufezeichen + Anführungszeichen oben. „Such“, ruft die Kuh, „eine Giraffe!“
+41 | (1) / Die Tante erklärt (2) / Ein Baby (3) / repariert (4) / ein Regal (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Die Tante erklärt: „Ein Baby repariert ein Regal.“
+42 | (1) / Trägt (2) / ein Frosch (3) / fragt der Hund (4) / eine Suppe (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Fragezeichen + Anführungszeichen oben. „Trägt ein Frosch“, fragt der Hund, „eine Suppe?“
+43 | (1) / Eine Oma (2) / murmelt die Lehrerin (3) / sucht (4) / einen Esel (5) | (1) Anführungszeichen unten; (2) Anführungszeichen oben + Komma; (3) Komma + Anführungszeichen unten; (4) leer; (5) Punkt + Anführungszeichen oben. „Eine Oma“, murmelt die Lehrerin, „sucht einen Esel.“
+44 | (1) / Eine Lehrerin (2) / repariert (3) / antwortet der Opa (4) / eine Gitarre (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Eine Lehrerin repariert“, antwortet der Opa, „eine Gitarre.“
+45 | (1) / Die Tante flüstert (2) / Der Onkel (3) / repariert (4) / einen Regenschirm (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Die Tante flüstert: „Der Onkel repariert einen Regenschirm.“
+46 | (1) / Wer (2) / fängt (3) / die Tasse (4) / fragt die Eule (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer fängt die Tasse?“, fragt die Eule.
+47 | (1) / Der Elefant ruft (2) / Wer (3) / isst (4) / die Nudel (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Der Elefant ruft: „Wer isst die Nudel?“
+48 | (1) / Ein Kuchen (2) / gießt (3) / sagt die Nachbarin (4) / Kakteen (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Ein Kuchen gießt“, sagt die Nachbarin, „Kakteen.“
+49 | (1) / Was (2) / putzt (3) / einen Schrank (4) / flüstert der Esel (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Was putzt einen Schrank?“, flüstert der Esel.
+50 | (1) / Der Opa (2) / streichelt (3) / erklärt die Freundin (4) / den Elefanten (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Der Opa streichelt“, erklärt die Freundin, „den Elefanten.“
+51 | (1) / Ein Onkel (2) / repariert (3) / Schränke (4) / erklärt die Kuh (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Ein Onkel repariert Schränke“, erklärt die Kuh.
+52 | (1) / Das Mädchen antwortet (2) / Ein Opa (3) / holt (4) / Fahrräder (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Das Mädchen antwortet: „Ein Opa holt Fahrräder.“
+53 | (1) / Die Katze fragt (2) / Liest (3) / die Nachbarin (4) / den Brief (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Die Katze fragt: „Liest die Nachbarin den Brief?“
+54 | (1) / Malen (2) / die Opas (3) / die Giraffe (4) / ruft der Onkel (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Malen die Opas die Giraffe?“, ruft der Onkel.
+55 | (1) / Das Mädchen sagt (2) / Trägt (3) / eine Ziege (4) / das Buch (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Das Mädchen sagt: „Trägt eine Ziege das Buch?“
+56 | (1) / Ein Pinguin (2) / holt (3) / murmelt der Affe (4) / die Zeitung (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Ein Pinguin holt“, murmelt der Affe, „die Zeitung.“
+57 | (1) / Kaufen (2) / Mädchen (3) / die Gitarre (4) / murmelt die Giraffe (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Kaufen Mädchen die Gitarre?“, murmelt die Giraffe.
+58 | (1) / Wer (2) / kauft (3) / die Lampe (4) / ruft das Pferd (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Fragezeichen + Anführungszeichen oben + Komma; (5) Punkt. „Wer kauft die Lampe?“, ruft das Pferd.
+59 | (1) / Die Giraffe fragt (2) / Wer (3) / malt (4) / eine Kiste (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Die Giraffe fragt: „Wer malt eine Kiste?“
+60 | (1) / Der Bruder flüstert (2) / Putz (3) / eine Badewanne (4) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) Ausrufezeichen + Anführungszeichen oben. Der Bruder flüstert: „Putz eine Badewanne!“
+61 | (1) / Die Giraffe fragt (2) / Wer (3) / kauft (4) / einen Schuh (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Die Giraffe fragt: „Wer kauft einen Schuh?“
+62 | (1) / Die Maus flüstert (2) / Wer (3) / kocht (4) / die Nudeln (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Die Maus flüstert: „Wer kocht die Nudeln?“
+63 | (1) / Hamster (2) / gießen (3) / die Rose (4) / murmelt die Ziege (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Hamster gießen die Rose“, murmelt die Ziege.
+64 | (1) / Der Bruder erklärt (2) / Der Freund (3) / wäscht (4) / die Löwen (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Der Bruder erklärt: „Der Freund wäscht die Löwen.“
+65 | (1) / Die Maus (2) / fängt (3) / Bilder (4) / ruft die Eule (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Die Maus fängt Bilder“, ruft die Eule.
+66 | (1) / Nachbarn (2) / reparieren (3) / die Kiste (4) / ruft der Hamster (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Nachbarn reparieren die Kiste“, ruft der Hamster.
+67 | (1) / Die Katze sagt (2) / Holt (3) / ein Opa (4) / Bilder (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Fragezeichen + Anführungszeichen oben. Die Katze sagt: „Holt ein Opa Bilder?“
+```
+
+### Aufgabe rede-eigene-saetze
+
+- Aufgabe: Jemand fragt nach dem Weg. Schreib diese Frage als wörtliche Rede dreimal: mit dem Begleitsatz vorn, hinten und in der Mitte.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Vorn steht nach dem Begleitsatz ein Doppelpunkt. Quelle: [/woertliche-rede/begleitsatz-vorn-hinten/#regel](../../../woertliche-rede/begleitsatz-vorn-hinten/#regel)
+  - P2 (Inhalt) Hinten steht nach dem schließenden Anführungszeichen ein Komma. Quelle: [/woertliche-rede/begleitsatz-vorn-hinten/#regel](../../../woertliche-rede/begleitsatz-vorn-hinten/#regel)
+  - P3 (Inhalt) In der Mitte steht der Begleitsatz zwischen zwei Kommas, und die Rede wird davor geschlossen und danach wieder geöffnet. Quelle: [/woertliche-rede/begleitsatz-mitte/#regel](../../../woertliche-rede/begleitsatz-mitte/#regel)
+  - P4 (Inhalt) Das Fragezeichen steht innerhalb der Anführungszeichen. Quelle: [/woertliche-rede/zeichen-wandern/#regel](../../../woertliche-rede/zeichen-wandern/#regel)
+- Musterantwort: So kann es aussehen: - Das Kind fragt: „Wo ist der Bahnhof?“ - „Wo ist der Bahnhof?“, fragt das Kind. - „Wo ist“, fragt das Kind, „der Bahnhof?“
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#rede-eigene-saetze](../?via=tutor#rede-eigene-saetze)
