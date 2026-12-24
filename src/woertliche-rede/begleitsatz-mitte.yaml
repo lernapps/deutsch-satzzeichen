@@ -44,7 +44,8 @@ blocks:
           ihm ein Komma und hinter ihm ein Komma. Die Rede wird geschlossen und beginnt danach neu.
 
           Der zweite Teil der Rede setzt den Satz fort. Darum beginnt er mit einem **kleinen Buchstaben**, außer das erste
-          Wort ist ein Nomen. Der Punkt steht erst am Ende der ganzen Rede, vor dem letzten Anführungszeichen.
+          Wort ist ein Nomen. Ein Nomen nennt eine Person, ein Tier oder eine Sache, zum Beispiel „Igel“ oder „Baum“.
+          Der Punkt steht erst am Ende der ganzen Rede, vor dem letzten Anführungszeichen.
       - type: table
         caption: Zeichen bei wörtlicher Rede, wenn der Begleitsatz in der Mitte steht
         header: ["Stelle", "Beispiel", "Zeichen"]
@@ -65,7 +66,7 @@ blocks:
             info: Der zweite Teil setzt den Satz fort. Das erste Wort beginnt darum klein, wenn es kein Nomen ist.
           - text: „Ich werde, sagt der Igel, bald kommen.“
             correct: false
-            info: Der Begleitsatz gehört nicht zur Rede. Die Rede muss davor geschlossen werden und danach neu beginnen.
+            info: Der Begleitsatz gehört nicht zur Rede. Schließe die Rede vor ihm und öffne sie danach neu.
           - text: „Ich werde“, sagt der Igel, „bald kommen.“
             correct: true
             info: Vor und hinter dem Begleitsatz steht ein Komma. Der zweite Redeteil beginnt klein.

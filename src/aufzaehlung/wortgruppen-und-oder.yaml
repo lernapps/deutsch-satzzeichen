@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wortgruppen, „oder“ und Gegensatz
-description: "Auch Wortgruppen werden getrennt. Vor „aber“ und „sondern“ steht ein Komma, vor „und“ und „oder“ nicht."
+description: "Auch Wortgruppen trennst du. Vor „aber“ und „sondern“ steht ein Komma, vor „und“ und „oder“ nicht."
 competencies: [komma-aufzaehlung]
 blocks:
   - type: section
@@ -69,7 +69,7 @@ blocks:
             info: Vor „sondern“ fehlt das Komma. „sondern“ stellt zwei Dinge gegeneinander, anders als „und“.
           - text: Der Hase kauft nicht, Brot sondern Milch.
             correct: false
-            info: Das Komma steht an der falschen Stelle. Es trennt Gegensätze, nicht Verb und Objekt.
+            info: Das Komma steht an der falschen Stelle. Es gehört vor „sondern“.
           - text: Der Hase kauft nicht Brot, sondern Milch.
             correct: true
             info: Vor „sondern“ steht ein Komma. „sondern“ drückt einen Gegensatz aus.
@@ -90,7 +90,7 @@ blocks:
           - text: Die Eule sucht einen Ball eine Mütze oder einen Hut.
             correct: false
             info: Zwischen „einen Ball“ und „eine Mütze“ fehlt ein Komma. Dort passt „und“, und kein „und“ steht da.
-        explanation: Ein Komma steht zwischen gleichrangigen Gruppen ohne „und“ oder „oder“ und vor einem Gegensatz mit „aber“ oder „sondern“.
+        explanation: Ein Komma steht zwischen gleichrangigen Gruppen, wenn kein „und“ oder „oder“ verbindet. Vor einem Gegensatz mit „aber“ oder „sondern“ steht immer eins.
       - type: vue-component
         id: gegensatz-uebung
         component: SatzKarten

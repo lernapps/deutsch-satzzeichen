@@ -118,7 +118,7 @@ blocks:
           - text: Der Esel trägt Äpfel, Birnen und Nüsse.
             correct: false
             info: Dieser Satz ist richtig. Das Komma trennt „Äpfel“ und „Birnen“, vor „und“ steht keins.
-        explanation: Frage 3 ist verletzt, wenn zwischen Gleichrangigem ohne „und“ das Komma fehlt oder wenn vor „und“ und „oder“ eines steht.
+        explanation: Frage 3 ist verletzt, wenn zwischen Gleichrangigem ohne „und“ das Komma fehlt oder wenn ein Komma vor „und“ oder „oder“ steht.
       - type: matching
         id: satz-frage
         text: Welche Frage der Checkliste ist bei diesem Satz nicht erfüllt?
