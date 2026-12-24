@@ -11,14 +11,14 @@ import { t, wahlFuer } from "./SatzKartenKern.ts";
 import { lexikon } from "./Wortarten.ts";
 import {
   luckeRichtig,
-  type Redeverb,
   satzMitZeichen,
+  type Vorrat,
   type ZLuecke,
   zeichenSatz,
   type ZSatz,
 } from "./SatzbaukastenZeichen.ts";
 
-export type PropsZeichen = Props & { zeichen?: string[] | undefined; redeverben?: Redeverb[] | undefined };
+export type PropsZeichen = Props & Vorrat & { zeichen?: string[] | undefined };
 
 export interface Aufgabe extends ZSatz {
   modus: "zeichen";
@@ -43,8 +43,8 @@ export function generate(seed: number, d: Props): Aufgabe {
   const id = wahlFuer(seed).wahl(d.plaene);
   const plan = d.bauplaene.find((p) => p.id === id);
   if (!plan) throw new Error(`Bauplan ${id} fehlt in den Daten`);
-  const satz = zeichenSatz(plan, seed, lexikon(d), d.bauplaene, (d as PropsZeichen).redeverben ?? []);
-  return { modus: "zeichen", ...satz, auftrag: t(d, "sk.auftrag.zeichen") };
+  const satz = zeichenSatz(plan, seed, lexikon(d), d.bauplaene, d as PropsZeichen);
+  return { modus: "zeichen", ...satz, auftrag: t(d, satz.vorher ? "sk.auftrag.umbau" : "sk.auftrag.zeichen") };
 }
 
 const gueltig = (task: Aufgabe, answer: unknown): answer is Antwort =>
@@ -121,7 +121,7 @@ const zeichenWort = (d: Pick<Props, "texte">, z: string) =>
 
 export function describe(task: Aufgabe, d: Props = { texte: [] } as unknown as Props) {
   return {
-    task: `${task.auftrag}\n\n${beschreibung(task)}`,
+    task: `${task.auftrag}\n\n${task.vorher ? `${t(d, "sk.vorher", { satz: task.vorher })}\n\n` : ""}${beschreibung(task)}`,
     solution: task.luecken.map((l, i) => `(${i + 1}) ${zeichenWort(d, l.muss)}`).join("; "),
   };
 }

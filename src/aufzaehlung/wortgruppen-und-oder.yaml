@@ -9,8 +9,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Diesmal sind die Glieder länger, oder sie stehen im Gegensatz. Setze die Kommas und den Punkt. Prüfe bei jeder
-          Lücke mit der „und“-Probe, ob die Karten gleichrangig sind.
+          Diesmal sind die Glieder länger, oder sie stehen im Gegensatz. Setze die Kommas und den Punkt. Frage dich bei jeder
+          Lücke: Stehen die Karten gleichrangig in einer Reihe, oder bilden sie einen Gegensatz?
       - type: vue-component
         id: gruppen-einstieg
         component: SatzKarten
@@ -25,6 +25,8 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
@@ -34,23 +36,26 @@ blocks:
             - { answer: ["", "", "", "", "."], seed: 1 }
   - type: section
     id: regel
-    title: Gegensatz trennt immer
+    title: Ein Gegensatz braucht ein Komma
     blocks:
       - type: text
         text: |
           Eine **Wortgruppe** wie „ein leises Klavier“ ist eine Karte und kann gleichrangig neben einer anderen stehen. Die
-          „und“-Probe gilt für die ganze Gruppe. In den Gruppen dieser Seite steht zwischen den Wörtern, die zusammengehören, kein Komma („ein leises Klavier“). Mehrere Adjektive hintereinander lernst du später.
+          „und“-Probe gilt für die ganze Gruppe. In den Gruppen dieser Seite steht zwischen den Wörtern, die zusammengehören, kein Komma („ein leises Klavier“).
 
           **„oder“** verbindet wie „und“. Davor steht kein Komma. Anders ist es bei **„aber“** und **„sondern“**: Sie
-          drücken einen **Gegensatz** aus. Die „und“-Probe passt hier nicht. Vor ihnen steht immer ein Komma. Dasselbe gilt
-          für „doch“ und „jedoch“.
+          drücken einen **Gegensatz** aus. Die „und“-Probe passt hier nicht. Verbinden sie zwei gleichrangige Teile als
+          Gegensatz, steht davor ein Komma. Dasselbe gilt für „doch“ und „jedoch“: „Der Hut ist alt, aber schön.“
+
+          Steht „aber“ oder „doch“ nur mitten im Satz und verbindet nichts, kommt kein Komma: „Das ist aber schön.“
+          „Komm doch mit.“
       - type: table
         caption: Verbindungswörter und das Komma
         header: ["Verbindungswort", "Beispiel", "Komma davor"]
         rows:
           - ["und, oder", "Der Igel kauft einen Apfel oder eine Birne.", "nein"]
-          - ["aber, doch, jedoch", "Der Igel kauft einen Apfel, aber keine Birne.", "ja"]
-          - ["nicht … sondern", "Der Igel kauft nicht einen Apfel, sondern eine Birne.", "ja"]
+          - ["aber, doch, jedoch", "Die Suppe ist heiß, aber lecker.", "ja"]
+          - ["nicht … sondern", "Der Igel kauft keinen Apfel, sondern eine Birne.", "ja"]
   - type: section
     id: uebung
     title: Übung
@@ -59,20 +64,23 @@ blocks:
         id: sondern-komma
         text: Welcher Satz ist richtig geschrieben?
         options:
-          - text: Der Hase kauft nicht Brot, sondern Milch.
-            correct: true
-            info: Vor „sondern“ steht ein Komma. „sondern“ drückt einen Gegensatz aus.
           - text: Der Hase kauft nicht Brot sondern Milch.
             correct: false
-            info: Vor „sondern“ fehlt das Komma. „sondern“ gehört nicht zu „und“ und „oder“.
+            info: Vor „sondern“ fehlt das Komma. „sondern“ stellt zwei Dinge gegeneinander, anders als „und“.
           - text: Der Hase kauft nicht, Brot sondern Milch.
             correct: false
             info: Das Komma steht an der falschen Stelle. Es trennt Gegensätze, nicht Verb und Objekt.
-        explanation: Vor „aber“, „doch“, „jedoch“ und „sondern“ steht immer ein Komma, weil sie einen Gegensatz ausdrücken.
+          - text: Der Hase kauft nicht Brot, sondern Milch.
+            correct: true
+            info: Vor „sondern“ steht ein Komma. „sondern“ drückt einen Gegensatz aus.
+        explanation: Verbinden „aber“, „doch“, „jedoch“ oder „sondern“ zwei Teile als Gegensatz, steht davor ein Komma.
       - type: multiple-choice
         id: oder-wortgruppen
         text: Welche Sätze sind richtig geschrieben?
         options:
+          - text: Die Eule sucht einen Ball, aber keinen Hut.
+            correct: true
+            info: Vor „aber“ steht ein Komma, weil es einen Gegensatz ausdrückt.
           - text: Die Eule sucht einen Ball, eine Mütze oder einen Hut.
             correct: true
             info: Das Komma trennt „einen Ball“ und „eine Mütze“. Vor „oder“ steht keins.
@@ -82,10 +90,31 @@ blocks:
           - text: Die Eule sucht einen Ball eine Mütze oder einen Hut.
             correct: false
             info: Zwischen „einen Ball“ und „eine Mütze“ fehlt ein Komma. Dort passt „und“, und kein „und“ steht da.
-          - text: Die Eule sucht einen Ball, aber keinen Hut.
-            correct: true
-            info: Vor „aber“ steht ein Komma, weil es einen Gegensatz ausdrückt.
-        explanation: Ein Komma steht zwischen gleichrangigen Gruppen ohne „und“ oder „oder“ und immer vor „aber“ und „sondern“.
+        explanation: Ein Komma steht zwischen gleichrangigen Gruppen ohne „und“ oder „oder“ und vor einem Gegensatz mit „aber“ oder „sondern“.
+      - type: vue-component
+        id: gegensatz-uebung
+        component: SatzKarten
+        props:
+          ohneRahmen: true
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [reihe-sondern, reihe-gruppe]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["", "", ",", ",", "", "", "."], seed: 1 }
+          rejected:
+            - { answer: ["", "", "", ",", "", "", "."], seed: 1 }
   - type: section
     id: rueckblick
     title: Deine Checkliste wächst
@@ -102,7 +131,5 @@ blocks:
           fragen: { data: checkfragen }
           texte: { data: meldungen }
         nojs: |
-          Die Satzzeichen-Checkliste hat drei Fragen. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was
-          der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den
-          Begleitsatz? 3. Steht Gleichrangiges nebeneinander? Dann trennt ein Komma es, außer „und“ oder „oder“ verbindet es
-          schon. Die dritte Frage ist neu.
+          Die Satzzeichen-Checkliste hat drei Fragen. 1. Steht am Ende jedes Satzes das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den
+          Begleitsatz? 3. Steht zwischen Gleichrangigem ohne „und“ oder „oder“ ein Komma, und steht kein Komma zu viel? Die dritte Frage ist neu.

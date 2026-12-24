@@ -3,9 +3,10 @@
 // aus Checkliste.ts). Die Quelle `zeitform` fehlt hier (sie braucht SatzbaukastenZeitformen.ts und Zeitstrahl.ts, die
 // E04 nicht hat). check, reason und die Anzeige sind unverändert. Eine „Form“ ist hier das Wort samt Zeichen dahinter.
 import { type Frage, type MangelArt, textMitMaengeln } from "./Checkliste.ts";
+import { type Vorrat } from "./SatzbaukastenZeichen.ts";
 import { type Daten, text } from "./Wortarten.ts";
 
-export interface Props extends Daten {
+export interface Props extends Daten, Vorrat {
   /** Woher der Text kommt: zeichen (E04). */
   quelle: string;
   /** Wie viele Sätze der Text hat (3 bis 5). */
@@ -15,7 +16,6 @@ export interface Props extends Daten {
   maengel: MangelArt[];
   /** Es werden nur Mängel zu Fragen bis zu diesem Kapitel gebaut. */
   bisKapitel: number;
-  redeverben?: { id: string; er: string; art: string[] }[] | undefined;
 }
 /** Ein Wort des Textes mit dem Zeichen dahinter; `satz` zählt ab 1. */
 export type Wort = { text: string; zeichen: string; satz: number; antippbar: boolean };

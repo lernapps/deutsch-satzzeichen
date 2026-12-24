@@ -137,7 +137,7 @@
   }
 - {
     id: sz.sondern.fehlt,
-    text: "Lücke {nr} (vor „{b}“): „{b}“ drückt einen Gegensatz aus. Anders als „und“ und „oder“ steht es nicht allein für eine Reihe. Prüfe: Steht Gleichrangiges nebeneinander, ohne „und“ oder „oder“?",
+    text: "Lücke {nr} (vor „{b}“): „{b}“ stellt zwei Dinge gegeneinander. Frage: Was gilt vor dem Verbindungswort bei einem Gegensatz?",
   }
 - { id: sz.sondern.anders, text: "Lücke {nr} (vor „{b}“): Dieses Zeichen passt hier nicht. Denk an den Gegensatz." }
 - {
@@ -197,16 +197,16 @@
   }
 - {
     id: sz.satzmitte.zuviel,
-    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Hier geht der Satz weiter. Probe: Jeder Satz hat genau einen Pfosten, ein gebeugtes Verb. Beginnt nach „{a}“ schon ein neuer Satz?",
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Hier geht der Satz weiter. Probe: In diesem Text hat jeder Satz genau einen Pfosten, ein gebeugtes Verb. Beginnt nach „{a}“ schon ein neuer Satz?",
   }
 - {
     id: sz.satzmitte.anders,
-    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Hier geht der Satz weiter. Probe: Jeder Satz hat genau einen Pfosten, ein gebeugtes Verb. Beginnt nach „{a}“ schon ein neuer Satz?",
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Hier geht der Satz weiter. Probe: In diesem Text hat jeder Satz genau einen Pfosten, ein gebeugtes Verb. Beginnt nach „{a}“ schon ein neuer Satz?",
   }
 # E04: Komma zwischen Sätzen (Amtliches Regelwerk §§ 70, 71, 73). Die Meldungen fragen nach den Pfosten, sie nennen das Zeichen nicht.
 - {
     id: sz.satzreihe-komma.fehlt,
-    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Zähle die Pfosten, die gebeugten Verben. Wo beginnt ein zweiter Satz, der auch allein stehen könnte? Frage: Wie viele gebeugte Verben hat der Satz, und wo beginnt ein neuer Satz?",
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Zähle die Pfosten, die gebeugten Verben. Wo beginnt ein zweiter Teilsatz mit eigenem Subjekt? Frage: Wie viele gebeugte Verben hat der Satz, und wo beginnt ein neuer Teilsatz?",
   }
 - {
     id: sz.satzreihe-komma.anders,
@@ -226,15 +226,15 @@
   }
 - {
     id: sz.teilglied.zuviel,
-    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Beide Karten gehören zu demselben Satz. Probe: Zähle die Pfosten links und rechts der Lücke. Ein neuer Satz braucht einen neuen Pfosten.",
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Beide Karten gehören zu demselben Teilsatz. Probe: Zähle die Pfosten links und rechts der Lücke. Ein neuer Teilsatz braucht einen neuen Pfosten.",
   }
 - {
     id: sz.teilglied.anders,
-    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Beide Karten gehören zu demselben Satz. Das Zeichen passt hier nicht.",
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Beide Karten gehören zu demselben Teilsatz. Das Zeichen passt hier nicht.",
   }
 - {
     id: sz.nachkonj-satz.zuviel,
-    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Die Konjunktion gehört zu dem Satz, den sie einleitet. Probe: Steht zwischen einem Einleitewort und dem Rest seines Satzes ein Zeichen?",
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Die Konjunktion gehört zu dem Teilsatz, den sie einleitet. Probe: Steht zwischen einem Einleitewort und dem Rest seines Teilsatzes ein Zeichen?",
   }
 - {
     id: sz.nachkonj-satz.anders,
@@ -275,7 +275,7 @@
 # ---------- E04: Fehlertext (Kopie aus lernapps/deutsch-zeitformen, Texte für die Quelle zeichen). Platzhalter: {satz}, {wort}, {antwort}, {anzahl}, {richtig}
 - {
     id: fehlertext.auftrag.zeichen,
-    text: "Im Text fehlt ein Zeichen, oder es steht eines zu viel. Tipp das Wort an, bei dem etwas nicht stimmt. Schreib es dann mit dem Zeichen, das dahinter stehen muss. Steht ein Zeichen zu viel, schreib das Wort ohne Zeichen.",
+    text: "An ein bis drei Stellen fehlt ein Zeichen, steht eines zu viel oder steht das falsche. Tippe das Wort an, hinter dem etwas nicht stimmt, und schreib es richtig.",
   }
 - { id: fehlertext.text, text: Text }
 - { id: fehlertext.angetippt, text: angetippt }
@@ -302,3 +302,31 @@
     text: "{anzahl} Stellen fehlen noch. Lies jeden Satz noch einmal und stell die Fragen der Checkliste.",
   }
 - { id: fehlertext.loesung, text: "Satz {satz}: statt „{wort}“ richtig „{richtig}“." }
+
+# ---------- E04: Umbau, Modus pfosten, leere Lücken ----------
+- { id: sk.auftrag.umbau, text: Der Satz wurde umgestellt. Setze die Zeichen neu. }
+- { id: sk.vorher, text: "Vorher stand da: {satz}" }
+- { id: sk.hilfe.zeichen.titel, text: So bedienst du die Karten }
+- { id: sk.auftrag.pfosten, text: Tippe alle gebeugten Verben an. }
+- {
+    id: sk.hilfe.pfosten,
+    text: "Ein gebeugtes Verb passt zu „ich“, „du“, „er“ oder „wir“. Tippe jedes an. Ein zweites Antippen nimmt die Wahl zurück.",
+  }
+- { id: sk.liste.pfosten, text: Die Karten des Satzes }
+- { id: sk.unanswered.pfosten, text: Du hast noch keine Karte angetippt. }
+- {
+    id: sp.zuviel,
+    text: "„{a}“ ist kein Pfosten. Frage: Ist das ein Verb, und ändert es sich, wenn aus „er“ ein „wir“ wird?",
+  }
+- { id: sp.fehlt, text: "Es fehlen noch Pfosten: {n}. Frage jeden Teil des Satzes, was geschieht." }
+- { id: sp.template, text: "Tippe in diesem Satz alle gebeugten Verben an: {satz}" }
+- {
+    id: sz.rede-innen.zuviel,
+    text: "Lücke {nr} (zwischen „{a}“ und „{b}“): Frage: Gehören beide Karten zur selben Rede? Dann trennt sie hier nichts.",
+  }
+- { id: sz.rede-innen.anders, text: "Lücke {nr}: Schau, ob hier die Rede beginnt oder endet." }
+- {
+    id: sz.einsubjekt.zuviel,
+    text: "Lücke {nr} (vor „{b}“): Frage: Hat der Teil nach „{b}“ ein eigenes Subjekt? Ohne eigenes Subjekt ist es kein neuer Satz.",
+  }
+- { id: sz.einsubjekt.anders, text: "Lücke {nr}: Zähle die Verben mit eigenem Subjekt." }

@@ -25,6 +25,8 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
@@ -61,7 +63,7 @@ blocks:
         explanation: "Ein Zaun ist ein Satzzeichen (Fachwort: Satzzeichen). Er steht zwischen zwei Karten oder am Satzende und trennt oder schließt ab."
       - type: definition
         term: Pfosten
-        explanation: "Der Pfosten ist das gebeugte Verb eines Satzes (Fachwort: Prädikat). Zu jedem Satz gehört ein Pfosten."
+        explanation: "Der Pfosten ist das gebeugte Verb eines Satzes (Fachwort: Prädikat). Ein einfacher Satz hat einen Pfosten."
       - type: definition
         term: Karte
         explanation: "Eine Karte ist ein Satzglied (Fachwort: Satzglied). Was beim Umstellen zusammenbleibt, ist eine Karte."
@@ -83,6 +85,8 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
@@ -94,38 +98,30 @@ blocks:
         id: frage-oder-aussage
         text: Welches Zeichen steht am Ende von „Wann fährt der Zug“?
         options:
+          - text: Ausrufezeichen
+            correct: false
+            info: Ein Ausrufezeichen steht bei Nachdruck oder bei einer Aufforderung. Dieser Satz fordert nichts.
           - text: Fragezeichen
             correct: true
             info: „Wann“ ist ein Fragewort. Der Satz will etwas wissen. Darum steht am Ende ein Fragezeichen.
           - text: Punkt
             correct: false
             info: Ein Punkt steht, wenn der Satz etwas mitteilt. Dieser Satz fragt aber.
-          - text: Ausrufezeichen
-            correct: false
-            info: Ein Ausrufezeichen steht bei Nachdruck oder bei einer Aufforderung. Dieser Satz fordert nichts.
         explanation: Fragewort vorn und Pfosten an zweiter Stelle zeigen eine Ergänzungsfrage. Eine Frage endet mit einem Fragezeichen.
-      - type: single-choice
-        id: indirekte-frage
-        text: Welches Zeichen steht am Ende von „Der Igel fragt, ob der Zug pünktlich ist“?
+      - type: multiple-choice
+        id: punkt-moeglich
+        text: Bei welchen Sätzen ist ein Punkt am Ende richtig?
         options:
-          - text: Punkt
+          - text: Wer hat den Ball
+            correct: false
+            info: „Wer“ ist ein Fragewort. Der Satz will etwas wissen.
+          - text: Bring mir bitte den Ball
             correct: true
-            info: Der ganze Satz teilt mit, was der Igel fragt. Er stellt selbst keine Frage. Darum endet er mit einem Punkt.
-          - text: Fragezeichen
+            info: Eine ruhige Aufforderung darf mit einem Punkt enden.
+          - text: Liegt der Ball im Garten
             correct: false
-            info: Das Einleitewort „ob“ steht mitten im Satz und leitet einen Nebensatz ein. Der Pfosten „fragt“ steht an zweiter Stelle. Der Satz teilt etwas mit.
-          - text: Ausrufezeichen
-            correct: false
-            info: Nachdruck oder eine Aufforderung wird hier nicht verlangt.
-        explanation: Das Zeichen richtet sich nach dem ganzen Satz. Der Satz teilt mit, was der Igel fragt, darum steht ein Punkt am Ende.
-      - type: matching
-        id: satzart-zeichen
-        text: Welches Zeichen steht am Ende dieser Sätze?
-        pairs:
-          - left: Die Eule schläft heute
-            right: Punkt
-          - left: Schläft die Eule heute
-            right: Fragezeichen
-          - left: Hör sofort auf damit
-            right: Ausrufezeichen
-        explanation: Die Satzart bestimmt das Zeichen. Eine Aussage endet mit einem Punkt, eine Frage mit einem Fragezeichen. Bei einer dringenden Aufforderung steht ein Ausrufezeichen; eine ruhige Aufforderung darf mit einem Punkt enden.
+            info: Der Pfosten „liegt“ steht vorn, dahinter folgt das Subjekt. Der Satz fragt.
+          - text: Der Ball liegt im Garten
+            correct: true
+            info: Der Satz teilt etwas mit.
+        explanation: Ein Punkt steht bei Mitteilungen und bei ruhigen Aufforderungen. Eine Frage endet mit einem Fragezeichen.

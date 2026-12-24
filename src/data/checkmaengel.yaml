@@ -1,7 +1,10 @@
 # Welche Lücken des Satzgenerators einen Mangel zu welcher Frage bilden (K-02, E04). Felder: art (Anfang der Art der
 # Lücke, siehe SatzbaukastenZeichen.ts), frage (id der Frage), wie (weg: das Zeichen fehlt; kuerzen: das letzte Zeichen
-# der Zeichenfolge fehlt; komma: ein Komma steht zu viel).
+# der Zeichenfolge fehlt; komma: ein Komma steht zu viel; falsch: eine Frage endet mit einem Punkt).
 - { art: ende, frage: satzende, wie: weg }
+- { art: ende, frage: satzende, wie: falsch }
+- { art: glied-nachpfosten, frage: aufzaehlung, wie: komma }
+- { art: einsubjekt, frage: satz, wie: komma }
 - { art: rede-anfang, frage: rede, wie: weg }
 - { art: rede-doppelpunkt, frage: rede, wie: kuerzen }
 - { art: rede-schluss-vorn, frage: rede, wie: kuerzen }

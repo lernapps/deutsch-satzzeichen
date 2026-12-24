@@ -7,6 +7,7 @@
 // baut generate aus dem Seed, weil ein YAML-Block keinen gebauten Satz übergeben kann.
 import type { Props } from "./SatzKartenKern.ts";
 import { t } from "./SatzKartenKern.ts";
+import * as pfosten from "./SatzKartenPfosten.ts";
 import * as schneiden from "./SatzKartenSchneiden.ts";
 import * as umstellen from "./SatzKartenUmstellen.ts";
 import * as zeichen from "./SatzKartenZeichen.ts";
@@ -17,6 +18,7 @@ export type Answer = number[];
 /** E04: Der Modus zeichen hat eigene Typen: je Lücke eine Zeichenfolge. Er läuft durch dieselben Funktionen (Verteilung nach `modus`). */
 export type TaskZeichen = zeichen.Aufgabe;
 export type AnswerZeichen = zeichen.Antwort;
+export type TaskPfosten = pfosten.Aufgabe;
 
 interface Modus {
   generate(seed: number, d: Props): Task;
@@ -35,6 +37,7 @@ const MODI: Record<string, Modus> = {
   umstellen: umstellen as unknown as Modus,
   schneiden: schneiden as unknown as Modus,
   zeichen: zeichen as unknown as Modus, // E04
+  pfosten: pfosten as unknown as Modus, // E04
 };
 
 function modus(name: string): Modus {
@@ -56,20 +59,20 @@ export const show = (answer: Answer, task: Task, props: Props, _lang: string) =>
 
 export const template = (props: Props, _lang: string) => modus(props.modus).template(props);
 export const params = (task: Task, _props: Props, _lang: string) => modus(task.modus).params(task);
-/** Die Fehler von `about`: erst die drei der Kernmodi, dann die von `zeichen` (E04). Jeder Modus füllt seine Stellen. */
+/** Die Fehler von `about`: erst die drei der Kernmodi, dann vier von `zeichen`, dann zwei von `pfosten` (E04). */
 export const mistakes = (task: Task, _props: Props): (Answer | undefined)[] => {
   const eigene = modus(task.modus).mistakes(task);
-  return (task.modus as string) === "zeichen"
-    ? [undefined, undefined, undefined, ...eigene]
-    : [...eigene, undefined, undefined, undefined, undefined];
+  const name = task.modus as string;
+  const stellen = (von: number, werte: (Answer | undefined)[]) => Array.from({ length: 9 }, (_, i) => werte[i - von]);
+  return stellen(name === "zeichen" ? 3 : name === "pfosten" ? 7 : 0, eigene);
 };
 
 export const about = {
-  task: "Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe) oder setzt Grenzen zwischen die Satzglieder. Danach drückt es „Prüfen“.",
+  task: "Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen oder Zeichen oder tippt die gebeugten Verben an. Danach drückt es „Prüfen“.",
   answer:
-    "Die neue Reihenfolge der Wörter oder Karten (umstellen), die gesetzten Grenzen (schneiden) oder je Lücke ein Zeichen oder keins (zeichen).",
+    "Die neue Reihenfolge der Wörter oder Karten (umstellen), die gesetzten Grenzen (schneiden) oder je Lücke ein Zeichen oder keins (zeichen) oder die angetippten Karten (pfosten).",
   correct:
-    "Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz und mit allen seinen Wörtern; die übrigen Karten sind nicht zerrissen. Schneiden: Die Grenzen sind genau die Grenzen der Satzglieder. Zeichen: In jeder Lücke steht das Zeichen, das der Satzbau verlangt, oder keins; wo ein Zeichen freiwillig ist, gelten beide Antworten.",
+    "Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz und mit allen seinen Wörtern; die übrigen Karten sind nicht zerrissen. Schneiden: Die Grenzen sind genau die Grenzen der Satzglieder. Zeichen: In jeder Lücke steht das Zeichen, das der Satzbau verlangt, oder keins; wo ein Zeichen freiwillig ist, gelten beide Antworten. Pfosten: genau die gebeugten Verben sind angetippt.",
   mistakes: [
     "Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).",
     "Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.",
@@ -78,5 +81,7 @@ export const about = {
     "Zeichen: Ein Komma zwischen gleichrangigen Gliedern ohne „und“ vergessen.",
     "Zeichen: Ein Komma zwischen Subjekt, Verb und Objekt gesetzt, weil man beim Sprechen Luft holt.",
     "Zeichen: Das Zeichen am Satzende vergessen.",
+    "Pfosten: ein gebeugtes Verb übersehen.",
+    "Pfosten: ein Wort angetippt, das kein gebeugtes Verb ist.",
   ],
 };

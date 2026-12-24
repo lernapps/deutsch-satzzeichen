@@ -542,21 +542,27 @@
     - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.8, begleiter: [bestimmt, unbestimmt] }
 
 # ---------- E04 (lernapps/deutsch-satzzeichen): Baupläne für Satzzeichen ----------
-# `extra.zeichen` steht für SatzbaukastenZeichen.ts: art (reihe, sondern), anzahl (von, bis), stil (plural, ein,
+# `extra.zeichen` steht für SatzbaukastenZeichen.ts: art (reihe, sondern, paare), anzahl (von, bis), stil (plural, ein,
 # bestimmt, adj, adj-plural), konj (und, oder, keine). Das Objekt wird dort durch die gleichrangigen Glieder ersetzt.
 - id: reihe-wort
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.08
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
-  extra: { zeichen: { art: reihe, anzahl: [2, 5], stil: [plural], konj: [und, oder, keine] } }
+  extra:
+    {
+      zeichen:
+        { art: reihe, anzahl: [2, 5], stil: [plural], konj: [und, oder, keine], orte: [objekt, objekt, subjekt] },
+    }
 - id: reihe-gruppe
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.08
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
@@ -566,19 +572,21 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.08
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
-  extra: { zeichen: { art: sondern, stil: [ein, plural] } }
+  extra: { zeichen: { art: sondern, stil: [ein, plural], formen: [sondern, sondern, aber, doch, jedoch] } }
 # Wörtliche Rede: Die Rede ist ein Satz mit Subjekt, Verb und Objekt (mindestens drei Karten, damit sie in der Mitte
 # geteilt werden kann). `extra.zeichen.stellung`: Stellung des Begleitsatzes.
 - id: rede-vorn
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.08
   glieder:
-    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: subjekt, form: [nominalgruppe, pronomen], person: [1, 2], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
   extra: { zeichen: { art: rede, stellung: [vorn] } }
@@ -586,8 +594,9 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.08
   glieder:
-    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: subjekt, form: [nominalgruppe, pronomen], person: [1, 2], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
   extra: { zeichen: { art: rede, stellung: [hinten] } }
@@ -595,8 +604,9 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.08
   glieder:
-    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: subjekt, form: [nominalgruppe, pronomen], person: [1, 2], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
   extra: { zeichen: { art: rede, stellung: [mitte] } }
@@ -604,8 +614,9 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.08
   glieder:
-    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: subjekt, form: [nominalgruppe, pronomen], person: [1, 2], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
     - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
   extra: { zeichen: { art: rede, stellung: [vorn, hinten, mitte] } }
@@ -614,6 +625,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.08
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
@@ -623,6 +635,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.08
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
@@ -633,6 +646,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.08
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
@@ -644,6 +658,7 @@
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
+  absurd: 0.08
   glieder:
     - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
     - { rolle: praedikat, form: [verb] }
@@ -657,62 +672,73 @@
           satzart: [aussage, entscheidungsfrage, ergaenzungsfrage, aufforderung],
         },
     }
-# Satzreihe und Satzgefüge (E04): zwei Teilsätze; `extra.zeichen.stellung`: Stellung des Nebensatzes.
+- id: rede-umbau
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.08
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra:
+    {
+      zeichen:
+        {
+          art: rede,
+          umbau: true,
+          stellung: [vorn, hinten, mitte],
+          satzart: [aussage, entscheidungsfrage, ergaenzungsfrage, aufforderung],
+        },
+    }
+# Satzreihe und Satzgefüge (E04): Sätze aus src/data/satzpaare.yaml. `formen`: Verbindung der Teile; `stellung`: Stellung des
+# Nebensatzes; `umbau`: der Satz stand vorher an anderer Stelle.
 - id: zs-satzreihe
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  verbunden: { art: nebenordnend, teile: [einfach, einfach] }
   glieder: []
-  extra: { zeichen: { art: teilsaetze } }
+  extra: { zeichen: { art: paare, formen: [ohne, ohne, und, und, aber, denn, einsubjekt] } }
+- id: zs-satzreihe-kurz
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra: { zeichen: { art: paare, formen: [ohne, und, aber, denn] } }
 - id: zs-gefuege-hinten
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz], teile: [einfach, einfach] }
   glieder: []
-  extra: { zeichen: { art: teilsaetze, stellung: [hinten] } }
+  extra: { zeichen: { art: paare, formen: [weil, wenn, obwohl], stellung: [hinten] } }
 - id: zs-gefuege-vorn
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz], teile: [einfach, einfach] }
   glieder: []
-  extra: { zeichen: { art: teilsaetze, stellung: [vorn] } }
+  extra: { zeichen: { art: paare, formen: [weil, wenn, obwohl], stellung: [vorn] } }
 - id: zs-gefuege-mitte
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz], teile: [einfach-adverb, einfach] }
   glieder: []
-  extra: { zeichen: { art: teilsaetze, stellung: [mitte] } }
+  extra: { zeichen: { art: paare, formen: [weil, wenn, obwohl], stellung: [mitte] } }
 - id: zs-gefuege
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz], teile: [einfach-adverb, einfach] }
   glieder: []
-  extra: { zeichen: { art: teilsaetze, stellung: [vorn, hinten, mitte] } }
+  extra: { zeichen: { art: paare, formen: [weil, wenn, obwohl], stellung: [vorn, hinten, mitte] } }
 - id: zs-dass
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  verbunden: { art: unterordnend, bedeutung: [inhalt], teile: [meinen, einfach] }
   glieder: []
-  extra: { zeichen: { art: teilsaetze, stellung: [vorn, hinten] } }
-- id: zs-alle
+  extra:
+    { zeichen: { art: paare, formen: [dass, dass, ob], stellung: [vorn, hinten], verben: [glaubt, hofft, sagt, weiß] } }
+- id: zs-umbau
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
-  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz, zeit], teile: [einfach-adverb, einfach] }
   glieder: []
-  extra: { zeichen: { art: teilsaetze, stellung: [vorn, hinten, mitte] } }
-# Hauptsatz mit Adverb hinter dem Pfosten, damit ein Nebensatz in der Mitte natürlich klingt („Der Igel schläft, weil die Eule wacht, tief.“).
-- id: einfach-adverb
-  satzart: aussage
-  verbstellung: zweit
-  zeitform: praesens
-  glieder:
-    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
-    - { rolle: praedikat, form: [verb] }
-    - { rolle: adverbiale, form: [adverb], adverbart: [ort] }
+  extra: { zeichen: { art: paare, formen: [weil, wenn, obwohl], stellung: [vorn, hinten, mitte], umbau: true } }

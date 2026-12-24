@@ -27,6 +27,8 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
@@ -36,7 +38,7 @@ blocks:
                   {
                     "satzende": { "urteil": "nicht-erfuellt", "stelle": 1 },
                     "rede": { "urteil": "erfuellt" },
-                    "aufzaehlung": { "urteil": "nicht-erfuellt", "stelle": 3 },
+                    "aufzaehlung": { "urteil": "nicht-erfuellt", "stelle": 2 },
                   },
                 seed: 1,
               }
@@ -46,7 +48,7 @@ blocks:
                   {
                     "satzende": { "urteil": "erfuellt" },
                     "rede": { "urteil": "erfuellt" },
-                    "aufzaehlung": { "urteil": "nicht-erfuellt", "stelle": 3 },
+                    "aufzaehlung": { "urteil": "nicht-erfuellt", "stelle": 2 },
                   },
                 seed: 1,
               }
@@ -59,7 +61,7 @@ blocks:
           Stelle die Fragen nacheinander. Lies den ganzen Text bei jeder Frage noch einmal und achte nur auf diese
           eine Frage. So übersiehst du weniger.
 
-          Bei Frage 3 hilft dir die „und“-Probe: Setze „und“ zwischen zwei Karten. Passt es, und kein „und“ steht dort,
+          Bei Frage 3 hilft dir die „und“-Probe: Setze „und“ zwischen zwei Teile. Passt es, und kein „und“ steht dort,
           muss ein Komma stehen. Steht ein Komma vor „und“ oder „oder“ zwischen Wörtern oder Wortgruppen, ist es überflüssig. Zwischen zwei Hauptsätzen darf es stehen, dazu kommst du im nächsten Kapitel.
   - type: section
     id: uebung
@@ -82,43 +84,82 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
           accepted:
             - {
                 answer:
-                  [{ "wort": 6, "text": "Bilder." }, { "wort": 17, "text": "Hunde," }, { "wort": 27, "text": "Park," }],
+                  [
+                    { "wort": 5, "text": "spannend." },
+                    { "wort": 9, "text": "Pferd," },
+                    { "wort": 31, "text": "Woche," },
+                  ],
                 seed: 1,
               }
           rejected:
             - {
                 answer:
-                  [{ "wort": 6, "text": "Bilder" }, { "wort": 17, "text": "Hunde" }, { "wort": 27, "text": "Park" }],
+                  [{ "wort": 5, "text": "spannend" }, { "wort": 9, "text": "Pferd" }, { "wort": 31, "text": "Woche" }],
                 seed: 1,
               }
       - type: multiple-choice
         id: komma-zu-viel-oder-fehlt
         text: Welche Sätze erfüllen Frage 3 der Checkliste nicht?
         options:
+          - text: Der Esel trägt Äpfel, Birnen, und Nüsse.
+            correct: true
+            info: Vor „und“ steht ein Komma zu viel. „und“ verbindet schon.
           - text: Der Esel trägt Äpfel Birnen und Nüsse.
             correct: true
             info: Zwischen „Äpfel“ und „Birnen“ fehlt ein Komma. Dort passt „und“, aber keins steht da.
           - text: Der Esel trägt Äpfel, Birnen und Nüsse.
             correct: false
             info: Dieser Satz ist richtig. Das Komma trennt „Äpfel“ und „Birnen“, vor „und“ steht keins.
-          - text: Der Esel trägt Äpfel, Birnen, und Nüsse.
-            correct: true
-            info: Vor „und“ steht ein Komma zu viel. „und“ verbindet schon.
         explanation: Frage 3 ist verletzt, wenn zwischen Gleichrangigem ohne „und“ das Komma fehlt oder wenn vor „und“ und „oder“ eines steht.
       - type: matching
         id: satz-frage
-        text: Welche Frage der Checkliste verletzt dieser Satz?
+        text: Welche Frage der Checkliste ist bei diesem Satz nicht erfüllt?
         pairs:
-          - left: Der Esel trägt Äpfel Birnen und Nüsse.
-            right: Frage 3, Gleichrangiges ohne Komma
-          - left: Kommst du morgen.
-            right: Frage 1, falsches Zeichen am Satzende
-          - left: „Ich komme morgen.“, sagt der Igel.
-            right: Frage 2, Punkt der Rede vor dem Begleitsatz
-        explanation: Jede Frage der Checkliste fängt eine Art von Fehlern. Frage 1 prüft das Satzende, Frage 2 die Rede, Frage 3 die Aufzählung.
+          - left: Der Esel trägt Äpfel, Birnen, und Nüsse.
+            right: Frage 3
+          - left: Wann kommt der Esel.
+            right: Frage 1
+          - left: Der Esel ruft „Ich komme morgen.“
+            right: Frage 2
+          - left: Der Esel trägt Äpfel und Birnen.
+            right: keine
+        explanation: Frage 1 prüft das Satzende, Frage 2 die Rede, Frage 3 die Aufzählung. Ein fehlerfreier Satz verletzt keine.
+  - type: section
+    id: schreiben
+    title: Jetzt schreibst du
+    blocks:
+      - type: text
+        text: |
+          Zum Schluss des Kapitels schreibst du selbst eine Aufzählung und prüfst mit Frage 3.
+      - type: open-task
+        id: aufzaehlung-eigener-zettel
+        task: |
+          Du packst für einen Ausflug. Schreib in einem Satz mindestens vier Dinge auf, die du mitnimmst, darunter eine Wortgruppe.
+          Schreib dann einen zweiten Satz mit „aber“ oder „sondern“.
+        points:
+          - {
+              text: "Zwischen gleichrangigen Wörtern und Wortgruppen ohne „und“ steht ein Komma.",
+              source: /aufzaehlung/gleichrangig/#regel,
+            }
+          - {
+              text: "Vor „und“ oder „oder“ steht in der Aufzählung kein Komma.",
+              source: /aufzaehlung/gleichrangig/#regel,
+            }
+          - {
+              text: "Vor dem Gegensatz mit „aber“ oder „sondern“ steht ein Komma.",
+              source: /aufzaehlung/wortgruppen-und-oder/#regel,
+            }
+          - { text: "Zwischen dem Pfosten und der Aufzählung steht kein Komma.", kind: form }
+        solution: |
+          So kann es aussehen:
+
+          - Ich packe eine Flasche Wasser, zwei Äpfel, ein Brot und meine Mütze ein.
+          - Ich nehme keinen Ball, sondern ein Seil mit.

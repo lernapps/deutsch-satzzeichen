@@ -9,8 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Manchmal unterbricht der Begleitsatz die Rede. Dann liegen drei Karten nebeneinander: der erste Teil der Rede,
-          der Begleitsatz und der Rest der Rede. Setze die Zeichen in die Lücken. Du brauchst Anführungszeichen, Kommas
+          Manchmal unterbricht der Begleitsatz die Rede. Dann liegt seine Karte zwischen den Karten der Rede. Setze die Zeichen in die Lücken. Du brauchst Anführungszeichen, Kommas
           und einen Punkt. Eine Lücke kann mehrere Zeichen brauchen. Wähle sie nacheinander.
       - type: vue-component
         id: rede-mitte-einstieg
@@ -26,13 +25,15 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["„", "“,", ",„", ".“"], seed: 1 }
+            - { answer: ["„", "", "“,", ",„", ".“"], seed: 1 }
           rejected:
-            - { answer: ["", "“,", ",„", ".“"], seed: 1 }
+            - { answer: ["", "", "“,", ",„", ".“"], seed: 1 }
   - type: section
     id: regel
     title: Der Begleitsatz ist eingeschoben
@@ -59,18 +60,18 @@ blocks:
         id: mitte-richtig
         text: Welcher Satz ist richtig geschrieben?
         options:
-          - text: „Ich werde“, sagt der Igel, „bald kommen.“
-            correct: true
-            info: Vor und hinter dem Begleitsatz steht ein Komma. Der zweite Redeteil beginnt klein.
-          - text: „Ich werde“, sagt der Igel „bald kommen.“
-            correct: false
-            info: Hinter dem Begleitsatz fehlt das zweite Komma. Der Begleitsatz ist eingeschoben, also steht er zwischen zwei Kommas.
           - text: „Ich werde“, sagt der Igel, „Bald kommen.“
             correct: false
             info: Der zweite Teil setzt den Satz fort. Das erste Wort beginnt darum klein, wenn es kein Nomen ist.
           - text: „Ich werde, sagt der Igel, bald kommen.“
             correct: false
             info: Der Begleitsatz gehört nicht zur Rede. Die Rede muss davor geschlossen werden und danach neu beginnen.
+          - text: „Ich werde“, sagt der Igel, „bald kommen.“
+            correct: true
+            info: Vor und hinter dem Begleitsatz steht ein Komma. Der zweite Redeteil beginnt klein.
+          - text: „Ich werde“, sagt der Igel „bald kommen.“
+            correct: false
+            info: Hinter dem Begleitsatz fehlt das zweite Komma. Der Begleitsatz ist eingeschoben, also steht er zwischen zwei Kommas.
         explanation: Der eingeschobene Begleitsatz steht zwischen zwei Kommas, und die Rede wird davor geschlossen und danach geöffnet.
       - type: single-choice
         id: mitte-anfang
@@ -97,10 +98,12 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [":„", ".“"], seed: 1 }
+            - { answer: ["", ":„", "", "", ".“"], seed: 1 }
           rejected:
-            - { answer: ["", ".“"], seed: 1 }
+            - { answer: ["", "", "", "", ".“"], seed: 1 }

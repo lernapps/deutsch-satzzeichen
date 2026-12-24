@@ -3,7 +3,7 @@
 - id: satzende
   nr: 1
   kapitel: 1
-  text: Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was der Satz will?
+  text: Steht am Ende jedes Satzes das Zeichen, das zu dem passt, was der Satz will?
   hinweis: Eine Frage endet mit einem Fragezeichen, eine Aussage mit einem Punkt, eine Aufforderung mit einem Ausrufezeichen oder Punkt.
 - id: rede
   nr: 2
@@ -13,10 +13,10 @@
 - id: aufzaehlung
   nr: 3
   kapitel: 3
-  text: Steht Gleichrangiges nebeneinander (Wörter oder Wortgruppen)? Dann trennt ein Komma es, außer „und“ oder „oder“ verbindet es schon.
+  text: Steht zwischen Gleichrangigem ohne „und“ oder „oder“ ein Komma, und steht kein Komma zu viel?
   hinweis: Mit der „und“-Probe findest du Gleichrangiges. Zwischen Wörtern und Wortgruppen steht vor „und“ und „oder“ kein Komma. Zwischen zwei Hauptsätzen darf eines stehen.
 - id: satz
   nr: 4
   kapitel: 4
-  text: Wie viele gebeugte Verben mit eigenem Subjekt hat der Satz, und trennt ein Komma die Sätze?
-  hinweis: Hat ein Teil ein eigenes Subjekt und einen eigenen Pfosten, ist er ein eigener Satz. Zwischen Hauptsätzen ohne „und“ oder „oder“ und um jeden Nebensatz steht ein Komma.
+  text: Steht zwischen den Teilsätzen ein Komma, wo eines hingehört?
+  hinweis: Ein Teil mit eigenem Subjekt und eigenem Pfosten ist ein Teilsatz. Um jeden Nebensatz und zwischen Hauptsätzen steht ein Komma, nur vor „und“ und „oder“ zwischen Hauptsätzen ist es freiwillig.

@@ -25,6 +25,8 @@ blocks:
           praepositionen: { data: praepositionen }
           konjunktionen: { data: konjunktionen }
           bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
           redeverben: { data: redeverben }
           texte: { data: meldungen }
         examples:
@@ -38,9 +40,13 @@ blocks:
     blocks:
       - type: text
         text: |
-          Jeder Satz hat genau einen **Pfosten**, ein gebeugtes Verb. Wenn nach einer Karte ein neuer Pfosten kommt und ein
-          neuer Satz mit einem Großbuchstaben beginnt, ist davor ein Satz zu Ende. Die Probe ist die Umstellprobe: Was beim
-          Umstellen zusammenbleibt, gehört zu einem Satz.
+          In den Texten dieser Seite hat jeder Satz genau einen **Pfosten**, ein gebeugtes Verb. Kommt ein zweiter Pfosten,
+          hat dazwischen ein neuer Satz begonnen. Wo genau, zeigt die **Umstellprobe**: Stell die Wörter rund um einen
+          Pfosten um. Was mitwandern kann, gehört zu seinem Satz.
+
+          Beispiel: „Am Abend liest die Oma ein Buch der Hund schläft“. Umgestellt: „Die Oma liest am Abend ein Buch.“ Die
+          Wörter „der Hund“ haben darin keinen Platz. Sie gehören zum nächsten Satz: „Der Hund schläft.“ Der typische Fehler
+          ist, erst hinter „der Hund“ zu trennen, obwohl „der Hund“ schon zum Pfosten „schläft“ gehört.
 
           Das Zeichen richtet sich nach der Satzart des Satzes davor. Manchmal ist die Entscheidung nicht leicht:
       - type: table
@@ -67,6 +73,20 @@ blocks:
     title: Übung
     blocks:
       - type: single-choice
+        id: umstellprobe
+        text: Wo endet in „Am Morgen lacht die Nachbarin der Frosch quakt“ der erste Satz?
+        options:
+          - text: nach „lacht“
+            correct: false
+            info: Zu „lacht“ fehlt dann, wer lacht. „die Nachbarin“ lässt sich vor „lacht“ stellen und gehört dazu.
+          - text: nach „die Nachbarin“
+            correct: true
+            info: „Die Nachbarin lacht am Morgen.“ geht beim Umstellen auf. „der Frosch“ gehört zum Pfosten „quakt“.
+          - text: nach „der Frosch“
+            correct: false
+            info: Mit „der Frosch“ hätte der erste Satz zwei, die etwas tun. Das Verb „lacht“ passt nur zu einem.
+        explanation: Die Umstellprobe zeigt, welche Wörter zu einem Pfosten gehören. Dahinter endet der Satz.
+      - type: single-choice
         id: grenzfall-aufforderung
         text: „Bring bitte den Ball mit“ ist eine ruhige Aufforderung. Welche Zeichen am Ende sind richtig?
         options:
@@ -82,20 +102,55 @@ blocks:
         explanation: Bei einer Aufforderung entscheidet der Nachdruck, ob ein Ausrufezeichen oder ein Punkt steht.
       - type: single-choice
         id: grenzfall-frage
-        text: Welches Zeichen steht hinter „Kommst du morgen“?
+        text: Jemand stöhnt „Wer steht schon gern früh auf“ und erwartet keine Antwort. Welches Zeichen steht am Ende?
         options:
           - text: Fragezeichen
             correct: true
-            info: "Die Form ist eine Frage: ein Fragewort vorn, der Pfosten an zweiter Stelle. Auch wenn niemand antwortet, steht ein Fragezeichen."
+            info: Die Form ist eine Frage, mit dem Fragewort „wer“ am Anfang. Auch ohne Antwort steht ein Fragezeichen.
           - text: Punkt
             correct: false
-            info: Ein Punkt steht bei einer Mitteilung. Hier steht der Pfosten vorn, der Satz will etwas wissen.
-        explanation: Das Zeichen folgt der Form des Satzes. Ein Pfosten vorn macht ihn zur Frage.
-      - type: true-false
-        id: zwei-pfosten
-        text: Wenn ein Text nach einem gebeugten Verb ein neues gebeugtes Verb und einen neuen großen Anfangsbuchstaben hat, beginnt dort ein neuer Satz.
-        answer: true
-        explanation: Jeder Satz hat genau einen Pfosten. Ein neuer Pfosten mit einem neuen Satzanfang zeigt, dass davor ein Satz zu Ende ist.
+            info: Der Satz klingt wie eine Meinung, hat aber die Form einer Frage mit dem Fragewort „wer“.
+          - text: Ausrufezeichen oder Punkt
+            correct: false
+            info: Diese Zeichen passen zu Aufforderungen. Der Satz fordert niemanden auf.
+        explanation: Die Form des Satzes entscheidet, auch wenn niemand eine Antwort erwartet.
+      - type: single-choice
+        id: indirekte-frage
+        text: Welches Zeichen steht am Ende von „Die Oma will wissen, wann der Bus kommt“?
+        options:
+          - text: Punkt
+            correct: true
+            info: Der ganze Satz teilt mit, was die Oma wissen will. Er stellt selbst keine Frage.
+          - text: Ausrufezeichen
+            correct: false
+            info: Der Satz fordert nichts und hat keinen besonderen Nachdruck.
+          - text: Fragezeichen
+            correct: false
+            info: Die Frage steckt nur im Teil hinter dem Komma. Der ganze Satz beginnt mit „Die Oma will wissen“ und teilt das mit.
+        explanation: Das Zeichen richtet sich nach dem ganzen Satz, nicht nach dem Wort „wann“.
+      - type: vue-component
+        id: text-trennen-zwei
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [".", "?", "!"]
+          plaene: [satzende-text]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          bauplaene: { data: bauplaene }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
+          redeverben: { data: redeverben }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["", "!", "", "", "."], seed: 1 }
+          rejected:
+            - { answer: [",", "!", "", "", "."], seed: 1 }
   - type: section
     id: rueckblick
     title: Deine Checkliste wächst
@@ -112,4 +167,30 @@ blocks:
           fragen: { data: checkfragen }
           texte: { data: meldungen }
         nojs: |
-          Die Satzzeichen-Checkliste hat eine Frage. 1. Wo endet jeder Satz, und steht dort das Zeichen, das zu dem passt, was der Satz will? Sie ist neu.
+          Die Satzzeichen-Checkliste hat eine Frage. 1. Steht am Ende jedes Satzes das Zeichen, das zu dem passt, was der Satz will? Sie ist neu.
+  - type: section
+    id: schreiben
+    title: Jetzt schreibst du
+    blocks:
+      - type: text
+        text: |
+          Zum Schluss des Kapitels schreibst du selbst und prüfst mit Frage 1.
+      - type: open-task
+        id: satzende-eigene-saetze
+        task: |
+          Schreib drei eigene Sätze über deinen Nachmittag: eine Frage, eine ruhige Aufforderung mit Punkt und eine Aussage.
+          Prüfe danach jeden Satz mit Frage 1 deiner Checkliste.
+        points:
+          - { text: "Die Frage endet mit einem Fragezeichen.", source: /satzende/zeichen-am-ende/#regel }
+          - {
+              text: "Die ruhige Aufforderung endet mit einem Punkt und verlangt etwas.",
+              source: /satzende/zeichen-am-ende/#regel,
+            }
+          - { text: "Die Aussage teilt etwas mit und endet mit einem Punkt.", source: /satzende/zeichen-am-ende/#regel }
+          - { text: "Jeder Satz beginnt mit einem großen Buchstaben.", kind: form }
+        solution: |
+          So kann es aussehen:
+
+          - Kommst du heute mit in den Park?
+          - Bring bitte den Ball mit.
+          - Am Nachmittag scheint die Sonne.
