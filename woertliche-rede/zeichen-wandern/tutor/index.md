@@ -94,6 +94,8 @@ Zum Schluss des Kapitels lässt du selbst jemanden sprechen und prüfst mit Frag
 
 - Aufgabe `rede-eigene-saetze` (unten)
 
+Im nächsten Kapitel lernst du, wann bei einer Aufzählung ein Komma steht.
+
 ### Aufgabe rede-arten-einstieg
 
 - Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen oder Zeichen oder tippt die gebeugten Verben an. Danach drückt es „Prüfen“.

@@ -83,7 +83,7 @@ Bild: Der Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ als Karten: Der I
 
 ### Übung
 
-Auch ganze Wortgruppen können gleichrangig sein, zum Beispiel „ein leises Klavier“. Eine Wortgruppe ist eine Karte.
+Auch ganze Wortgruppen können gleichrangig sein. Eine Wortgruppe ist eine Karte, zum Beispiel „ein leises Klavier“.
 Die „und“-Probe gilt für die ganze Karte.
 
 - Aufgabe `aufzaehlung-gruppen` (unten)
@@ -91,6 +91,8 @@ Die „und“-Probe gilt für die ganze Karte.
 - Aufgabe `probe-und` (unten)
 
 - Aufgabe `komma-zu-viel` (unten)
+
+Auf der nächsten Seite trennst du auch ganze Wortgruppen.
 
 ### Aufgabe aufzaehlung-woerter
 
@@ -294,5 +296,5 @@ Nr. | Satz | Lösung | F4 | F5 | F6 | F7
   - ✗ Die Eule sucht einen Ball, eine Mütze und einen Hut. – Dieser Satz ist richtig. Das Komma trennt „einen Ball“ und „eine Mütze“. Vor „und“ steht keins.
   - ✓ Die Eule sucht einen Ball, eine Mütze, und einen Hut. – Vor „und“ steht kein Komma. „und“ verbindet „eine Mütze“ und „einen Hut“ schon.
 - Lösung: Die Eule sucht, einen Ball, eine Mütze und einen Hut.; Die Eule sucht einen Ball, eine Mütze, und einen Hut.
-- Erklärung: Zwischen gleichrangigen Karten steht ein Komma, wenn keine Konjunktion verbindet. Zwischen Verb und Objekt und vor „und“ steht keins.
+- Erklärung: Zwischen gleichrangigen Karten steht ein Komma, wenn keine Konjunktion verbindet. Zwischen Verb und Objekt steht keins. Vor „und“ steht keins.
 - Link: [../?via=tutor#komma-zu-viel](../?via=tutor#komma-zu-viel)

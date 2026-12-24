@@ -61,7 +61,8 @@ Der Begleitsatz steht hier **zwischen** zwei Teilen der Rede. Er ist ein eingesc
 ihm ein Komma und hinter ihm ein Komma. Die Rede wird geschlossen und beginnt danach neu.
 
 Der zweite Teil der Rede setzt den Satz fort. Darum beginnt er mit einem **kleinen Buchstaben**, außer das erste
-Wort ist ein Nomen. Der Punkt steht erst am Ende der ganzen Rede, vor dem letzten Anführungszeichen.
+Wort ist ein Nomen. Ein Nomen nennt eine Person, ein Tier oder eine Sache, zum Beispiel „Igel“ oder „Baum“.
+Der Punkt steht erst am Ende der ganzen Rede, vor dem letzten Anführungszeichen.
 
 Zeichen bei wörtlicher Rede, wenn der Begleitsatz in der Mitte steht:
 - Stelle | Beispiel | Zeichen
@@ -173,7 +174,7 @@ Nr. | Satz | Lösung
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Ich werde“, sagt der Igel, „Bald kommen.“ – Der zweite Teil setzt den Satz fort. Das erste Wort beginnt darum klein, wenn es kein Nomen ist.
-  - ✗ „Ich werde, sagt der Igel, bald kommen.“ – Der Begleitsatz gehört nicht zur Rede. Die Rede muss davor geschlossen werden und danach neu beginnen.
+  - ✗ „Ich werde, sagt der Igel, bald kommen.“ – Der Begleitsatz gehört nicht zur Rede. Schließe die Rede vor ihm und öffne sie danach neu.
   - ✓ „Ich werde“, sagt der Igel, „bald kommen.“ – Vor und hinter dem Begleitsatz steht ein Komma. Der zweite Redeteil beginnt klein.
   - ✗ „Ich werde“, sagt der Igel „bald kommen.“ – Hinter dem Begleitsatz fehlt das zweite Komma. Der Begleitsatz ist eingeschoben, also steht er zwischen zwei Kommas.
 - Lösung: „Ich werde“, sagt der Igel, „bald kommen.“

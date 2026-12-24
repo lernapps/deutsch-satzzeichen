@@ -208,7 +208,7 @@ Nr. | Text | Lösung | F1 | F2 | F3
   - ✓ Der Esel trägt Äpfel Birnen und Nüsse. – Zwischen „Äpfel“ und „Birnen“ fehlt ein Komma. Dort passt „und“, aber keins steht da.
   - ✗ Der Esel trägt Äpfel, Birnen und Nüsse. – Dieser Satz ist richtig. Das Komma trennt „Äpfel“ und „Birnen“, vor „und“ steht keins.
 - Lösung: Der Esel trägt Äpfel, Birnen, und Nüsse.; Der Esel trägt Äpfel Birnen und Nüsse.
-- Erklärung: Frage 3 ist verletzt, wenn zwischen Gleichrangigem ohne „und“ das Komma fehlt oder wenn vor „und“ und „oder“ eines steht.
+- Erklärung: Frage 3 ist verletzt, wenn zwischen Gleichrangigem ohne „und“ das Komma fehlt oder wenn ein Komma vor „und“ oder „oder“ steht.
 - Link: [../?via=tutor#komma-zu-viel-oder-fehlt](../?via=tutor#komma-zu-viel-oder-fehlt)
 
 ### Aufgabe satz-frage

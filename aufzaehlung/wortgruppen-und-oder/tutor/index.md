@@ -46,7 +46,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Wortgruppen, „oder“ und Gegensatz“
 
-Auch Wortgruppen werden getrennt. Vor „aber“ und „sondern“ steht ein Komma, vor „und“ und „oder“ nicht.
+Auch Wortgruppen trennst du. Vor „aber“ und „sondern“ steht ein Komma, vor „und“ und „oder“ nicht.
 
 ### Probier es aus
 
@@ -184,7 +184,7 @@ Nr. | Satz | Lösung | F4 | F5 | F6 | F7
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Der Hase kauft nicht Brot sondern Milch. – Vor „sondern“ fehlt das Komma. „sondern“ stellt zwei Dinge gegeneinander, anders als „und“.
-  - ✗ Der Hase kauft nicht, Brot sondern Milch. – Das Komma steht an der falschen Stelle. Es trennt Gegensätze, nicht Verb und Objekt.
+  - ✗ Der Hase kauft nicht, Brot sondern Milch. – Das Komma steht an der falschen Stelle. Es gehört vor „sondern“.
   - ✓ Der Hase kauft nicht Brot, sondern Milch. – Vor „sondern“ steht ein Komma. „sondern“ drückt einen Gegensatz aus.
 - Lösung: Der Hase kauft nicht Brot, sondern Milch.
 - Erklärung: Verbinden „aber“, „doch“, „jedoch“ oder „sondern“ zwei Teile als Gegensatz, steht davor ein Komma.
@@ -200,7 +200,7 @@ Nr. | Satz | Lösung | F4 | F5 | F6 | F7
   - ✗ Die Eule sucht einen Ball, eine Mütze, oder einen Hut. – Vor „oder“ steht kein Komma. „oder“ verbindet schon.
   - ✗ Die Eule sucht einen Ball eine Mütze oder einen Hut. – Zwischen „einen Ball“ und „eine Mütze“ fehlt ein Komma. Dort passt „und“, und kein „und“ steht da.
 - Lösung: Die Eule sucht einen Ball, aber keinen Hut.; Die Eule sucht einen Ball, eine Mütze oder einen Hut.
-- Erklärung: Ein Komma steht zwischen gleichrangigen Gruppen ohne „und“ oder „oder“ und vor einem Gegensatz mit „aber“ oder „sondern“.
+- Erklärung: Ein Komma steht zwischen gleichrangigen Gruppen, wenn kein „und“ oder „oder“ verbindet. Vor einem Gegensatz mit „aber“ oder „sondern“ steht immer eins.
 - Link: [../?via=tutor#oder-wortgruppen](../?via=tutor#oder-wortgruppen)
 
 ### Aufgabe gegensatz-uebung
