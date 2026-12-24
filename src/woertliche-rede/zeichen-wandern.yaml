@@ -186,3 +186,6 @@ blocks:
           - Das Kind fragt: „Wo ist der Bahnhof?“
           - „Wo ist der Bahnhof?“, fragt das Kind.
           - „Wo ist“, fragt das Kind, „der Bahnhof?“
+      - type: text
+        text: |
+          Im nächsten Kapitel lernst du, wann bei einer Aufzählung ein Komma steht.
