@@ -101,7 +101,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A22: Aufgabe fehler-aufzaehlung der Seite „Einen Text mit der Checkliste prüfen“
 - A23: Aufgabe checkliste-pruefen der Seite „Einen Text mit der Checkliste prüfen“
 - A24: Aufgabe pfosten-zaehlen-eins der Seite „Wie viele Pfosten hat der Satz?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A25: Aufgabe pfosten-zaehlen-zwei der Seite „Wie viele Pfosten hat der Satz?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A25: Aufgabe pfosten-finden der Seite „Wie viele Pfosten hat der Satz?“
 - A26: Aufgabe pfosten-und der Seite „Wie viele Pfosten hat der Satz?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A27: Aufgabe satzreihe-uebung der Seite „Zwei Hauptsätze“
 - A28: Aufgabe satzreihe-uebung der Seite „Zwei Hauptsätze“

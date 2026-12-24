@@ -72,7 +72,7 @@ ist auch richtig, wenn die Aufforderung ruhig gemeint ist: „Komm bitte morgen.
 
 - **Zaun**: Ein Zaun ist ein Satzzeichen (Fachwort: Satzzeichen). Er steht zwischen zwei Karten oder am Satzende und trennt oder schließt ab.
 
-- **Pfosten**: Der Pfosten ist das gebeugte Verb eines Satzes (Fachwort: Prädikat). Zu jedem Satz gehört ein Pfosten.
+- **Pfosten**: Der Pfosten ist das gebeugte Verb eines Satzes (Fachwort: Prädikat). Ein einfacher Satz hat einen Pfosten.
 
 - **Karte**: Eine Karte ist ein Satzglied (Fachwort: Satzglied). Was beim Umstellen zusammenbleibt, ist eine Karte.
 
@@ -82,16 +82,14 @@ ist auch richtig, wenn die Aufforderung ruhig gemeint ist: „Komm bitte morgen.
 
 - Aufgabe `frage-oder-aussage` (unten)
 
-- Aufgabe `indirekte-frage` (unten)
-
-- Aufgabe `satzart-zeichen` (unten)
+- Aufgabe `punkt-moeglich` (unten)
 
 ### Aufgabe ende-einstieg
 
-- Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe) oder setzt Grenzen zwischen die Satzglieder. Danach drückt es „Prüfen“.
+- Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen oder Zeichen oder tippt die gebeugten Verben an. Danach drückt es „Prüfen“.
 - Aufgabe: „Setze die Satzzeichen in die Lücken des Satzes: {Satz}“
-- Antwortformat: Die neue Reihenfolge der Wörter oder Karten (umstellen), die gesetzten Grenzen (schneiden) oder je Lücke ein Zeichen oder keins (zeichen).
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz und mit allen seinen Wörtern; die übrigen Karten sind nicht zerrissen. Schneiden: Die Grenzen sind genau die Grenzen der Satzglieder. Zeichen: In jeder Lücke steht das Zeichen, das der Satzbau verlangt, oder keins; wo ein Zeichen freiwillig ist, gelten beide Antworten.
+- Antwortformat: Die neue Reihenfolge der Wörter oder Karten (umstellen), die gesetzten Grenzen (schneiden) oder je Lücke ein Zeichen oder keins (zeichen) oder die angetippten Karten (pfosten).
+- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz und mit allen seinen Wörtern; die übrigen Karten sind nicht zerrissen. Schneiden: Die Grenzen sind genau die Grenzen der Satzglieder. Zeichen: In jeder Lücke steht das Zeichen, das der Satzbau verlangt, oder keins; wo ein Zeichen freiwillig ist, gelten beide Antworten. Pfosten: genau die gebeugten Verben sind angetippt.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
   - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
@@ -100,6 +98,8 @@ ist auch richtig, wenn die Aufforderung ruhig gemeint ist: „Komm bitte morgen.
   - F5: Zeichen: Ein Komma zwischen gleichrangigen Gliedern ohne „und“ vergessen.
   - F6: Zeichen: Ein Komma zwischen Subjekt, Verb und Objekt gesetzt, weil man beim Sprechen Luft holt.
   - F7: Zeichen: Das Zeichen am Satzende vergessen.
+  - F8: Pfosten: ein gebeugtes Verb übersehen.
+  - F9: Pfosten: ein Wort angetippt, das kein gebeugtes Verb ist.
 - Link zu Nummer n: `../?ende-einstieg=n&via=tutor#ende-einstieg`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -108,7 +108,7 @@ Nr. | Satz | Lösung
 1 | Der Lehrer / füttert / ein Kaninchen (1) | (1) Punkt. Der Lehrer füttert ein Kaninchen.
 2 | Kocht / ein Onkel / die Nudeln (1) | (1) Fragezeichen. Kocht ein Onkel die Nudeln?
 3 | Liest / ein Hut / einen Brief (1) | (1) Fragezeichen. Liest ein Hut einen Brief?
-4 | Kocht / eine Kiste / die Möhren (1) | (1) Fragezeichen. Kocht eine Kiste die Möhren?
+4 | Kocht / ein Nachbar / die Möhren (1) | (1) Fragezeichen. Kocht ein Nachbar die Möhren?
 5 | Malen / die Nachbarn / den Elefanten (1) | (1) Fragezeichen. Malen die Nachbarn den Elefanten?
 6 | Wäscht / ein Nachbar / die Katze (1) | (1) Fragezeichen. Wäscht ein Nachbar die Katze?
 7 | Der Nachbar / kauft / ein Bild (1) | (1) Punkt. Der Nachbar kauft ein Bild.
@@ -137,17 +137,17 @@ Nr. | Satz | Lösung
 30 | Ein Opa / baut / das Bett (1) | (1) Punkt. Ein Opa baut das Bett.
 31 | Holt / der Pinguin / den Kakao (1) | (1) Fragezeichen. Holt der Pinguin den Kakao?
 32 | Onkel / holen / einen Kuchen (1) | (1) Punkt. Onkel holen einen Kuchen.
-33 | Ein Buch / wäscht / die Frösche (1) | (1) Punkt. Ein Buch wäscht die Frösche.
+33 | Eine Nachbarin / wäscht / die Frösche (1) | (1) Punkt. Eine Nachbarin wäscht die Frösche.
 34 | Die Ziege / putzt / den Stuhl (1) | (1) Punkt. Die Ziege putzt den Stuhl.
 35 | Suchen / die Eulen / die Brote (1) | (1) Fragezeichen. Suchen die Eulen die Brote?
 36 | Der Bruder / repariert / ein Kissen (1) | (1) Punkt. Der Bruder repariert ein Kissen.
 37 | Repariert / der Bruder / die Klaviere (1) | (1) Fragezeichen. Repariert der Bruder die Klaviere?
 38 | Wirft / ein Mädchen / die Lampe (1) | (1) Fragezeichen. Wirft ein Mädchen die Lampe?
-39 | Eine Tasse / kauft / die Lampe (1) | (1) Punkt. Eine Tasse kauft die Lampe.
+39 | Eine Lehrerin / kauft / die Lampe (1) | (1) Punkt. Eine Lehrerin kauft die Lampe.
 40 | Der Frosch / findet / den Schuh (1) | (1) Punkt. Der Frosch findet den Schuh.
 41 | Das Kind / isst / die Möhre (1) | (1) Punkt. Das Kind isst die Möhre.
 42 | Wäscht / ein Mädchen / ein Kaninchen (1) | (1) Fragezeichen. Wäscht ein Mädchen ein Kaninchen?
-43 | Eine Blume / repariert / ein Klavier (1) | (1) Punkt. Eine Blume repariert ein Klavier.
+43 | Ein Baby / repariert / ein Klavier (1) | (1) Punkt. Ein Baby repariert ein Klavier.
 44 | Füttert / der Onkel / die Kaninchen (1) | (1) Fragezeichen. Füttert der Onkel die Kaninchen?
 45 | Das Kind / gießt / die Rosen (1) | (1) Punkt. Das Kind gießt die Rosen.
 46 | Die Schwester / malt / eine Nachbarin (1) | (1) Punkt. Die Schwester malt eine Nachbarin.
@@ -159,8 +159,8 @@ Nr. | Satz | Lösung
 52 | Repariert / die Freundin / die Schränke (1) | (1) Fragezeichen. Repariert die Freundin die Schränke?
 53 | Die Schwestern / kochen / Nudeln (1) | (1) Punkt. Die Schwestern kochen Nudeln.
 54 | Suchen / die Löwen / die Schwestern (1) | (1) Fragezeichen. Suchen die Löwen die Schwestern?
-55 | Holt / die Mütze / Brote (1) | (1) Fragezeichen. Holt die Mütze Brote?
-56 | Ein Kühlschrank / fängt / das Kissen (1) | (1) Punkt. Ein Kühlschrank fängt das Kissen.
+55 | Holt / der Igel / Brote (1) | (1) Fragezeichen. Holt der Igel Brote?
+56 | Eine Oma / fängt / das Kissen (1) | (1) Punkt. Eine Oma fängt das Kissen.
 57 | Malt / ein Mädchen / die Tassen (1) | (1) Fragezeichen. Malt ein Mädchen die Tassen?
 58 | Füttert / die Freundin / die Schnecken (1) | (1) Fragezeichen. Füttert die Freundin die Schnecken?
 59 | Das Krokodil / trägt / die Rucksäcke (1) | (1) Punkt. Das Krokodil trägt die Rucksäcke.
@@ -168,7 +168,7 @@ Nr. | Satz | Lösung
 61 | Sucht / der Affe / Brüder (1) | (1) Fragezeichen. Sucht der Affe Brüder?
 62 | Ein Bruder / kauft / eine Gitarre (1) | (1) Punkt. Ein Bruder kauft eine Gitarre.
 63 | Ein Igel / sieht / Esel (1) | (1) Punkt. Ein Igel sieht Esel.
-64 | Isst / eine Zeitung / eine Möhre (1) | (1) Fragezeichen. Isst eine Zeitung eine Möhre?
+64 | Isst / ein Pferd / eine Möhre (1) | (1) Fragezeichen. Isst ein Pferd eine Möhre?
 65 | Trägt / der Lehrer / den Schuh (1) | (1) Fragezeichen. Trägt der Lehrer den Schuh?
 66 | Sucht / der Onkel / das Mädchen (1) | (1) Fragezeichen. Sucht der Onkel das Mädchen?
 67 | Ein Kind / liest / das Buch (1) | (1) Punkt. Ein Kind liest das Buch.
@@ -176,10 +176,10 @@ Nr. | Satz | Lösung
 
 ### Aufgabe ende-uebung
 
-- Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe) oder setzt Grenzen zwischen die Satzglieder. Danach drückt es „Prüfen“.
+- Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen oder Zeichen oder tippt die gebeugten Verben an. Danach drückt es „Prüfen“.
 - Aufgabe: „Setze die Satzzeichen in die Lücken des Satzes: {Satz}“
-- Antwortformat: Die neue Reihenfolge der Wörter oder Karten (umstellen), die gesetzten Grenzen (schneiden) oder je Lücke ein Zeichen oder keins (zeichen).
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz und mit allen seinen Wörtern; die übrigen Karten sind nicht zerrissen. Schneiden: Die Grenzen sind genau die Grenzen der Satzglieder. Zeichen: In jeder Lücke steht das Zeichen, das der Satzbau verlangt, oder keins; wo ein Zeichen freiwillig ist, gelten beide Antworten.
+- Antwortformat: Die neue Reihenfolge der Wörter oder Karten (umstellen), die gesetzten Grenzen (schneiden) oder je Lücke ein Zeichen oder keins (zeichen) oder die angetippten Karten (pfosten).
+- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz und mit allen seinen Wörtern; die übrigen Karten sind nicht zerrissen. Schneiden: Die Grenzen sind genau die Grenzen der Satzglieder. Zeichen: In jeder Lücke steht das Zeichen, das der Satzbau verlangt, oder keins; wo ein Zeichen freiwillig ist, gelten beide Antworten. Pfosten: genau die gebeugten Verben sind angetippt.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
   - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
@@ -188,6 +188,8 @@ Nr. | Satz | Lösung
   - F5: Zeichen: Ein Komma zwischen gleichrangigen Gliedern ohne „und“ vergessen.
   - F6: Zeichen: Ein Komma zwischen Subjekt, Verb und Objekt gesetzt, weil man beim Sprechen Luft holt.
   - F7: Zeichen: Das Zeichen am Satzende vergessen.
+  - F8: Pfosten: ein gebeugtes Verb übersehen.
+  - F9: Pfosten: ein Wort angetippt, das kein gebeugtes Verb ist.
 - Link zu Nummer n: `../?ende-uebung=n&via=tutor#ende-uebung`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -197,7 +199,7 @@ Nr. | Satz | Lösung
 2 | Wem / kauft / die Schwester / Tassen (1) | (1) Fragezeichen. Wem kauft die Schwester Tassen?
 3 | Wen / sehen / Frösche (1) | (1) Fragezeichen. Wen sehen Frösche?
 4 | Füttere / eine Ziege (1) | (1) Ausrufezeichen. Füttere eine Ziege!
-5 | Was / findet / eine Lehrerin (1) | (1) Fragezeichen. Was findet eine Lehrerin?
+5 | Wer / findet / einen Lehrer (1) | (1) Fragezeichen. Wer findet einen Lehrer?
 6 | Füttere / eine Maus (1) | (1) Ausrufezeichen. Füttere eine Maus!
 7 | Zeigt / eine Lehrerin / der Schwester / die Hamster (1) | (1) Fragezeichen. Zeigt eine Lehrerin der Schwester die Hamster?
 8 | Repariert / die Suppe / einen Schrank (1) | (1) Fragezeichen. Repariert die Suppe einen Schrank?
@@ -238,7 +240,7 @@ Nr. | Satz | Lösung
 43 | Schwestern / schicken / den Lehrerinnen / eine Lampe (1) | (1) Punkt. Schwestern schicken den Lehrerinnen eine Lampe.
 44 | Was / kauft / ein Lehrer / einem Kind (1) | (1) Fragezeichen. Was kauft ein Lehrer einem Kind?
 45 | Baut / eine Lehrerin / die Badewanne (1) | (1) Fragezeichen. Baut eine Lehrerin die Badewanne?
-46 | Ein Kissen / liest / Bücher (1) | (1) Punkt. Ein Kissen liest Bücher.
+46 | Ein Lehrer / liest / Bücher (1) | (1) Punkt. Ein Lehrer liest Bücher.
 47 | Baut / die Schwester / das Sofa (1) | (1) Fragezeichen. Baut die Schwester das Sofa?
 48 | Wen / streichelt / die Tante (1) | (1) Fragezeichen. Wen streichelt die Tante?
 49 | Streichle / einen Pinguin (1) | (1) Ausrufezeichen. Streichle einen Pinguin!
@@ -246,7 +248,7 @@ Nr. | Satz | Lösung
 51 | Ein Brot / sucht / die Tomate (1) | (1) Punkt. Ein Brot sucht die Tomate.
 52 | Wem / leiht / ein Lehrer / die Rucksäcke (1) | (1) Fragezeichen. Wem leiht ein Lehrer die Rucksäcke?
 53 | Trägt / eine Schwester / die Suppe (1) | (1) Fragezeichen. Trägt eine Schwester die Suppe?
-54 | Was / gibt / eine Banane / einer Nachbarin (1) | (1) Fragezeichen. Was gibt eine Banane einer Nachbarin?
+54 | Was / gibt / ein Mädchen / einer Nachbarin (1) | (1) Fragezeichen. Was gibt ein Mädchen einer Nachbarin?
 55 | Wer / kauft / den Kindern / den Kaktus (1) | (1) Fragezeichen. Wer kauft den Kindern den Kaktus?
 56 | Holt / die Ziege / die Zeitung (1) | (1) Fragezeichen. Holt die Ziege die Zeitung?
 57 | Leih / einem Freund / das Bild (1) | (1) Ausrufezeichen. Leih einem Freund das Bild!
@@ -258,7 +260,7 @@ Nr. | Satz | Lösung
 63 | Malen / Nachbarn / die Sofas (1) | (1) Fragezeichen. Malen Nachbarn die Sofas?
 64 | Kauf / einen Schuh (1) | (1) Ausrufezeichen. Kauf einen Schuh!
 65 | Wer / fängt / einen Ball (1) | (1) Fragezeichen. Wer fängt einen Ball?
-66 | Wen / sieht / ein Brief (1) | (1) Fragezeichen. Wen sieht ein Brief?
+66 | Wen / sieht / ein Hund (1) | (1) Fragezeichen. Wen sieht ein Hund?
 67 | Hunde / bringen / einem Lehrer / die Lampen (1) | (1) Punkt. Hunde bringen einem Lehrer die Lampen.
 ```
 
@@ -267,29 +269,22 @@ Nr. | Satz | Lösung
 - Aufgabe: Welches Zeichen steht am Ende von „Wann fährt der Zug“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ausrufezeichen – Ein Ausrufezeichen steht bei Nachdruck oder bei einer Aufforderung. Dieser Satz fordert nichts.
   - ✓ Fragezeichen – „Wann“ ist ein Fragewort. Der Satz will etwas wissen. Darum steht am Ende ein Fragezeichen.
   - ✗ Punkt – Ein Punkt steht, wenn der Satz etwas mitteilt. Dieser Satz fragt aber.
-  - ✗ Ausrufezeichen – Ein Ausrufezeichen steht bei Nachdruck oder bei einer Aufforderung. Dieser Satz fordert nichts.
 - Lösung: Fragezeichen
 - Erklärung: Fragewort vorn und Pfosten an zweiter Stelle zeigen eine Ergänzungsfrage. Eine Frage endet mit einem Fragezeichen.
 - Link: [../?via=tutor#frage-oder-aussage](../?via=tutor#frage-oder-aussage)
 
-### Aufgabe indirekte-frage
+### Aufgabe punkt-moeglich
 
-- Aufgabe: Welches Zeichen steht am Ende von „Der Igel fragt, ob der Zug pünktlich ist“?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Bei welchen Sätzen ist ein Punkt am Ende richtig?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Punkt – Der ganze Satz teilt mit, was der Igel fragt. Er stellt selbst keine Frage. Darum endet er mit einem Punkt.
-  - ✗ Fragezeichen – Das Einleitewort „ob“ steht mitten im Satz und leitet einen Nebensatz ein. Der Pfosten „fragt“ steht an zweiter Stelle. Der Satz teilt etwas mit.
-  - ✗ Ausrufezeichen – Nachdruck oder eine Aufforderung wird hier nicht verlangt.
-- Lösung: Punkt
-- Erklärung: Das Zeichen richtet sich nach dem ganzen Satz. Der Satz teilt mit, was der Igel fragt, darum steht ein Punkt am Ende.
-- Link: [../?via=tutor#indirekte-frage](../?via=tutor#indirekte-frage)
-
-### Aufgabe satzart-zeichen
-
-- Aufgabe: Welches Zeichen steht am Ende dieser Sätze?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Die Eule schläft heute – Punkt; Schläft die Eule heute – Fragezeichen; Hör sofort auf damit – Ausrufezeichen
-- Erklärung: Die Satzart bestimmt das Zeichen. Eine Aussage endet mit einem Punkt, eine Frage mit einem Fragezeichen. Bei einer dringenden Aufforderung steht ein Ausrufezeichen; eine ruhige Aufforderung darf mit einem Punkt enden.
-- Link: [../?via=tutor#satzart-zeichen](../?via=tutor#satzart-zeichen)
+  - ✗ Wer hat den Ball – „Wer“ ist ein Fragewort. Der Satz will etwas wissen.
+  - ✓ Bring mir bitte den Ball – Eine ruhige Aufforderung darf mit einem Punkt enden.
+  - ✗ Liegt der Ball im Garten – Der Pfosten „liegt“ steht vorn, dahinter folgt das Subjekt. Der Satz fragt.
+  - ✓ Der Ball liegt im Garten – Der Satz teilt etwas mit.
+- Lösung: Bring mir bitte den Ball; Der Ball liegt im Garten
+- Erklärung: Ein Punkt steht bei Mitteilungen und bei ruhigen Aufforderungen. Eine Frage endet mit einem Fragezeichen.
+- Link: [../?via=tutor#punkt-moeglich](../?via=tutor#punkt-moeglich)

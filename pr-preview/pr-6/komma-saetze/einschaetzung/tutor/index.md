@@ -78,7 +78,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe pfosten-zaehlen-eins der Seite „Wie viele Pfosten hat der Satz?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A2: Aufgabe pfosten-zaehlen-zwei der Seite „Wie viele Pfosten hat der Satz?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe pfosten-finden der Seite „Wie viele Pfosten hat der Satz?“
 - A3: Aufgabe pfosten-und der Seite „Wie viele Pfosten hat der Satz?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe satzreihe-uebung der Seite „Zwei Hauptsätze“
 - A5: Aufgabe satzreihe-uebung der Seite „Zwei Hauptsätze“
