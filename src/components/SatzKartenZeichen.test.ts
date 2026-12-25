@@ -13,6 +13,7 @@ import nomen from "../data/nomen.yaml?raw";
 import praepositionen from "../data/praepositionen.yaml?raw";
 import redeverben from "../data/redeverben.yaml?raw";
 import verben from "../data/verben.yaml?raw";
+import { nomenForm } from "./Satzbaukasten.ts";
 import * as K from "./SatzKarten.ts";
 import type { Props } from "./SatzKarten.ts";
 import type { Aufgabe } from "./SatzKartenZeichen.ts";
@@ -263,5 +264,48 @@ test("Umbau der wörtlichen Rede zeigt den Satz an anderer Stelle", () => {
     expect(check(task, solution(task))).toBe(true);
     expect(task.vorher).toBeTruthy();
     expect(task.vorher).not.toBe(satzMitZeichen(task, solution(task)));
+  }
+});
+
+test("satzende-text: kein großer Satzanfang und keine Beschriftung verrät eine Satzgrenze", () => {
+  const d = props(["satzende-text"]);
+  const nomenWoerter = d.nomen.flatMap((n) =>
+    (["nom", "akk"] as const).flatMap((fall) => (["sg", "pl"] as const).map((zahl) => nomenForm(n, fall, zahl))),
+  );
+  for (let seed = 1; seed <= 1000; seed++) {
+    const task = generate(seed, d);
+    // Groß beginnt eine Karte nur, wenn ihr erstes Wort ein Nomen ist.
+    for (const k of task.karten)
+      if (/^[A-ZÄÖÜ]/.test(k.text)) expect(nomenWoerter, k.text).toContain(k.text.split(" ")[0]);
+    // Jede Lücke außer der letzten nennt beide Nachbarkarten.
+    task.luecken.slice(0, -1).forEach((l, i) => {
+      expect(l.b).toBe(task.karten[i + 1]?.text);
+    });
+    expect(task.auftrag).toMatch(/klein geschrieben/);
+  }
+});
+
+test("Lösung: ein freiwilliges Komma nennt beide Möglichkeiten", () => {
+  const d = props(["zs-satzreihe"]);
+  let gesehen = 0;
+  for (let seed = 1; seed <= 500; seed++) {
+    const task = generate(seed, d);
+    const i = task.luecken.findIndex((l) => l.art === "satzreihe-kann");
+    if (i < 0) continue;
+    gesehen++;
+    expect(describe(task, d, "de").solution).toContain(`(${i + 1}) mit oder ohne Komma richtig`);
+  }
+  expect(gesehen).toBeGreaterThan(0);
+});
+
+test("rede-vorn: ein Anführungszeichen vor dem Begleitsatz behauptet nicht, hier beginne die Rede", () => {
+  const d = props(["rede-vorn"]);
+  for (let seed = 1; seed <= 200; seed++) {
+    const task = generate(seed, d);
+    const a = solution(task);
+    a[0] = "„";
+    const r = reason(task, a, d);
+    fertig(r);
+    expect(r).not.toMatch(/Hier beginnt/);
   }
 });

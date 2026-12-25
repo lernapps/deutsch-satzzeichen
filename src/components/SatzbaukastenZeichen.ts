@@ -105,6 +105,7 @@ export interface Vorrat {
 }
 
 const gross = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+const klein = (t: string) => t.charAt(0).toLowerCase() + t.slice(1);
 
 /** Ist `antwort` für die Lücke richtig? */
 export const luckeRichtig = (l: ZLuecke, antwort: string): boolean => antwort === l.muss || l.darf.includes(antwort);
@@ -339,6 +340,12 @@ function endeSatz(plan: Bauplan, zp: ZeichenPlan, seed: number, lex: Lexikon, pl
     absurd = absurd || satz.absurd;
     const e = endeZeichen(satz);
     const teilKarten = satz.karten.map((_, ki) => kartenText(satz, ki));
+    // Im Text ohne Zeichen darf kein großer Satzanfang die Grenze verraten: Nur Nomen bleiben groß.
+    const erstes = satz.woerter[satz.karten[0]?.woerter[0] ?? -1];
+    if (text && erstes?.wortart !== "nomen") teilKarten[0] = klein(teilKarten[0] ?? "");
+    // Auch die Beschriftung der Lücke nach dem vorigen Satz nennt nur ihre Nachbarn, nicht das Satzende.
+    const davor = luecken[luecken.length - 1];
+    if (davor) davor.b = teilKarten[0] ?? "";
     const t0 = satz.teilsaetze[0];
     const pfostenKarte = satz.karten.findIndex((k) => t0 && k.woerter.includes(t0.finit));
     teilKarten.forEach((t, ki) => {
