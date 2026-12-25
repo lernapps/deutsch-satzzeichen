@@ -33,6 +33,7 @@ Lernende verstehen auf jeder Seite, wozu sie das lernen und wie Fund, Erklärung
 
 - Branch `ueberarbeitung` statt `increment/03-…`: so hat es der Orchestrator angeordnet.
 - Alle 12 Übungsseiten werden umgebaut, die 2 Wiederholungen bekommen Anschluss und Wozu. Generatoren, Komponenten, Aufgaben-ids und Quellen bleiben.
+- Kein `scope`: Die Seiten behandeln die Regeln so weit wie bisher, die Abgrenzung steht im Issue (7-8: Einschübe, Infinitivgruppen).
 
 ## Notes
 
@@ -119,9 +120,9 @@ Umfang: nur Texte, Fragen und offene Aufgaben in `src/`. Quellen wie bisher (Amt
 - [x] Load skill `lernapps-explainer` and the content guide.
 - [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Kapitel satzende (Muster): zeichen-am-ende, saetze-trennen, Wiederholung; ohne Sub-Agent
+- [x] Kapitel satzende (Muster): zeichen-am-ende, saetze-trennen, Wiederholung; ohne Sub-Agent
 - [ ] Kapitel woertliche-rede: drei Seiten; ohne Sub-Agent
 - [ ] Kapitel aufzaehlung: drei Seiten; ohne Sub-Agent
 - [ ] Kapitel komma-saetze: vier Seiten, Wiederholung; ohne Sub-Agent
