@@ -1,17 +1,59 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Die Zeichen wandern mit
-description: "Fragezeichen und Ausrufezeichen bleiben in der Rede. Der Punkt fällt weg, wenn der Begleitsatz folgt."
+title: Frage oder Ausruf in der Rede
+description: "Fragezeichen und Ausrufezeichen bleiben in der Rede. Verschiebst du den Begleitsatz, wandern nur seine Zeichen."
 competencies: [woertliche-rede-zeichensetzen]
 blocks:
+  - type: text
+    text: |
+      Bisher endete die Rede mit einem Punkt. Leute rufen und fragen aber auch. Schreibst du für die Klassenzeitung auf,
+      was auf dem Schulhof los war, macht es einen großen Unterschied, ob jemand etwas behauptet, ruft oder nachfragt.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Gerufen oder gefragt?
     blocks:
       - type: text
         text: |
-          Jetzt kann die Rede auch eine Frage oder ein Ausruf sein. Der Begleitsatz kann vorn, hinten oder in der Mitte
-          stehen. Setze die Zeichen in die Lücken. Frage dich bei jeder Lücke: Gehört das Zeichen zur Rede oder zum
-          Begleitsatz?
+          Zwei Sätze aus zwei Berichten:
+
+          - „Du hast gewonnen!“, ruft Lea.
+          - „Du hast gewonnen?“, fragt Lea.
+      - type: single-choice
+        id: gewonnen-fund
+        text: In welchem Satz weiß Lea noch nicht sicher, ob du gewonnen hast?
+        options:
+          - text: Im ersten Satz
+            correct: false
+            info: Das Ausrufezeichen zeigt Nachdruck. Lea ruft es, sie weiß es.
+          - text: In beiden Sätzen
+            correct: false
+            info: Nur ein Satz fragt. Schau auf das Zeichen vor dem “.
+          - text: Im zweiten Satz
+            correct: true
+            info: Das Fragezeichen vor dem “ gehört zu dem, was Lea sagt.
+        explanation: Das Zeichen vor dem schließenden “ gehört zur Rede und sagt, wie sie gemeint ist.
+  - type: section
+    id: regel
+    title: Was zur Rede gehört, bleibt in der Rede
+    blocks:
+      - type: text
+        text: |
+          Frage- und Ausrufezeichen tragen den Sinn der Rede: Ohne sie wüsstest du nicht, ob Lea fragt oder jubelt. Darum
+          bleiben sie **innerhalb** der Anführungszeichen, auch wenn der Begleitsatz folgt. Der Punkt sagt nur „hier ist
+          Schluss“. Folgt ein Begleitsatz, ist noch nicht Schluss, also fällt er weg. Das Komma nach dem “ steht in beiden
+          Fällen, und der Begleitsatz hinter der Rede beginnt klein.
+
+          Verschiebst du den Begleitsatz, wandern nur seine Zeichen: vorn der Doppelpunkt, hinten ein Komma, in der Mitte
+          zwei. Das Zeichen der Rede bleibt bei der Rede:
+
+          - Der Igel fragt: „Kommst du morgen?“
+          - „Kommst du morgen?“, fragt der Igel.
+          - „Kommst du“, fragt der Igel, „morgen?“
+
+          **Merke:** Frag bei jedem Zeichen: Gehört es zur Rede oder zum Begleitsatz?
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: rede-arten-einstieg
         component: SatzKarten
@@ -35,32 +77,9 @@ blocks:
             - { answer: ["", ":„", "", "!“"], seed: 1 }
           rejected:
             - { answer: ["", "", "", "!“"], seed: 1 }
-  - type: section
-    id: regel
-    title: Was zur Rede gehört, bleibt in der Rede
-    blocks:
-      - type: text
-        text: |
-          Ein **Fragezeichen** oder **Ausrufezeichen** gehört zur Rede. Es bleibt immer innerhalb der Anführungszeichen,
-          auch wenn der Begleitsatz folgt. Ein **Punkt** der Rede fällt dagegen weg, wenn noch ein Begleitsatz kommt. Der
-          Satz endet dann erst nach dem Begleitsatz.
-
-          Wenn du den Begleitsatz verschiebst, wandern die Zeichen mit: Der Doppelpunkt steht nur, wenn der Begleitsatz
-          vorn steht. Das Komma steht nach der Rede, wenn der Begleitsatz folgt. In der Mitte stehen zwei Kommas.
-      - type: table
-        caption: Eine Frage in der Rede, der Begleitsatz an drei Stellen
-        header: ["Begleitsatz", "Beispiel"]
-        rows:
-          - ["vorn", "Der Igel fragt: „Kommst du morgen?“"]
-          - ["hinten", "„Kommst du morgen?“, fragt der Igel."]
-          - ["in der Mitte", "„Kommst du“, fragt der Igel, „morgen?“"]
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
       - type: single-choice
         id: frage-hinten
-        text: Welcher Satz ist richtig geschrieben?
+        text: Die Maus sucht ihren Ball und fragt nach ihm. Welcher Satz ist richtig geschrieben?
         options:
           - text: „Wo ist mein Ball“?, fragt die Maus.
             correct: false
@@ -141,8 +160,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die Frage dieses Kapitels kommt in deine Satzzeichen-Checkliste. Sie wächst mit jedem Kapitel. Die neue Frage steht unten
-          mit einem Etikett.
+          Die Frage dieses Kapitels kommt in deine Satzzeichen-Checkliste. Die neue Frage steht unten mit einem Etikett.
       - type: vue-component
         id: checkliste-anzeige-2
         component: ChecklisteAnzeige
@@ -154,38 +172,50 @@ blocks:
           Die Satzzeichen-Checkliste hat zwei Fragen. 1. Steht am Ende jedes Satzes das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz? Die zweite Frage ist neu.
   - type: section
     id: schreiben
-    title: Jetzt schreibst du
+    title: Jetzt du
     blocks:
-      - type: text
-        text: |
-          Zum Schluss des Kapitels lässt du selbst jemanden sprechen und prüfst mit Frage 2.
       - type: open-task
-        id: rede-eigene-saetze
+        id: rede-fundbuero
         task: |
-          Jemand fragt nach dem Weg. Schreib diese Frage als wörtliche Rede dreimal: mit dem Begleitsatz vorn, hinten und in der Mitte.
+          Die Klassenzeitung berichtet, was am Fundbüro los war. Schreib die Szene auf.
+
+          1. Die Frage von Frau Yilmaz, mit dem Begleitsatz hinten.
+          2. Pauls Ausruf, mit dem Begleitsatz vorn.
+          3. Pauls zweiten Satz, mit dem Begleitsatz in der Mitte.
+          4. Pauls zweiten Satz noch einmal, diesmal mit „dass“ weitererzählt.
+        material:
+          - type: text
+            text: |
+              **Was passiert ist:** Die Hausmeisterin Frau Yilmaz hält eine blaue Mütze hoch. Sie will wissen, wem sie
+              gehört. Paul ruft sofort, dass es seine ist, erleichtert und laut. Dann erzählt er leise, wie lange er
+              gesucht hat.
+
+              **Ihre Wörter, noch ohne Zeichen:**
+
+              - Frau Yilmaz: wem gehört diese Mütze
+              - Paul: das ist meine
+              - Paul: ich suche sie seit Montag
         points:
           - {
-              text: "Vorn steht nach dem Begleitsatz ein Doppelpunkt.",
-              source: /woertliche-rede/begleitsatz-vorn-hinten/#regel,
+              text: "In der Frage von Frau Yilmaz steht das Fragezeichen vor dem “, dann folgen ein Komma und klein der Begleitsatz.",
+              source: /woertliche-rede/zeichen-wandern/#regel,
             }
           - {
-              text: "Hinten steht nach dem schließenden Anführungszeichen ein Komma.",
-              source: /woertliche-rede/begleitsatz-vorn-hinten/#regel,
+              text: "Vor „Das ist meine!“ steht ein Doppelpunkt, und das Ausrufezeichen steht vor dem “, weil Paul ruft.",
+              source: /woertliche-rede/zeichen-wandern/#regel,
             }
           - {
-              text: "In der Mitte steht der Begleitsatz zwischen zwei Kommas, und die Rede wird davor geschlossen und danach wieder geöffnet.",
+              text: "Der geteilte Satz hat zwei Kommas um den Begleitsatz, der zweite Teil beginnt klein, und der Punkt steht vor dem letzten “.",
               source: /woertliche-rede/begleitsatz-mitte/#regel,
             }
           - {
-              text: "Das Fragezeichen steht innerhalb der Anführungszeichen.",
-              source: /woertliche-rede/zeichen-wandern/#regel,
+              text: "Der „dass“-Satz hat keine Anführungszeichen, und aus „ich“ ist „er“ geworden.",
+              source: /woertliche-rede/begleitsatz-vorn-hinten/#regel,
             }
         solution: |
           So kann es aussehen:
 
-          - Das Kind fragt: „Wo ist der Bahnhof?“
-          - „Wo ist der Bahnhof?“, fragt das Kind.
-          - „Wo ist“, fragt das Kind, „der Bahnhof?“
-      - type: text
-        text: |
-          Im nächsten Kapitel lernst du, wann bei einer Aufzählung ein Komma steht.
+          - „Wem gehört diese Mütze?“, fragt Frau Yilmaz.
+          - Paul ruft: „Das ist meine!“
+          - „Ich suche sie“, erzählt er leise, „seit Montag.“
+          - Paul erzählt, dass er sie seit Montag sucht.

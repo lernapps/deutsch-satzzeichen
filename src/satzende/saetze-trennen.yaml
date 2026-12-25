@@ -1,16 +1,64 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wo endet ein Satz?
-description: "In einem Text ohne Satzzeichen findest du die Satzenden am Pfosten und am großen Anfangsbuchstaben."
+description: "Fehlen die Zeichen, kann eine Nachricht Verschiedenes heißen. Pfosten und Umstellprobe zeigen, wo ein Satz enden kann."
 competencies: [satzschlusszeichen]
 blocks:
+  - type: text
+    text: |
+      Bisher hatte jeder Zettel nur einen Satz. In einer schnell getippten Nachricht stehen oft mehrere hintereinander,
+      ohne ein einziges Zeichen. Wer sie liest, muss raten, wo einer aufhört, und versteht dann vielleicht etwas ganz
+      anderes, als du gemeint hast.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Eine Nachricht, zwei Bedeutungen
     blocks:
       - type: text
         text: |
-          Hier liegen mehrere Sätze hintereinander, ohne ein einziges Zeichen. Nach jeder Karte liegt eine Lücke. Setze am
-          Ende jedes Satzes das richtige Zeichen. Nur dort steht eines. Lass die anderen Lücken leer.
+          Mira schreibt: „am Nachmittag übt Lena mit Jonas spielt sie erst am Abend“
+
+          Du liest: „Am Nachmittag übt Lena. Mit Jonas spielt sie erst am Abend.“ Dein Bruder liest: „Am Nachmittag übt
+          Lena mit Jonas. Spielt sie erst am Abend?“
+      - type: single-choice
+        id: zwei-lesarten
+        text: Was ist in den beiden Lesarten verschieden?
+        options:
+          - text: Nur die Zeichen, gemeint ist dasselbe
+            correct: false
+            info: Lies, was Lena am Nachmittag tut. In der ersten Lesart kommt Jonas dabei nicht vor.
+          - text: Ob Jonas am Nachmittag oder am Morgen übt
+            correct: false
+            info: Vom Morgen steht in der Nachricht nichts.
+          - text: Ob Lena am Nachmittag allein übt oder mit Jonas
+            correct: true
+            info: „mit Jonas“ gehört einmal zum zweiten und einmal zum ersten Satz.
+        explanation: „mit Jonas“ kann zu „übt“ oder zu „spielt“ gehören. Erst dein Zeichen legt fest, wohin.
+  - type: section
+    id: regel
+    title: Den Satz am Pfosten finden
+    blocks:
+      - type: text
+        text: |
+          Satzenden findest du über den **Pfosten**. In Miras Nachricht und in den Karten unten hat jeder Satz genau einen. Miras
+          Nachricht hat zwei, „übt“ und „spielt“, also sind es zwei Sätze. Wo der eine endet, prüfst du mit der
+          **Umstellprobe**: Stell die Wörter rund um einen Pfosten um. Was mitwandern kann, kann zu seinem Satz gehören.
+          „Lena übt am Nachmittag.“ geht. „Mit Jonas übt Lena am Nachmittag.“ geht auch. „sie“ dagegen
+          gehört zu „spielt“, denn „spielt“ braucht jemanden, der spielt. Und „erst am Abend“ passt nicht zu „am
+          Nachmittag“.
+
+          Die Probe zeigt dir also, welche Schnitte möglich sind. Passen zwei, entscheidet, was du sagen willst, und der
+          Leser erfährt es nur durch dein Zeichen.
+
+          Welches Zeichen an den Schnitt kommt, richtet sich danach, was der Satz davor will.
+
+          **Merke:** Zähle die Pfosten und prüfe die Schnitte mit der Umstellprobe.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: |
+          Hier liegen mehrere Sätze hintereinander, ohne ein einziges Zeichen. Nach jeder Karte liegt eine Lücke. Nur am
+          Ende eines Satzes steht ein Zeichen. Eine Lage gibt es hier nicht: Nimm, was der Bau des Satzes zeigt.
       - type: vue-component
         id: text-trennen
         component: SatzKarten
@@ -34,44 +82,6 @@ blocks:
             - { answer: ["", "!", "", "", "."], seed: 1 }
           rejected:
             - { answer: [",", "!", "", "", "."], seed: 1 }
-  - type: section
-    id: regel
-    title: Den Satz am Pfosten finden
-    blocks:
-      - type: text
-        text: |
-          In den Texten dieser Seite hat jeder Satz genau einen **Pfosten**, ein gebeugtes Verb. Kommt ein zweiter Pfosten,
-          hat dazwischen ein neuer Satz begonnen. Wo genau, zeigt die **Umstellprobe**: Stell die Wörter rund um einen
-          Pfosten um. Was mitwandern kann, gehört zu seinem Satz.
-
-          Beispiel: „Am Abend liest die Oma ein Buch der Hund schläft“. Umgestellt: „Die Oma liest am Abend ein Buch.“ Die
-          Wörter „der Hund“ haben darin keinen Platz. Sie gehören zum nächsten Satz: „Der Hund schläft.“ Der typische Fehler
-          ist, erst hinter „der Hund“ zu trennen, obwohl „der Hund“ schon zum Pfosten „schläft“ gehört.
-
-          Das Zeichen richtet sich nach der Satzart des Satzes davor. Manchmal ist die Entscheidung nicht leicht:
-      - type: table
-        caption: Grenzfälle am Satzende
-        header: ["Satz", "Zeichen", "Grund"]
-        rows:
-          - [
-              "Komm bitte morgen",
-              "Punkt oder Ausrufezeichen",
-              "Eine Aufforderung darf mit Punkt enden, wenn sie nicht besonders drängt.",
-            ]
-          - [
-              "Wer will schon Hausaufgaben",
-              "Fragezeichen",
-              "Es ist eine Frage in der Form, auch wenn niemand eine Antwort erwartet.",
-            ]
-          - [
-              "Der Igel fragt, ob es regnet",
-              "Punkt",
-              "Der Satz teilt etwas mit. Die Frage steckt nur in dem Teil nach dem Komma.",
-            ]
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
       - type: single-choice
         id: umstellprobe
         text: Wo endet in „Am Morgen lacht die Nachbarin der Frosch quakt“ der erste Satz?
@@ -86,52 +96,11 @@ blocks:
             correct: false
             info: Mit „der Frosch“ hätte der erste Satz zwei, die etwas tun. Das Verb „lacht“ passt nur zu einem.
         explanation: Die Umstellprobe zeigt, welche Wörter zu einem Pfosten gehören. Dahinter endet der Satz.
-      - type: single-choice
-        id: grenzfall-aufforderung
-        text: „Bring bitte den Ball mit“ ist eine ruhige Aufforderung. Welche Zeichen am Ende sind richtig?
-        options:
-          - text: Nur das Ausrufezeichen
-            correct: false
-            info: Das Ausrufezeichen ist möglich. Es gibt Nachdruck. Aber auch der Punkt ist richtig, wenn die Aufforderung ruhig gemeint ist.
-          - text: Ausrufezeichen oder Punkt
-            correct: true
-            info: Das Ausrufezeichen gibt Nachdruck. Ohne besonderen Nachdruck steht bei einer Aufforderung der Punkt.
-          - text: Fragezeichen
-            correct: false
-            info: Der Satz will nichts wissen. Er verlangt etwas.
-        explanation: Bei einer Aufforderung entscheidet der Nachdruck, ob ein Ausrufezeichen oder ein Punkt steht.
-      - type: single-choice
-        id: grenzfall-frage
-        text: Jemand stöhnt „Wer steht schon gern früh auf“ und erwartet keine Antwort. Welches Zeichen steht am Ende?
-        options:
-          - text: Fragezeichen
-            correct: true
-            info: Die Form ist eine Frage, mit dem Fragewort „wer“ am Anfang. Auch ohne Antwort steht ein Fragezeichen.
-          - text: Punkt
-            correct: false
-            info: Der Satz klingt wie eine Meinung, hat aber die Form einer Frage mit dem Fragewort „wer“.
-          - text: Ausrufezeichen oder Punkt
-            correct: false
-            info: Diese Zeichen passen zu Aufforderungen. Der Satz fordert niemanden auf.
-        explanation: Die Form des Satzes entscheidet, auch wenn niemand eine Antwort erwartet.
-      - type: single-choice
-        id: indirekte-frage
-        text: Welches Zeichen steht am Ende von „Die Oma will wissen, wann der Bus kommt“?
-        options:
-          - text: Punkt
-            correct: true
-            info: Der ganze Satz teilt mit, was die Oma wissen will. Er stellt selbst keine Frage.
-          - text: Ausrufezeichen
-            correct: false
-            info: Der Satz fordert nichts und hat keinen besonderen Nachdruck.
-          - text: Fragezeichen
-            correct: false
-            info: Die Frage steckt nur im Teil hinter dem Komma. Der ganze Satz beginnt mit „Die Oma will wissen“ und teilt das mit.
-        explanation: Das Zeichen richtet sich nach dem ganzen Satz, nicht nach dem Wort „wann“.
       - type: vue-component
         id: text-trennen-zwei
         component: SatzKarten
         props:
+          ohneRahmen: true
           modus: zeichen
           zeichen: [".", "?", "!"]
           plaene: [satzende-text]
@@ -157,8 +126,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die Frage dieses Kapitels kommt in deine Satzzeichen-Checkliste. Sie wächst mit jedem Kapitel. Die neue Frage steht unten
-          mit einem Etikett.
+          Die Frage dieses Kapitels kommt in deine Satzzeichen-Checkliste. Du stellst sie später an jeden Text. Die neue
+          Frage steht unten mit einem Etikett.
       - type: vue-component
         id: checkliste-anzeige-1
         component: ChecklisteAnzeige
@@ -170,27 +139,39 @@ blocks:
           Die Satzzeichen-Checkliste hat eine Frage. 1. Steht am Ende jedes Satzes das Zeichen, das zu dem passt, was der Satz will? Sie ist neu.
   - type: section
     id: schreiben
-    title: Jetzt schreibst du
+    title: Jetzt du
     blocks:
-      - type: text
-        text: |
-          Zum Schluss des Kapitels schreibst du selbst und prüfst mit Frage 1.
       - type: open-task
-        id: satzende-eigene-saetze
+        id: satzende-nachricht
         task: |
-          Schreib drei eigene Sätze über deinen Nachmittag: eine Frage, eine ruhige Aufforderung mit Punkt und eine Aussage.
-          Prüfe danach jeden Satz mit Frage 1 deiner Checkliste.
+          Dein kleiner Bruder Ben hat eine Nachricht an Oma ins Handy diktiert. Das Handy hat keine Zeichen gesetzt.
+
+          1. Schreib die Nachricht mit Zeichen und großen Satzanfängen auf.
+          2. Ben fragt: „Warum nicht ‚Theater mit Opa‘? Und warum am Schluss kein Punkt?“ Erkläre es ihm.
+        material:
+          - type: text
+            text: |
+              **Was du weißt:** Ben spielt am Samstag im Schultheater. Opa muss an dem Tag arbeiten. Ben weiß noch nicht,
+              ob Oma kommt, und braucht ihre Antwort, weil er eine Karte für sie holen muss.
+
+              **Die Nachricht:** „am Samstag spiele ich Theater mit Opa kannst du nicht kommen er muss arbeiten du kommst
+              doch“
         points:
-          - { text: "Die Frage endet mit einem Fragezeichen.", source: /satzende/zeichen-am-ende/#regel }
           - {
-              text: "Die ruhige Aufforderung endet mit einem Punkt und verlangt etwas.",
+              text: "Nach „Theater“ ist der erste Satz zu Ende: Opa arbeitet am Samstag, er spielt nicht mit. „Mit Opa“ sagt, mit wem Oma nicht kommen kann.",
+              source: /satzende/saetze-trennen/#regel,
+            }
+          - {
+              text: "Nach „kommen“ und nach „arbeiten“ steht ein Punkt: Ben teilt Oma etwas mit und fragt sie hier nichts.",
               source: /satzende/zeichen-am-ende/#regel,
             }
-          - { text: "Die Aussage teilt etwas mit und endet mit einem Punkt.", source: /satzende/zeichen-am-ende/#regel }
-          - { text: "Jeder Satz beginnt mit einem großen Buchstaben.", kind: form }
+          - {
+              text: "Nach „du kommst doch“ steht ein Fragezeichen: Der Satz ist wie eine Mitteilung gebaut, aber Ben weiß es noch nicht und will eine Antwort.",
+              source: /satzende/zeichen-am-ende/#regel,
+            }
         solution: |
-          So kann es aussehen:
+          „Am Samstag spiele ich Theater. Mit Opa kannst du nicht kommen. Er muss arbeiten. Du kommst doch?“
 
-          - Kommst du heute mit in den Park?
-          - Bring bitte den Ball mit.
-          - Am Nachmittag scheint die Sonne.
+          Zu Ben: „Opa arbeitet, er spielt nicht mit dir Theater. ‚Mit Opa‘ gehört deshalb zum Satz über Omas Kommen.
+          Am Ende willst du etwas von Oma wissen, darum steht ein Fragezeichen, auch wenn der Satz wie eine Mitteilung
+          klingt.“

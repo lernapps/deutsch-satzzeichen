@@ -5,6 +5,9 @@ recap: deutsch/satzreihe-und-satzgefuege
 blocks:
   - type: text
     text: |
+      Bisher hast du Kommas zwischen Wörtern gesetzt. Jetzt stehen ganze Sätze nebeneinander, zum Beispiel, wenn du
+      erklärst, warum du zu spät kommst.
+
       Kannst du das schon? **Ich kann Satzreihen und Satzgefüge unterscheiden und selbst bilden.** Das ist der Baustein
       „Satzreihe und Satzgefüge“ der Lernlandkarte. Hier die kurze Wiederholung.
 
@@ -27,7 +30,7 @@ blocks:
   - type: text
     text: |
       Das Komma zwischen gleichrangigen Hauptsätzen kennst du schon von der Aufzählung: Es ist dieselbe Reihung, nur
-      zwischen Sätzen. Die Seite [Gleichrangiges trennen](/aufzaehlung/gleichrangig/) zeigt die „und“-Probe.
+      zwischen Sätzen. Die Seite [Ein Name oder zwei?](/aufzaehlung/gleichrangig/) zeigt die „und“-Probe.
   - type: self-test
     question: Welcher Satz ist ein Satzgefüge?
     options:

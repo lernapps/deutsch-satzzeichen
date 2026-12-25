@@ -1,16 +1,75 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Welches Zeichen steht am Ende?
-description: "Die Satzart entscheidet, ob am Satzende ein Punkt, ein Fragezeichen oder ein Ausrufezeichen steht."
+description: "Am Satzende zeigt das Zeichen dem Leser, ob du etwas mitteilst, wissen willst oder verlangst."
 competencies: [satzschlusszeichen]
 blocks:
+  - type: text
+    text: |
+      Aussage, Frage und Aufforderung kannst du schon unterscheiden. Das brauchst du, sobald du jemandem schreibst: Beim
+      Lesen hört niemand deine Stimme. Ob du etwas weißt, wissen willst oder verlangst, muss am Geschriebenen zu erkennen sein.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Dreimal dieselben Wörter
     blocks:
       - type: text
         text: |
-          Unten liegt ein Satz als Karten. Am Ende liegt eine Lücke. Tippe sie an und wähle das Zeichen, das zum Satz
-          passt. Danach erklärt die Seite, wie du es erkennst.
+          Deine große Schwester legt dir einen Zettel hin. Es könnte einer von diesen dreien sein:
+
+          - Du räumst heute die Küche auf.
+          - Du räumst heute die Küche auf?
+          - Du räumst heute die Küche auf!
+      - type: single-choice
+        id: zettel-fund
+        text: Bei welchem Zettel wartet deine Schwester auf eine Antwort von dir?
+        options:
+          - text: Beim Zettel mit dem Punkt
+            correct: false
+            info: Der Punkt teilt etwas mit. Sie sagt, wie es sein wird, und fragt dich nichts.
+          - text: Beim Zettel mit dem Fragezeichen
+            correct: true
+            info: Das Fragezeichen macht aus den Wörtern eine Frage.
+          - text: Beim Zettel mit dem Ausrufezeichen
+            correct: false
+            info: Das Ausrufezeichen gibt Nachdruck. Sie verlangt etwas, eine Antwort fragt sie nicht ab.
+        explanation: Die Wörter und ihre Reihenfolge sind gleich. Nur das Zeichen sagt dir, ob du antworten oder anpacken sollst.
+  - type: section
+    id: regel
+    title: Was das Zeichen dem Leser sagt
+    blocks:
+      - type: text
+        text: |
+          Das Zeichen am Ende ist ein **Zaun**: Er schließt den Satz ab und zeigt, **was der Satz will**. Will er etwas
+          **mitteilen**, steht ein Punkt. Will er etwas **wissen**, steht ein Fragezeichen. Will er etwas **verlangen**,
+          steht ein Ausrufezeichen, oder ein Punkt, wenn es ruhig gemeint ist („Komm bitte morgen.“). Mit Nachdruck darf auch eine
+          Mitteilung ein Ausrufezeichen bekommen: „Wir haben gewonnen!“
+
+          Oft verrät schon der Bau, was der Satz will. Schau auf den **Pfosten**, das gebeugte Verb. Steht er an zweiter
+          Stelle, teilt der Satz meist etwas mit („Du räumst die Küche auf“). Steht er vorn („Räumst du die Küche auf“)
+          oder beginnt der Satz mit einem Fragewort („Wann räumst du auf“), ist es eine Frage. Steht er vorn in der
+          Befehlsform, ohne „du“ („Räum die Küche auf“), verlangt der Satz etwas.
+
+          Auf dem Zettel steht „räumst“ an zweiter Stelle, wie bei einer Mitteilung. Nur das Zeichen sagt dir hier, ob
+          deine Schwester fragt oder etwas verlangt.
+
+          Wer etwas als Frage baut, setzt ein Fragezeichen, auch wenn niemand
+          antworten soll.
+
+          In den Kartenaufgaben unten gibt es keinen Zettel und keine Lage. Nimm dort, was der Bau des Satzes zeigt.
+
+          **Merke:** Frag bei jedem Satz: Was will er von dem, der ihn liest?
+      - type: definition
+        term: Zaun
+        explanation: "Ein Zaun ist ein Satzzeichen. Er steht zwischen zwei Karten oder am Satzende und trennt oder schließt ab."
+      - type: definition
+        term: Pfosten
+        explanation: "Der Pfosten ist das gebeugte Verb eines Satzes. Es ändert sich mit dem, der etwas tut: ich räume, du räumst."
+      - type: definition
+        term: Karte
+        explanation: "Eine Karte ist ein Satzglied: Was beim Umstellen zusammenbleibt, ist eine Karte."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: ende-einstieg
         component: SatzKarten
@@ -34,43 +93,6 @@ blocks:
             - { answer: ["."], seed: 1 }
           rejected:
             - { answer: ["?"], seed: 1 }
-  - type: section
-    id: regel
-    title: Was will der Satz?
-    blocks:
-      - type: text
-        text: |
-          Das Zeichen am Ende ist ein Zaun, der den Satz abschließt. Welcher es ist, hängt davon ab, **was der Satz will**:
-          etwas **mitteilen**, etwas **wissen** oder etwas **verlangen**. Das zeigt der Pfosten, das gebeugte Verb, mit dem
-          ersten Wort des Satzes.
-      - type: table
-        caption: Das Zeichen am Satzende nach der Satzart
-        header: ["Der Satz will …", "Beispiel", "Zeichen am Ende"]
-        rows:
-          - [
-              "etwas mitteilen (Aussage)",
-              "Der Igel kauft einen Apfel.",
-              "Punkt (bei besonderem Nachdruck auch Ausrufezeichen)",
-            ]
-          - ["etwas wissen (Frage)", "Kauft der Igel einen Apfel? Was kauft der Igel?", "Fragezeichen"]
-          - ["etwas verlangen (Aufforderung)", "Kauf einen Apfel!", "Ausrufezeichen oder Punkt"]
-      - type: text
-        text: |
-          Ein **Ausrufezeichen** gibt dem Satz besonderen Nachdruck. Bei einer Aufforderung darfst du es setzen. Ein Punkt
-          ist auch richtig, wenn die Aufforderung ruhig gemeint ist: „Komm bitte morgen.“
-      - type: definition
-        term: Zaun
-        explanation: "Ein Zaun ist ein Satzzeichen (Fachwort: Satzzeichen). Er steht zwischen zwei Karten oder am Satzende und trennt oder schließt ab."
-      - type: definition
-        term: Pfosten
-        explanation: "Der Pfosten ist das gebeugte Verb eines Satzes (Fachwort: Prädikat). Ein einfacher Satz hat einen Pfosten."
-      - type: definition
-        term: Karte
-        explanation: "Eine Karte ist ein Satzglied (Fachwort: Satzglied). Was beim Umstellen zusammenbleibt, ist eine Karte."
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
       - type: vue-component
         id: ende-uebung
         component: SatzKarten
@@ -96,32 +118,46 @@ blocks:
             - { answer: ["?"], seed: 1 }
       - type: single-choice
         id: frage-oder-aussage
-        text: Welches Zeichen steht am Ende von „Wann fährt der Zug“?
+        text: "Du schreibst deinem Vater: „Wann holst du mich ab“. Welches Zeichen mit welcher Begründung passt?"
         options:
-          - text: Ausrufezeichen
+          - text: Punkt, weil „holst“ an zweiter Stelle steht
             correct: false
-            info: Ein Ausrufezeichen steht bei Nachdruck oder bei einer Aufforderung. Dieser Satz fordert nichts.
-          - text: Fragezeichen
+            info: Schau auch auf das erste Wort. „Wann“ fragt nach der Zeit.
+          - text: Ausrufezeichen, weil du abgeholt werden willst
+            correct: false
+            info: Du willst zwar abgeholt werden, aber der Satz fragt nach der Zeit. Er verlangt nichts.
+          - text: Fragezeichen, weil du mit „Wann“ eine Auskunft willst
             correct: true
-            info: „Wann“ ist ein Fragewort. Der Satz will etwas wissen. Darum steht am Ende ein Fragezeichen.
-          - text: Punkt
+            info: „Wann“ ist ein Fragewort. Du weißt die Zeit noch nicht.
+        explanation: Ein Fragewort am Anfang zeigt eine Frage, auch wenn das Verb an zweiter Stelle steht.
+      - type: single-choice
+        id: grenzfall-frage
+        text: Jemand stöhnt „Wer steht schon gern früh auf“ und erwartet keine Antwort. Welches Zeichen steht am Ende, und warum?
+        options:
+          - text: Fragezeichen, weil der Satz wie eine Frage gebaut ist
+            correct: true
+            info: Das Fragewort „wer“ steht vorn. Auch ohne Antwort ist es der Form nach eine Frage.
+          - text: Punkt, weil niemand antworten soll
             correct: false
-            info: Ein Punkt steht, wenn der Satz etwas mitteilt. Dieser Satz fragt aber.
-        explanation: Fragewort vorn und Pfosten an zweiter Stelle zeigen eine Ergänzungsfrage. Eine Frage endet mit einem Fragezeichen.
+            info: Der Satz klingt wie eine Meinung, hat aber die Form einer Frage mit dem Fragewort „wer“.
+          - text: Punkt, weil jemand nur stöhnt
+            correct: false
+            info: Das Stöhnen ändert den Bau nicht. Der Satz bleibt eine Frage.
+        explanation: Die Form des Satzes entscheidet, auch wenn niemand eine Antwort erwartet.
       - type: multiple-choice
-        id: punkt-moeglich
-        text: Bei welchen Sätzen ist ein Punkt am Ende richtig?
+        id: indirekte-frage
+        text: Bei welchen Sätzen steht am Ende ein Punkt?
         options:
-          - text: Wer hat den Ball
-            correct: false
-            info: „Wer“ ist ein Fragewort. Der Satz will etwas wissen.
-          - text: Bring mir bitte den Ball
+          - text: Die Oma will wissen, wann der Bus kommt
             correct: true
-            info: Eine ruhige Aufforderung darf mit einem Punkt enden.
-          - text: Liegt der Ball im Garten
+            info: Der ganze Satz teilt mit, was die Oma wissen will. Er stellt selbst keine Frage.
+          - text: Wann kommt der Bus heute an
             correct: false
-            info: Der Pfosten „liegt“ steht vorn, dahinter folgt das Subjekt. Der Satz fragt.
-          - text: Der Ball liegt im Garten
+            info: „Wann“ steht vorn, gleich danach der Pfosten. Der Satz fragt.
+          - text: Der Igel überlegt, ob er den Schirm mitnimmt
             correct: true
-            info: Der Satz teilt etwas mit.
-        explanation: Ein Punkt steht bei Mitteilungen und bei ruhigen Aufforderungen. Eine Frage endet mit einem Fragezeichen.
+            info: Der Satz sagt, was der Igel tut. Die Frage steckt nur im Teil hinter dem Komma.
+          - text: Nimmt der Igel heute den Schirm mit
+            correct: false
+            info: Der Pfosten steht vorn, dahinter das Subjekt. Der Satz fragt.
+        explanation: Das Zeichen richtet sich nach dem ganzen Satz, nicht nach einem Wort wie „wann“ oder „ob“.

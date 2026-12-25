@@ -1,16 +1,69 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Wie viele Pfosten hat der Satz?
-description: "Du zählst die gebeugten Verben und findest so, wo ein neuer Satz beginnt."
+title: Wo fängt der nächste Teil an?
+description: "Zwei gebeugte Verben mit eigenem Subjekt heißen zwei Teilsätze. Zwischen ihnen steht meist ein Komma."
 competencies: [komma-satzreihe-satzgefuege]
 blocks:
+  - type: text
+    text: |
+      Satzreihe und Satzgefüge hast du eben wiederholt. Schreibst du selbst eine Nachricht wie „Ich komme später, weil der
+      Bus ausfällt“, musst du die Grenze finden: wo ein Teil aufhört und der nächste anfängt. Dort steht das Komma.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Zweimal „und“
     blocks:
       - type: text
         text: |
-          Unten liegt ein Satz aus zwei Teilen. Die Karten mit dem dicken Rahmen sind Pfosten, gebeugte Verben. Setze
-          zwischen die Karten die Zeichen, die du für richtig hältst. Danach erklärt die Seite die Frage dahinter.
+          Zwei Sätze:
+
+          - Die Maus singt und tanzt.
+          - Die Maus singt, und der Frosch tanzt.
+      - type: single-choice
+        id: und-fund
+        text: Beide Sätze haben zwei Verben und ein „und“. Was ist im zweiten anders?
+        options:
+          - text: Er ist länger als der erste
+            correct: false
+            info: Die Länge entscheidet nie über ein Komma.
+          - text: Er hat noch ein drittes Verb
+            correct: false
+            info: Zähle nach, „singt“ und „tanzt“.
+          - text: Er hat ein zweites Subjekt
+            correct: true
+            info: Nicht die Maus tanzt, sondern der Frosch.
+        explanation: Im zweiten Satz hat jedes Verb sein eigenes Subjekt. Das sind zwei Teile, und zwischen ihnen darf ein Komma stehen.
+  - type: section
+    id: regel
+    title: Zwei Pfosten, zwei Teilsätze
+    blocks:
+      - type: text
+        text: |
+          Hat ein Satz einen zweiten **Pfosten** mit **eigenem Subjekt**, besteht er aus zwei **Teilsätzen**, und zwischen
+          ihnen steht meist ein Zaun. „Die Maus singt und tanzt“ hat nur ein Subjekt, „die Maus“: ein Satz, kein Komma.
+          „der Frosch tanzt“ bringt ein neues Subjekt mit: ein zweiter Teilsatz.
+
+          Gebeugt ist ein Verb, wenn es sich mit dem Subjekt ändert: „ich komme“, „wir kommen“. In „Ich will kommen“ ändert
+          sich nur „will“. „kommen“ bleibt in der Grundform und ist kein Pfosten.
+
+          **Merke:** Zähle die Verben mit eigenem Subjekt. Jedes steht in einem eigenen Teilsatz.
+      - type: figure
+        image: images/pfosten-saetze.svg
+        alt: "Der Satz „Der Igel schläft, weil die Eule wacht.“ als Karten. Die Verben „schläft“ und „wacht“ haben einen dicken Rahmen, sie sind die Pfosten. Ein Komma steht zwischen den beiden Sätzen. Eine Klammer nennt den Hauptsatz mit dem ersten Pfosten und den Nebensatz mit dem zweiten."
+        caption: "Teilsätze können Haupt- oder Nebensätze sein."
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: definition
+        term: Teilsatz
+        explanation: Ein Teilsatz hat ein eigenes Subjekt und einen eigenen Pfosten. Ein Satz kann aus mehreren Teilsätzen bestehen.
+      - type: definition
+        term: Hauptsatz
+        explanation: Ein Hauptsatz kann allein stehen. Sein gebeugtes Verb steht an zweiter Stelle. Bei einer Entscheidungsfrage und bei einer Aufforderung steht es vorn.
+      - type: definition
+        term: Nebensatz
+        explanation: Ein Nebensatz hängt an einem anderen Satz. Er beginnt mit einem Einleitewort wie „weil“, „dass“ oder „wenn“, und sein gebeugtes Verb steht am Ende.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: pfosten-einstieg
         component: SatzKarten
@@ -34,49 +87,6 @@ blocks:
             - { answer: ["", "", ",", "", "", "."], seed: 1 }
           rejected:
             - { answer: ["", "", "", "", "", "."], seed: 1 }
-  - type: section
-    id: regel
-    title: Zwei Pfosten, zwei Teilsätze
-    blocks:
-      - type: text
-        text: |
-          Zu jedem Teilsatz gehört ein Pfosten. Hat ein Satz einen zweiten Pfosten mit **eigenem Subjekt**, besteht er aus zwei **Teilsätzen**,
-          und zwischen zwei Teilsätzen steht meist ein Zaun. Die Frage an den Satz heißt darum: **Wie viele gebeugte
-          Verben mit eigenem Subjekt hat der Satz? Wo beginnt ein neuer Teilsatz?**
-
-          Gebeugt ist ein Verb, wenn es sich mit dem Subjekt ändert: „ich komme“, „du kommst“, „wir kommen“. In „Ich will
-          kommen“ ändert sich nur „will“. „kommen“ bleibt in der Grundform und ist kein Pfosten.
-      - type: figure
-        image: images/pfosten-saetze.svg
-        alt: "Der Satz „Der Igel schläft, weil die Eule wacht.“ als Karten. Die Verben „schläft“ und „wacht“ haben einen dicken Rahmen, sie sind die Pfosten. Ein Komma steht zwischen den beiden Sätzen. Eine Klammer nennt den Hauptsatz mit dem ersten Pfosten und den Nebensatz mit dem zweiten."
-        caption: "Zwei Pfosten, zwei Sätze: Zwischen ihnen steht ein Zaun."
-        source: eigene Zeichnung
-        licence: CC0-1.0
-      - type: table
-        caption: Pfosten zählen
-        header: ["Satz", "Gebeugte Verben", "Teile"]
-        rows:
-          - ["Der Igel schläft.", "schläft", "ein Satz"]
-          - [
-              "Der Igel schläft und träumt.",
-              "schläft, träumt",
-              "ein Satz ohne Teilsätze: zwei Verben, aber nur ein Subjekt",
-            ]
-          - ["Der Igel schläft, die Eule wacht.", "schläft, wacht", "zwei Teilsätze"]
-          - ["Der Igel schläft, weil die Eule wacht.", "schläft, wacht", "zwei Teilsätze: Haupt- und Nebensatz"]
-      - type: definition
-        term: Teilsatz
-        explanation: Ein Teilsatz hat ein eigenes Subjekt und einen eigenen Pfosten. Ein Satz kann aus mehreren Teilsätzen bestehen.
-      - type: definition
-        term: Hauptsatz
-        explanation: Ein Hauptsatz kann allein stehen. Sein gebeugtes Verb steht an zweiter Stelle. Bei einer Entscheidungsfrage und bei einer Aufforderung steht es vorn.
-      - type: definition
-        term: Nebensatz
-        explanation: Ein Nebensatz hängt an einem anderen Satz. Er beginnt mit einem Einleitewort wie „weil“, „dass“ oder „wenn“, und sein gebeugtes Verb steht am Ende.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
       - type: vue-component
         id: pfosten-finden
         component: SatzKarten
@@ -108,8 +118,8 @@ blocks:
           - answer: 1
             message: Du hast nur eines gefunden. Lies jeden Teil des Satzes einzeln. Jeder hat sein eigenes gebeugtes Verb.
           - answer: 3
-            message: Du hast ein Wort mitgezählt, das kein gebeugtes Verb ist. Prüfe jedes Verb. Passt es zu „er“?
-        explanation: „liest“ und „schnarcht“ sind gebeugt. Zwei Pfosten bedeuten zwei Sätze, die durch „und“ verbunden sind.
+            message: Du hast ein Wort mitgezählt, das kein gebeugtes Verb ist. Prüfe jedes Verb. Ändert es sich, wenn du „wir“ einsetzt?
+        explanation: „liest“ und „schnarcht“ sind gebeugt. Zwei Pfosten bedeuten zwei Teilsätze, die durch „und“ verbunden sind.
       - type: number
         id: pfosten-zaehlen-zwei
         text: Wie viele gebeugte Verben hat der Satz „Der Igel will heute früh schlafen gehen“?

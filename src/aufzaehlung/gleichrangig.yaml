@@ -1,20 +1,74 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Gleichrangiges trennen
-description: "Die „und“-Probe zeigt, wo in einer Aufzählung ein Komma steht und wo nicht."
+title: Ein Name oder zwei?
+description: "In einer Aufzählung zeigt das Komma, was zusammengehört. Die „und“-Probe findet die Stellen."
 competencies: [komma-aufzaehlung]
 blocks:
+  - type: text
+    text: |
+      Bei der wörtlichen Rede hast du gesehen, dass Kommas den Sinn verschieben. So ist es auch, wenn du mehrere Dinge oder
+      Namen hintereinander schreibst, auf einer Einladung, einem Einkaufszettel oder in einer Nachricht an deine Eltern.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Wie viele Teller?
     blocks:
       - type: text
         text: |
-          Unten liegt ein Satz als Karten. Die Karte mit dem dicken Rahmen ist der **Pfosten**, das gebeugte Verb.
-          Zwischen den Karten und am Ende liegen Lücken, jede mit einer Nummer. Tippe eine Lücke an. Dann werden die
-          Zeichen darunter anklickbar. Wähle ein Zeichen oder lass die Lücke leer.
+          Lea schreibt deinem Vater, mit wem sie zum Essen kommt:
 
-          Setz die Kommas und den Punkt, wo du sie für richtig hältst. Danach erklärt die Seite, woran du die Stellen
-          erkennst.
+          - **Fassung A:** Ich komme mit Anna, Lena und Ben.
+          - **Fassung B:** Ich komme mit Anna Lena und Ben.
+      - type: single-choice
+        id: teller-fund
+        text: Wie viele Teller deckt dein Vater bei Fassung A, Lea mitgezählt?
+        options:
+          - text: Zwei Teller
+            correct: false
+            info: Lea bringt mehrere Kinder mit. Zähle die Namen, die durch Komma oder „und“ getrennt sind.
+          - text: Drei Teller
+            correct: false
+            info: Das passt zu Fassung B. In Fassung A trennt ein Komma „Anna“ und „Lena“.
+          - text: Vier Teller
+            correct: true
+            info: Lea, Anna, Lena und Ben.
+        explanation: In A sind es drei Gäste und Lea. In B ist „Anna Lena“ ein Doppelname, also nur zwei Gäste und Lea.
+  - type: section
+    id: regel
+    title: "Die Probe: Passt „und“ dazwischen?"
+    blocks:
+      - type: text
+        text: |
+          „Anna“, „Lena“ und „Ben“ haben in Leas Satz dieselbe Aufgabe: Alle sagen, mit wem sie kommt. Sie sind
+          **gleichrangig**, und eine Reihe gleichrangiger Wörter oder Wortgruppen heißt **Aufzählung**. Ob zwei Karten
+          gleichrangig sind, zeigt die **„und“-Probe**: Passt „und“ dazwischen? „Anna und Lena und Ben“ passt, also sind es
+          drei.
+
+          Steht zwischen zwei gleichrangigen Teilen kein „und“ und kein „oder“, trennt sie ein **Komma**. Ohne Komma liest
+          man „Anna Lena“ als einen Namen. Steht „und“ oder „oder“ schon da, braucht es kein Komma: Diese
+          **Konjunktionen** verbinden selbst.
+
+          Die Aufzählung kann auch vor dem Pfosten stehen: „Der Igel, die Eule und der Hase kaufen Brot.“ Zwischen die
+          Aufzählung und den Pfosten kommt kein Komma.
+
+          **Merke:** Ein Komma steht, wo „und“ passt und noch nichts verbindet.
+      - type: figure
+        image: images/reihe-zaun.svg
+        alt: "Der Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ als Karten: Der Igel, kauft, Äpfel, Birnen, und, Nüsse. Ein Komma steht zwischen Äpfel und Birnen. Zwischen kauft und Äpfel steht nichts, weil „und“ dort nicht passt. Vor und nach „und“ steht kein Zeichen. Am Ende steht ein Punkt."
+        caption: Dieselbe Probe an Karten.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: definition
+        term: Aufzählung
+        explanation: Eine Aufzählung reiht gleichrangige Wörter oder Wortgruppen aneinander.
+      - type: definition
+        term: gleichrangig
+        explanation: Gleichrangige Wörter haben im Satz dieselbe Aufgabe. Du kannst „und“ zwischen sie setzen.
+      - type: definition
+        term: Konjunktion
+        explanation: Eine Konjunktion verbindet Wörter, Wortgruppen oder Sätze, zum Beispiel „und“, „oder“, „aber“ oder „weil“.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: aufzaehlung-woerter
         component: SatzKarten
@@ -37,46 +91,9 @@ blocks:
             - { answer: ["", "", ",", ",", "", "", "."], seed: 1 }
           rejected:
             - { answer: ["", "", "", ",", "", "", "."], seed: 1 }
-  - type: section
-    id: regel
-    title: "Die Probe: Passt „und“ dazwischen?"
-    blocks:
       - type: text
         text: |
-          Im Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ beantworten „Äpfel“, „Birnen“ und „Nüsse“ alle die Frage
-          „Was kauft der Igel?“. Sie haben im Satz dieselbe Aufgabe: Sie sind **gleichrangig**. Eine Reihe gleichrangiger
-          Wörter heißt **Aufzählung**.
-
-          Mit der **„und“-Probe** findest du Gleichrangiges: Setze „und“ zwischen zwei Karten. Passt es, sind die Karten
-          gleichrangig. Dann steht dort ein Zaun, ein **Komma**. Das gilt nur, wenn kein „und“ oder „oder“ schon dasteht.
-          Diese beiden Wörter sind **Konjunktionen**: Sie verbinden Wörter oder Sätze. Wo „und“ oder „oder“ verbindet,
-          steht kein Komma davor.
-
-          Eine Aufzählung kann auch vor dem Pfosten stehen: „Der Igel, die Eule und der Hase kaufen Brot.“ Zwischen die
-          Aufzählung und den Pfosten kommt kein Komma.
-      - type: figure
-        image: images/reihe-zaun.svg
-        alt: "Der Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ als Karten: Der Igel, kauft, Äpfel, Birnen, und, Nüsse. Ein Komma steht zwischen Äpfel und Birnen. Zwischen kauft und Äpfel steht nichts, weil „und“ dort nicht passt. Vor und nach „und“ steht kein Zeichen. Am Ende steht ein Punkt."
-        caption: Ein Zaun steht nur dort, wo „und“ passt und keine Konjunktion schon verbindet.
-        source: eigene Zeichnung
-        licence: CC0-1.0
-      - type: definition
-        term: Aufzählung
-        explanation: Eine Aufzählung reiht gleichrangige Wörter oder Wortgruppen aneinander.
-      - type: definition
-        term: gleichrangig
-        explanation: Gleichrangige Wörter haben im Satz dieselbe Aufgabe. Du kannst „und“ zwischen sie setzen.
-      - type: definition
-        term: Konjunktion
-        explanation: Eine Konjunktion verbindet Wörter, Wortgruppen oder Sätze, zum Beispiel „und“, „oder“, „aber“ oder „weil“.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
-      - type: text
-        text: |
-          Auch ganze Wortgruppen können gleichrangig sein. Eine Wortgruppe ist eine Karte, zum Beispiel „ein leises Klavier“.
-          Die „und“-Probe gilt für die ganze Karte.
+          Auch ganze Wortgruppen wie „ein leises Klavier“ können gleichrangig sein. Die „und“-Probe gilt für die ganze Karte.
       - type: vue-component
         id: aufzaehlung-gruppen
         component: SatzKarten
@@ -130,6 +147,3 @@ blocks:
             correct: true
             info: Vor „und“ steht kein Komma. „und“ verbindet „eine Mütze“ und „einen Hut“ schon.
         explanation: Zwischen gleichrangigen Karten steht ein Komma, wenn keine Konjunktion verbindet. Zwischen Verb und Objekt steht keins. Vor „und“ steht keins.
-      - type: text
-        text: |
-          Auf der nächsten Seite trennst du auch ganze Wortgruppen.

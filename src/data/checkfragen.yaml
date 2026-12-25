@@ -14,9 +14,9 @@
   nr: 3
   kapitel: 3
   text: Steht zwischen Gleichrangigem ohne „und“ oder „oder“ ein Komma, und steht kein Komma zu viel?
-  hinweis: Mit der „und“-Probe findest du Gleichrangiges. Zwischen Wörtern und Wortgruppen steht vor „und“ und „oder“ kein Komma. Zwischen zwei Hauptsätzen darf eines stehen.
+  hinweis: Mit der „und“-Probe findest du Gleichrangiges. Zwischen Wörtern und Wortgruppen steht vor „und“ und „oder“ kein Komma. Vor einem Gegensatz mit „aber“ oder „sondern“ steht eines. Um ganze Teilsätze geht es erst in Frage 4.
 - id: satz
   nr: 4
   kapitel: 4
-  text: Steht zwischen den Teilsätzen ein Komma, wo eines hingehört?
+  text: Steht zwischen den Teilsätzen ein Komma, wo eines hingehört, und keines, wo kein neuer Teilsatz beginnt?
   hinweis: Ein Teil mit eigenem Subjekt und eigenem Pfosten ist ein Teilsatz. Um jeden Nebensatz und zwischen Hauptsätzen steht ein Komma, nur vor „und“ und „oder“ zwischen Hauptsätzen ist es freiwillig.

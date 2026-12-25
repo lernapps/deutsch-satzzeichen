@@ -1,17 +1,59 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Einen Text mit der Checkliste prüfen
-description: "Mit den drei Fragen der Checkliste findest du Fehler in einem kurzen Text."
+title: Einen Aushang prüfen
+description: "Stell eine Frage nach der anderen an den ganzen Text, dann entgeht dir weniger."
 competencies: [komma-aufzaehlung]
 blocks:
+  - type: text
+    text: |
+      Jetzt kennst du Fragen zum Satzende, zur Rede und zur Aufzählung. Einen Aushang für das Klassenfest lesen viele Leute.
+      Darum prüfst du ihn, bevor er an die Tür kommt, und zwar so, dass dir nichts entgeht.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Findet Mia alles?
     blocks:
       - type: text
         text: |
-          Unten steht ein kurzer Text. In einigen Sätzen fehlt ein Zeichen oder steht eines zu viel. Lies den Text und
-          stelle jede Frage der Checkliste. Urteile: erfüllt oder nicht erfüllt. Wenn eine Frage nicht erfüllt ist, zeigst
-          du den Satz.
+          Der Entwurf für den Aushang:
+
+          Beim Fest gibt es Waffeln, Saft, und Lose. Wann beginnt es. Die Klasse ruft „Kommt alle!“
+
+          Mia liest ihn und achtet nur auf die Kommas in der Aufzählung.
+      - type: single-choice
+        id: fehlerarten-fund
+        text: Wie viele der Fehler im Entwurf findet Mia so?
+        options:
+          - text: Einen Fehler
+            correct: true
+            info: Das Komma vor „und“ fällt ihr auf. Nach den anderen Stellen fragt sie nicht.
+          - text: Alle drei Fehler
+            correct: false
+            info: Die Frage am Ende und die Rede liegen nicht in der Aufzählung.
+          - text: Keinen Fehler
+            correct: false
+            info: Vor „und“ steht ein Komma zu viel. Das sieht sie.
+        explanation: Es sind drei Fehler, an der Aufzählung, am Satzende und an der Rede. Jede Frage der Checkliste findet einen anderen.
+  - type: section
+    id: regel
+    title: Eine Frage nach der anderen
+    blocks:
+      - type: text
+        text: |
+          Wer alles auf einmal prüft, liest am Ende nur, was er ohnehin gemeint hat. Stell darum die Fragen deiner
+          Checkliste **nacheinander** und lies bei jeder Frage den ganzen Text neu. Bei Frage 1 schaust du nur auf die
+          Satzenden, bei Frage 2 nur auf die Rede, bei Frage 3 nur auf Aufzählungen.
+
+          Bei Frage 3 hilft die „und“-Probe: Passt „und“, und nichts verbindet, fehlt ein Komma. Steht ein Komma vor „und“
+          oder „oder“ zwischen Wörtern oder Wortgruppen, ist es zu viel. Zwischen zwei Hauptsätzen darf es dort stehen,
+          dazu kommst du im nächsten Kapitel.
+
+          **Merke:** Ein Durchgang, eine Frage.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: |
+          Urteile bei jeder Frage, ob der Text sie erfüllt, und zeig bei „nicht erfüllt“ den Satz.
       - type: vue-component
         id: checkliste-pruefen
         component: Checkliste
@@ -52,21 +94,6 @@ blocks:
                   },
                 seed: 1,
               }
-  - type: section
-    id: regel
-    title: So gehst du vor
-    blocks:
-      - type: text
-        text: |
-          Stelle die Fragen nacheinander. Lies den ganzen Text bei jeder Frage noch einmal und achte nur auf diese
-          eine Frage. So übersiehst du weniger.
-
-          Bei Frage 3 hilft dir die „und“-Probe: Setze „und“ zwischen zwei Teile. Passt es, und kein „und“ steht dort,
-          muss ein Komma stehen. Steht ein Komma vor „und“ oder „oder“ zwischen Wörtern oder Wortgruppen, ist es überflüssig. Zwischen zwei Hauptsätzen darf es stehen, dazu kommst du im nächsten Kapitel.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
       - type: vue-component
         id: fehler-aufzaehlung
         component: Fehlertext
@@ -134,32 +161,38 @@ blocks:
         explanation: Frage 1 prüft das Satzende, Frage 2 die Rede, Frage 3 die Aufzählung. Ein fehlerfreier Satz verletzt keine.
   - type: section
     id: schreiben
-    title: Jetzt schreibst du
+    title: Jetzt du
     blocks:
-      - type: text
-        text: |
-          Zum Schluss des Kapitels schreibst du selbst eine Aufzählung und prüfst mit Frage 3.
       - type: open-task
-        id: aufzaehlung-eigener-zettel
+        id: aushang-klassenfest
         task: |
-          Du packst für einen Ausflug. Schreib in einem Satz mindestens vier Dinge auf, die du mitnimmst, darunter eine Wortgruppe.
-          Schreib dann einen zweiten Satz mit „aber“ oder „sondern“.
+          Deine Klasse lädt die Eltern zum Fest ein. Schreib aus dem Notizzettel einen Aushang mit zwei bis drei ganzen
+          Sätzen: was es zu essen gibt und was die Gäste mitbringen sollen. Prüfe ihn danach mit allen drei Fragen.
+        material:
+          - type: text
+            text: |
+              **Notizzettel:**
+
+              - Waffeln mit heißen Kirschen
+              - Apfelsaft
+              - Obstspieße
+              - Popcorn: dieses Jahr nicht, dafür Brezeln
+              - mitbringen: Becher / Teller / Decke oder Sitzkissen (eins reicht)
         points:
           - {
-              text: "Zwischen gleichrangigen Wörtern und Wortgruppen ohne „und“ steht ein Komma.",
+              text: "Zwischen den Speisen steht ein Komma oder „und“, vor „und“ keines, und „Waffeln mit heißen Kirschen“ bleibt ohne Komma zusammen.",
               source: /aufzaehlung/gleichrangig/#regel,
             }
           - {
-              text: "Vor „und“ oder „oder“ steht in der Aufzählung kein Komma.",
+              text: "Beim Mitbringen steht zwischen Becher und Teller ein Komma, vor „und“ und vor „oder“ (Decke oder Sitzkissen) keines.",
               source: /aufzaehlung/gleichrangig/#regel,
             }
           - {
-              text: "Vor dem Gegensatz mit „aber“ oder „sondern“ steht ein Komma.",
+              text: "Popcorn und Brezeln stehen im Gegensatz, mit Komma davor: „kein Popcorn, sondern Brezeln“ oder mit „aber“.",
               source: /aufzaehlung/wortgruppen-und-oder/#regel,
             }
-          - { text: "Zwischen dem Pfosten und der Aufzählung steht kein Komma.", kind: form }
         solution: |
           So kann es aussehen:
 
-          - Ich packe eine Flasche Wasser, zwei Äpfel, ein Brot und meine Mütze ein.
-          - Ich nehme keinen Ball, sondern ein Seil mit.
+          Bei unserem Fest gibt es Apfelsaft, Obstspieße und Waffeln mit heißen Kirschen. Dieses Jahr gibt es kein Popcorn,
+          sondern Brezeln. Bitte bringt einen Becher, einen Teller und eine Decke oder ein Sitzkissen mit.

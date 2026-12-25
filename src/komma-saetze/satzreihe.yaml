@@ -1,16 +1,63 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Zwei Hauptsätze
-description: "Zwischen zwei Hauptsätzen steht ein Komma. Vor „und“ und „oder“ darf es stehen, muss aber nicht."
+title: Wer hilft hier?
+description: "Zwischen zwei Hauptsätzen steht ein Komma. Vor „und“ und „oder“ darf es fehlen, vor „aber“ und „denn“ nicht."
 competencies: [komma-satzreihe-satzgefuege]
 blocks:
+  - type: text
+    text: |
+      Teilsätze kannst du jetzt finden. Als Nächstes setzt du zwischen zwei Hauptsätze das Komma. Davon kann abhängen,
+      wer in deiner Nachricht gemeint ist.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Eine Antwort, zwei Bedeutungen
     blocks:
       - type: text
         text: |
-          Der Satz besteht aus zwei Hauptsätzen. Setze die Zeichen. Bei manchen Lücken sind zwei Antworten richtig. Die
-          Seite sagt dir danach, bei welchen.
+          Deine Mutter fragt, wer beim Tragen hilft. Du tippst: „ich helfe nicht mein Bruder hilft“. Zwei Fassungen mit
+          Zeichen:
+
+          - **Fassung A:** Ich helfe nicht, mein Bruder hilft.
+          - **Fassung B:** Ich helfe, nicht mein Bruder hilft.
+      - type: single-choice
+        id: wer-hilft-fund
+        text: Bei welcher Fassung darf dein Bruder sitzen bleiben?
+        options:
+          - text: Bei Fassung B
+            correct: true
+            info: In B hilfst du, und „nicht“ gehört zum Bruder.
+          - text: Bei Fassung A
+            correct: false
+            info: In A hilfst du nicht, und dein Bruder hilft.
+          - text: Bei keiner der beiden
+            correct: false
+            info: Die Fassungen sagen das Gegenteil. Lies jeden Teilsatz einzeln.
+        explanation: Die Wörter sind gleich. Das Komma zeigt, wo der erste Teilsatz endet, und damit, wohin „nicht“ gehört.
+  - type: section
+    id: regel
+    title: Wann steht das Komma?
+    blocks:
+      - type: text
+        text: |
+          Eine **Satzreihe** besteht aus Hauptsätzen. Sie sind gleichrangig wie die Glieder einer Aufzählung: Zwischen ihnen
+          steht ein **Komma**, außer „und“ oder „oder“ verbindet sie schon. In deiner Antwort entscheidet das Komma, ob
+          „nicht“ zum ersten oder zum zweiten Hauptsatz gehört.
+
+          Anders als bei Wörtern darf zwischen zwei Hauptsätzen auch vor „und“ und „oder“ ein Komma stehen, damit man
+          leichter liest. Du musst es nicht setzen. Vor **„aber“** und **„denn“** muss es stehen, denn diese Wörter sind
+          weder „und“ noch „oder“. Hat der zweite Teil kein eigenes Subjekt („Der Igel schläft und träumt“), ist er kein
+          zweiter Hauptsatz, und es steht kein Komma.
+
+          **Merke:** Zwischen Hauptsätzen steht ein Komma. Nur vor „und“ und „oder“ darf es fehlen.
+      - type: definition
+        term: Satzreihe
+        explanation: Eine Satzreihe besteht aus zwei oder mehr gleichrangigen Hauptsätzen. Zwischen ihnen steht meist ein Komma.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: |
+          Vor „und“ und „oder“ nimmt die Aufgabe beides an, mit und ohne Komma.
       - type: vue-component
         id: satzreihe-einstieg
         component: SatzKarten
@@ -35,54 +82,6 @@ blocks:
             - { answer: ["", "", ",", "", "", "!"], seed: 1 }
           rejected:
             - { answer: ["", "", "", "", "", "."], seed: 1 }
-  - type: section
-    id: regel
-    title: Wann steht das Komma?
-    blocks:
-      - type: text
-        text: |
-          Eine **Satzreihe** besteht aus zwei oder mehr Hauptsätzen. Die Hauptsätze sind gleichrangig, wie die Glieder
-          einer Aufzählung. Darum gilt hier eine ähnliche Regel wie bei der Aufzählung: Ein Zaun trennt sie, außer „und“ oder „oder“ verbindet sie
-          schon. Für Sätze fragt die Frage 4 deiner Checkliste, für Wörter und Wortgruppen die Frage 3.
-
-          Zwischen Hauptsätzen steht aber auch dann ein Komma, wenn **„aber“** oder **„denn“** sie verbindet. „aber“ und „denn“ sind
-          nicht „und“ oder „oder“: Bei ihnen ist das Komma nie freiwillig. Vor „und“ und „oder“ zwischen zwei Hauptsätzen darfst du ein
-          Komma setzen, damit man den Satz leichter liest. Du musst es nicht.
-      - type: table
-        caption: Das Komma zwischen zwei Hauptsätzen
-        header: ["Verbindung", "Beispiel", "Komma"]
-        rows:
-          - ["ohne Konjunktion", "Der Igel schläft, die Eule wacht.", "muss stehen"]
-          - ["aber, denn", "Der Igel schläft, denn die Eule wacht.", "muss stehen"]
-          - ["und, oder", "Der Igel schläft(,) und die Eule wacht.", "darf stehen, muss aber nicht"]
-          - ["und ohne zweites Subjekt", "Der Igel schläft und träumt.", "steht nicht"]
-      - type: definition
-        term: Satzreihe
-        explanation: Eine Satzreihe besteht aus zwei oder mehr gleichrangigen Hauptsätzen. Zwischen ihnen steht meist ein Komma.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
-      - type: multiple-choice
-        id: reihe-richtig
-        text: Welche Schreibungen sind richtig?
-        options:
-          - text: Der Igel schläft, und die Eule wacht.
-            correct: true
-            info: Zwischen Hauptsätzen darf das Komma vor „und“ stehen.
-          - text: Der Igel schläft und die Eule wacht.
-            correct: true
-            info: Das Komma vor „und“ ist zwischen Hauptsätzen freiwillig. Beide Schreibungen sind richtig.
-          - text: Der Igel schläft, denn die Eule wacht.
-            correct: true
-            info: Vor „denn“ steht ein Komma. „denn“ ist nicht „und“ oder „oder“.
-          - text: Der Igel schläft denn die Eule wacht.
-            correct: false
-            info: Zwischen zwei Hauptsätzen mit „denn“ fehlt das Komma. Zähle die Pfosten, „schläft“ und „wacht“.
-          - text: Bleibst du hier oder kommst du mit?
-            correct: true
-            info: Zwei Hauptsätze mit „oder“. Das Komma davor ist freiwillig.
-        explanation: Vor „und“ und „oder“ zwischen Hauptsätzen darf das Komma stehen, muss aber nicht. Vor „denn“ und „aber“ muss es stehen.
       - type: vue-component
         id: satzreihe-uebung
         component: SatzKarten
@@ -130,11 +129,26 @@ blocks:
             - { answer: ["", "", ",", "", "", "", "."], seed: 2 }
           rejected:
             - { answer: ["", "", "", "", "", "", "."], seed: 2 }
-      - type: true-false
-        id: denn-ohne-komma
-        text: Vor „denn“ zwischen zwei Hauptsätzen steht kein Komma, weil „denn“ wie „und“ verbindet.
-        answer: false
-        explanation: „denn“ ist nicht „und“ oder „oder“. Zwischen zwei Hauptsätzen mit „denn“ steht ein Komma.
+      - type: multiple-choice
+        id: reihe-richtig
+        text: Welche Schreibungen sind richtig?
+        options:
+          - text: Der Igel schläft, und die Eule wacht.
+            correct: true
+            info: Zwischen Hauptsätzen darf das Komma vor „und“ stehen.
+          - text: Der Igel schläft und die Eule wacht.
+            correct: true
+            info: Das Komma vor „und“ ist zwischen Hauptsätzen freiwillig. Beide Schreibungen sind richtig.
+          - text: Der Igel schläft, denn die Eule wacht.
+            correct: true
+            info: Vor „denn“ steht ein Komma. „denn“ ist nicht „und“ oder „oder“.
+          - text: Der Igel schläft denn die Eule wacht.
+            correct: false
+            info: Zwischen zwei Hauptsätzen mit „denn“ fehlt das Komma. Zähle die Pfosten, „schläft“ und „wacht“.
+          - text: Bleibst du hier oder kommst du mit?
+            correct: true
+            info: Zwei Hauptsätze mit „oder“. Das Komma davor ist freiwillig.
+        explanation: Vor „und“ und „oder“ zwischen Hauptsätzen darf das Komma stehen, muss aber nicht. Vor „denn“ und „aber“ muss es stehen.
       - type: number
         id: kommas-zaehlen
         text: Wie viele Kommas müssen in „Der Igel schläft denn die Eule wacht aber der Hase gähnt“ mindestens stehen?
