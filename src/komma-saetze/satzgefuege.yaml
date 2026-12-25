@@ -1,59 +1,50 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Haupt- und Nebensatz
-description: "Der Nebensatz steht hinten, vorn oder in der Mitte. Das Komma trennt ihn vom Hauptsatz, auf jeder Seite."
+title: Der Nebensatz wandert
+description: "Der Nebensatz steht hinten, vorn oder in der Mitte. An seinen Grenzen zum Hauptsatz steht ein Komma."
 competencies: [komma-satzreihe-satzgefuege]
 blocks:
+  - type: text
+    text: |
+      Zwischen zwei Hauptsätzen kennst du das Komma. Wenn du begründest („weil“) oder eine Bedingung nennst („wenn“), hängst
+      du einen Nebensatz an. Den kannst du vorn, hinten oder mitten in den Satz stellen, und das Komma zieht mit.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Wo stoßen die Pfosten zusammen?
     blocks:
       - type: text
         text: |
-          Der Satz besteht aus einem Hauptsatz und einem Nebensatz. Der Nebensatz beginnt mit einem Einleitewort wie
-          „weil“ oder „wenn“. Setze die Zeichen. Such den Teil, dessen Pfosten am Ende steht. Das ist der Nebensatz.
-      - type: vue-component
-        id: gefuege-einstieg
-        component: SatzKarten
-        props:
-          modus: zeichen
-          zeichen: [",", "."]
-          plaene: [zs-gefuege-hinten]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          bauplaene: { data: bauplaene }
-          satzpaare: { data: satzpaare }
-          gegensaetze: { data: gegensaetze }
-          redeverben: { data: redeverben }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { answer: ["", "", ",", "", "", "."], seed: 1 }
-          rejected:
-            - { answer: ["", "", "", "", "", "."], seed: 1 }
+          Dreimal ein Hund:
+
+          - Der Hund bellt, weil die Katze faucht.
+          - Weil die Katze faucht, bellt der Hund.
+          - Der Hund bleibt, weil es regnet, im Haus.
+      - type: single-choice
+        id: pfosten-treffen-fund
+        text: In welchem Satz stehen die beiden Pfosten direkt nebeneinander, nur durch das Komma getrennt?
+        options:
+          - text: im ersten Satz
+            correct: false
+            info: Zwischen „bellt“ und „faucht“ stehen noch andere Wörter.
+          - text: im zweiten Satz
+            correct: true
+            info: „faucht, bellt“. Der Nebensatz endet, der Hauptsatz beginnt gleich mit seinem Pfosten.
+          - text: im dritten Satz
+            correct: false
+            info: „bleibt“ und „regnet“ sind durch „weil es“ getrennt.
+        explanation: Steht der Nebensatz vorn, endet er mit seinem Pfosten, und gleich danach kommt der Pfosten des Hauptsatzes.
   - type: section
     id: regel
     title: Der Nebensatz bekommt Zäune
     blocks:
       - type: text
         text: |
-          Ein **Nebensatz** ist an seinem Einleitewort (Fachwort: Konjunktion) und an seinem Verb am Ende zu erkennen. Er wird immer durch Komma
-          vom Hauptsatz getrennt. Ein Komma trennt ihn auf jeder Seite, auf der der Hauptsatz weitergeht:
+          Ein Nebensatz beginnt mit einem **Einleitewort** (Fachwort: Konjunktion) und endet mit seinem Pfosten. Genau an
+          diesen Grenzen steht das Komma, überall dort, wo der Hauptsatz weitergeht. Steht der Nebensatz **hinten**, steht
+          eines vor dem Einleitewort. Steht er **vorn**, steht eines hinter seinem Pfosten, darum treffen dort zwei Pfosten
+          aufeinander. Steht er **in der Mitte** wie beim Hund, der im Haus bleibt, ist er eingeschoben und braucht zwei.
+          Der häufigste Fehler ist, das zweite zu vergessen.
 
-          - Steht der Nebensatz **hinten**, steht ein Komma davor.
-          - Steht der Nebensatz **vorn**, steht ein Komma dahinter.
-          - Steht der Nebensatz **in der Mitte**, steht auf beiden Seiten ein Komma, wie bei einem eingeschobenen Satz. Der
-            typische Fehler ist, das zweite Komma zu vergessen.
-      - type: table
-        caption: Der Nebensatz an drei Stellen
-        header: ["Stellung", "Beispiel", "Kommas"]
-        rows:
-          - ["hinten", "Der Igel schläft, weil die Eule wacht.", "ein Komma davor"]
-          - ["vorn", "Weil die Eule wacht, schläft der Igel.", "ein Komma dahinter"]
-          - ["in der Mitte", "Der Igel bleibt, weil es regnet, im Haus.", "ein Komma davor und eines dahinter"]
+          **Merke:** Wo der Nebensatz an den Hauptsatz grenzt, steht ein Komma.
       - type: definition
         term: Satzgefüge
         explanation: Ein Satzgefüge besteht aus einem Hauptsatz und mindestens einem Nebensatz. Kommas trennen sie.
@@ -64,45 +55,6 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: single-choice
-        id: mitte-gefuege
-        text: Welcher Satz ist richtig geschrieben?
-        options:
-          - text: Der Hase bleibt, wenn es schneit, im Bau.
-            correct: true
-            info: Der Nebensatz steht in der Mitte des Hauptsatzes. Darum steht vor und nach ihm ein Komma.
-          - text: Der Hase bleibt, wenn es schneit im Bau.
-            correct: false
-            info: Das zweite Komma fehlt. Der Hauptsatz geht nach dem Nebensatz weiter.
-          - text: Der Hase bleibt wenn es schneit, im Bau.
-            correct: false
-            info: Das erste Komma fehlt. Vor dem Einleitewort „wenn“ beginnt der Nebensatz.
-        explanation: Steht ein Nebensatz in der Mitte, trennt ihn ein Komma auf beiden Seiten.
-      - type: number
-        id: dass-vorn
-        text: Wie viele Kommas fehlen in „Die Oma sagt dass der Hund bellt weil er Hunger hat“?
-        answer: 2
-        tolerance: 0
-        mistakes:
-          - answer: 1
-            message: Es gibt mehr als einen Nebensatz. Suche jedes Einleitewort und jedes Verb am Ende.
-          - answer: 3
-            message: Zwischen Subjekt und Pfosten steht kein Komma. Zähle nur die Grenzen zwischen den Teilsätzen.
-        explanation: „dass der Hund bellt“ und „weil er Hunger hat“ sind zwei Nebensätze. Vor jedem steht ein Komma.
-      - type: single-choice
-        id: als-komma
-        text: Welches Komma fehlt in „Als der Hund bellte lief die Katze weg“?
-        options:
-          - text: Nach „lief“
-            correct: false
-            info: „lief die Katze weg“ ist der Hauptsatz. Er wird nicht getrennt.
-          - text: Nach „bellte“
-            correct: true
-            info: Der Nebensatz mit „als“ steht vorn und endet mit seinem Verb „bellte“.
-          - text: Nach „Hund“
-            correct: false
-            info: „Als der Hund“ ist noch kein ganzer Teilsatz. Sein Verb kommt erst danach.
-        explanation: Steht der Nebensatz vorn, kommt das Komma hinter sein Verb.
       - type: vue-component
         id: gefuege-uebung
         component: SatzKarten
@@ -172,3 +124,66 @@ blocks:
             - { answer: ["", "", "", ",", "", "", "."], seed: 2 }
           rejected:
             - { answer: ["", "", "", "", "", "", "."], seed: 2 }
+      - type: single-choice
+        id: mitte-gefuege
+        text: Welcher Satz ist richtig geschrieben?
+        options:
+          - text: Der Hase bleibt, wenn es schneit, im Bau.
+            correct: true
+            info: Der Nebensatz steht in der Mitte des Hauptsatzes. Darum steht vor und nach ihm ein Komma.
+          - text: Der Hase bleibt, wenn es schneit im Bau.
+            correct: false
+            info: Das zweite Komma fehlt. Der Hauptsatz geht nach dem Nebensatz weiter.
+          - text: Der Hase bleibt wenn es schneit, im Bau.
+            correct: false
+            info: Das erste Komma fehlt. Vor dem Einleitewort „wenn“ beginnt der Nebensatz.
+        explanation: Steht ein Nebensatz in der Mitte, trennt ihn ein Komma auf beiden Seiten.
+      - type: number
+        id: dass-vorn
+        text: Wie viele Kommas fehlen in „Die Oma sagt dass der Hund bellt weil er Hunger hat“?
+        answer: 2
+        tolerance: 0
+        mistakes:
+          - answer: 1
+            message: Es gibt mehr als einen Nebensatz. Suche jedes Einleitewort und jedes Verb am Ende.
+          - answer: 3
+            message: Zwischen Subjekt und Pfosten steht kein Komma. Zähle nur die Grenzen zwischen den Teilsätzen.
+        explanation: „dass der Hund bellt“ und „weil er Hunger hat“ sind zwei Nebensätze. Vor jedem steht ein Komma.
+  - type: section
+    id: schreiben
+    title: Jetzt du
+    blocks:
+      - type: open-task
+        id: absage-trainer
+        task: |
+          Du kannst am Dienstag nicht zum Training. Schreib deinem Trainer Herrn Demir aus den Stichworten eine Nachricht in
+          drei bis vier ganzen Sätzen. Verbinde mindestens zweimal zwei Angaben zu einem Satz: einmal mit „weil“, einmal mit
+          „und“, „aber“ oder „denn“.
+        material:
+          - type: text
+            text: |
+              **Deine Stichworte:**
+
+              - Dienstag: ich fehle
+              - Grund: Zahnarzt
+              - Donnerstag: ich bin wieder da
+              - Trikot: Lena bringt es
+              - offen: Beginn am Donnerstag um fünf?
+        points:
+          - {
+              text: "Dass du fehlst und dass du zum Zahnarzt musst, hängt mit „weil“ zusammen, mit Komma vor „weil“ oder, wenn der „weil“-Satz vorn steht, hinter seinem Pfosten.",
+              source: /komma-saetze/satzgefuege/#regel,
+            }
+          - {
+              text: "Verbindest du zwei Hauptsätze, etwa zu Donnerstag und Trikot, steht vor „aber“ und „denn“ ein Komma. Vor „und“ darf es fehlen.",
+              source: /komma-saetze/satzreihe/#regel,
+            }
+          - {
+              text: "Deine offene Frage an Herrn Demir zur Uhrzeit endet mit einem Fragezeichen.",
+              source: /satzende/zeichen-am-ende/#regel,
+            }
+        solution: |
+          So kann es aussehen:
+
+          „Ich kann am Dienstag nicht zum Training kommen, weil ich zum Zahnarzt muss. Am Donnerstag bin ich wieder da, und
+          Lena bringt Ihnen mein Trikot. Beginnt das Training am Donnerstag um fünf?“

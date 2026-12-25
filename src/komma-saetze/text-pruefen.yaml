@@ -1,17 +1,69 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Einen ganzen Text prüfen
-description: "Mit allen vier Fragen der Satzzeichen-Checkliste prüfst du einen Text."
+description: "Vier Fragen, vier Durchgänge. Du änderst nur, was eine Frage verlangt."
 competencies: [komma-satzreihe-satzgefuege]
 blocks:
+  - type: text
+    text: |
+      Du kennst jetzt alle vier Fragen. Ein Text für andere, etwa ein Artikel in der Klassenzeitung, braucht sie alle. Und
+      manchmal sieht etwas nach einem Fehler aus und ist keiner.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Ein Satz, mehrere Regeln
     blocks:
       - type: text
         text: |
-          Du kennst jetzt vier Fragen. Mit ihnen prüfst du einen Text. Lies ihn bei jeder Frage noch einmal und achte nur
-          auf diese eine Frage. Urteile bei jeder Frage mit „erfüllt“ oder „nicht erfüllt“ und zeige bei „nicht erfüllt“
-          den Satz.
+          Im Bericht steht:
+
+          Lea fragt: „Kommst du, wenn du fertig bist?“
+      - type: single-choice
+        id: zwei-fragen-fund
+        text: Welches Zeichen steht hier wegen des Nebensatzes und nicht wegen der wörtlichen Rede?
+        options:
+          - text: der Doppelpunkt
+            correct: false
+            info: Er kündigt die Rede an.
+          - text: das Fragezeichen
+            correct: false
+            info: Es gehört zu dem, was Lea fragt.
+          - text: das Komma vor „wenn“
+            correct: true
+            info: Mit „wenn“ beginnt ein Nebensatz.
+        explanation: In einem Satz arbeiten mehrere Regeln zugleich. Darum prüfst du Frage für Frage.
+  - type: section
+    id: regel
+    title: Vier Fragen, vier Durchgänge
+    blocks:
+      - type: text
+        text: |
+          Jede Frage sieht nur ihre Zeichen. Frage 1 prüft, was jeder Satz will. Frage 2 prüft die wörtliche Rede am
+          Begleitsatz. Frage 3 prüft Aufzählungen mit der „und“-Probe, Frage 4 die Teilsätze an den Pfosten. In Leas Satz
+          findet Frage 2 Doppelpunkt und Anführungszeichen, Frage 4 das Komma vor „wenn“.
+
+          Nicht alles Ungewohnte ist falsch: Vor „und“ zwischen zwei Hauptsätzen darf ein Komma stehen oder fehlen.
+
+          **Merke:** Ändere ein Zeichen nur, wenn du sagen kannst, welche Frage es verlangt.
+  - type: section
+    id: rueckblick
+    title: Deine Checkliste ist fertig
+    blocks:
+      - type: text
+        text: |
+          Die vierte Frage steht unten mit einem Etikett.
+      - type: vue-component
+        id: checkliste-anzeige
+        component: ChecklisteAnzeige
+        props:
+          bisKapitel: 4
+          fragen: { data: checkfragen }
+          texte: { data: meldungen }
+        nojs: |
+          Die Satzzeichen-Checkliste hat vier Fragen. 1. Steht am Ende jedes Satzes das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den
+          Begleitsatz? 3. Steht zwischen Gleichrangigem ohne „und“ oder „oder“ ein Komma, und steht kein Komma zu viel? 4. Steht zwischen den Teilsätzen ein Komma, wo eines hingehört? Die vierte Frage ist neu.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: checkliste-text
         component: Checkliste
@@ -54,29 +106,6 @@ blocks:
                   },
                 seed: 1,
               }
-  - type: section
-    id: regel
-    title: Die Fragen im Überblick
-    blocks:
-      - type: text
-        text: |
-          Die vier Fragen gehören zusammen. Jede stellt eine Probe an den Text: das Satzende prüfst du an der Satzart, die
-          wörtliche Rede am Begleitsatz, die Aufzählung mit der „und“-Probe, die Sätze am Pfosten. Die neue Frage steht
-          unten.
-      - type: vue-component
-        id: checkliste-anzeige
-        component: ChecklisteAnzeige
-        props:
-          bisKapitel: 4
-          fragen: { data: checkfragen }
-          texte: { data: meldungen }
-        nojs: |
-          Die Satzzeichen-Checkliste hat vier Fragen. 1. Steht am Ende jedes Satzes das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den
-          Begleitsatz? 3. Steht zwischen Gleichrangigem ohne „und“ oder „oder“ ein Komma, und steht kein Komma zu viel? 4. Steht zwischen den Teilsätzen ein Komma, wo eines hingehört? Die vierte Frage ist neu.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
       - type: vue-component
         id: fehler-text
         component: Fehlertext
@@ -131,53 +160,45 @@ blocks:
         explanation: Zähle die Verben mit eigenem Subjekt. Vor jedem Nebensatz steht ein Komma, vor einem zweiten Verb ohne eigenes Subjekt nicht.
   - type: section
     id: schreiben
-    title: Jetzt schreibst du
+    title: Jetzt du
     blocks:
-      - type: text
-        text: |
-          Zum Schluss schreibst du selbst: erst zwei Sätze zu diesem Kapitel, dann einen eigenen Text mit allen vier Fragen.
       - type: open-task
-        id: saetze-verbinden
+        id: noah-artikel
         task: |
-          Verbinde „Es regnet“ und „Wir bleiben im Haus“ dreimal: mit „denn“, mit „weil“ hinten und mit „weil“ vorn.
-        points:
-          - { text: "Vor „denn“ steht ein Komma.", source: /komma-saetze/satzreihe/#regel }
-          - {
-              text: "Vor „weil“ steht ein Komma, wenn der Nebensatz hinten steht.",
-              source: /komma-saetze/satzgefuege/#regel,
-            }
-          - {
-              text: "Steht der Nebensatz vorn, steht das Komma hinter seinem Verb.",
-              source: /komma-saetze/satzgefuege/#regel,
-            }
-          - { text: "Im Nebensatz steht das gebeugte Verb am Ende.", source: /komma-saetze/pfosten-zaehlen/#regel }
-        solution: |
-          So kann es aussehen:
+          Noah hat für die Klassenzeitung geschrieben. Sein Freund Tim rät ihm: „Vor ‚und‘ darf nie ein Komma stehen. Streich
+          es!“
 
-          - Wir bleiben im Haus, denn es regnet.
-          - Wir bleiben im Haus, weil es regnet.
-          - Weil es regnet, bleiben wir im Haus.
-      - type: open-task
-        id: eigener-text
-        task: |
-          Schreib eine kleine Geschichte mit mindestens fünf Sätzen. Darin soll jemand sprechen, etwas aufgezählt werden und ein Nebensatz vorkommen.
-          Prüfe deinen Text danach viermal, je einmal mit einer Frage der Checkliste.
+          1. Schreib Noahs Text richtig auf.
+          2. Schreib Noah, was er von Tims Rat halten soll.
+        material:
+          - type: text
+            text: |
+              **Noahs Text:**
+
+              „Am Samstag war unser Flohmarkt. Wir haben Bücher, Spiele, und alte Schuhe verkauft. Frau Kaya rief „Alles muss
+              raus!“ Die Sonne schien, und wir hatten viele Gäste. Als es regnete packten wir schnell ein. Wer kommt
+              nächstes Jahr wieder.“
         points:
           - {
-              text: "Jeder Satz endet mit dem Zeichen, das zu dem passt, was er will.",
+              text: "In „Bücher, Spiele und alte Schuhe“ steht vor „und“ kein Komma, und nach „rief“ fehlt der Doppelpunkt.",
+              source: /aufzaehlung/gleichrangig/#regel,
+            }
+          - {
+              text: "Nach „Als es regnete“ fehlt ein Komma: Der Nebensatz steht vorn, „regnete“ und „packten“ treffen aufeinander.",
+              source: /komma-saetze/satzgefuege/#regel,
+            }
+          - {
+              text: "„Wer kommt nächstes Jahr wieder?“ bekommt ein Fragezeichen.",
               source: /satzende/zeichen-am-ende/#regel,
             }
           - {
-              text: "Bei der wörtlichen Rede stehen Anführungszeichen, Doppelpunkt oder Komma richtig.",
-              source: /woertliche-rede/zeichen-wandern/#regel,
+              text: "Tim hat nur für Aufzählungen recht: „Die Sonne schien, und wir hatten viele Gäste.“ sind zwei Hauptsätze, das Komma darf bleiben.",
+              source: /komma-saetze/satzreihe/#regel,
             }
-          - {
-              text: "In der Aufzählung stehen die Kommas, und vor „und“ steht keines.",
-              source: /aufzaehlung/gleichrangig/#regel,
-            }
-          - { text: "Vor oder nach jedem Nebensatz steht ein Komma.", source: /komma-saetze/satzgefuege/#regel }
-          - { text: "Die Sätze hängen zusammen und erzählen etwas.", kind: form }
         solution: |
-          So kann es aussehen:
+          „Am Samstag war unser Flohmarkt. Wir haben Bücher, Spiele und alte Schuhe verkauft. Frau Kaya rief: „Alles muss
+          raus!“ Die Sonne schien, und wir hatten viele Gäste. Als es regnete, packten wir schnell ein. Wer kommt nächstes
+          Jahr wieder?“
 
-          Am Samstag ging Tom in den Wald. Er nahm ein Brot, eine Flasche und eine Lampe mit. Plötzlich raschelte es, weil ein Igel im Laub wühlte. „Wer ist da?“, fragte Tom. Der Igel schnaufte nur.
+          Zu Noah: „Tim hat nicht ganz recht. In der Aufzählung steht vor ‚und‘ kein Komma. Bei ‚Die Sonne schien, und wir
+          hatten viele Gäste‘ verbindet ‚und‘ aber zwei Hauptsätze. Dort darfst du das Komma behalten.“

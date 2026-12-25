@@ -125,7 +125,7 @@ Umfang: nur Texte, Fragen und offene Aufgaben in `src/`. Quellen wie bisher (Amt
 - [x] Kapitel satzende (Muster): zeichen-am-ende, saetze-trennen, Wiederholung; ohne Sub-Agent
 - [x] Kapitel woertliche-rede: drei Seiten; ohne Sub-Agent
 - [x] Kapitel aufzaehlung: drei Seiten; ohne Sub-Agent
-- [ ] Kapitel komma-saetze: vier Seiten, Wiederholung; ohne Sub-Agent
+- [x] Kapitel komma-saetze: vier Seiten, Wiederholung; ohne Sub-Agent
 <!-- tasks: slices (4 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
