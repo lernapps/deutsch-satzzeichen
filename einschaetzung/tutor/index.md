@@ -55,24 +55,24 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Wörtliche Rede“
 
 - Selbsteinschätzung des Kapitels
-- „Der Begleitsatz steht vorn oder hinten“ · Aufgaben A7, A8, A9
+- „Wer hat was gesagt?“ · Aufgaben A7, A8, A9
 - „Der Begleitsatz steht in der Mitte“ · Aufgaben A10, A11, A12
-- „Die Zeichen wandern mit“ · Aufgaben A13, A14, A15
+- „Frage oder Ausruf in der Rede“ · Aufgaben A13, A14, A15
 
 ### Kapitel „Komma bei Aufzählungen“
 
 - Selbsteinschätzung des Kapitels
-- „Gleichrangiges trennen“ · Aufgaben A16, A17, A18
-- „Wortgruppen, „oder“ und Gegensatz“ · Aufgaben A19, A20
-- „Einen Text mit der Checkliste prüfen“ · Aufgaben A21, A22, A23
+- „Ein Name oder zwei?“ · Aufgaben A16, A17, A18
+- „Zur Wahl oder dagegen?“ · Aufgaben A19, A20
+- „Einen Aushang prüfen“ · Aufgaben A21, A22, A23
 
 ### Kapitel „Komma zwischen Sätzen“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Wie viele Pfosten hat der Satz?“ · Aufgaben A24, A25, A26
-- „Zwei Hauptsätze“ · Aufgaben A27, A28, A29
-- „Haupt- und Nebensatz“ · Aufgaben A30, A31, A32
+- „Wo fängt der nächste Teil an?“ · Aufgaben A24, A25, A26
+- „Wer hilft hier?“ · Aufgaben A27, A28, A29
+- „Der Nebensatz wandert“ · Aufgaben A30, A31, A32
 - „Einen ganzen Text prüfen“ · Aufgaben A33, A34, A35
 
 ## Die Aufgaben dieser Selbsteinschätzung
@@ -82,33 +82,33 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A3: Aufgabe frage-oder-aussage der Seite „Welches Zeichen steht am Ende?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe text-trennen der Seite „Wo endet ein Satz?“
 - A5: Aufgabe text-trennen der Seite „Wo endet ein Satz?“
-- A6: Aufgabe grenzfall-frage der Seite „Wo endet ein Satz?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A7: Aufgabe rede-uebung der Seite „Der Begleitsatz steht vorn oder hinten“
-- A8: Aufgabe rede-uebung der Seite „Der Begleitsatz steht vorn oder hinten“
-- A9: Aufgabe richtig-geschrieben der Seite „Der Begleitsatz steht vorn oder hinten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A6: Aufgabe umstellprobe der Seite „Wo endet ein Satz?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A7: Aufgabe rede-uebung der Seite „Wer hat was gesagt?“
+- A8: Aufgabe rede-uebung der Seite „Wer hat was gesagt?“
+- A9: Aufgabe richtig-geschrieben der Seite „Wer hat was gesagt?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A10: Aufgabe rede-gemischt-uebung der Seite „Der Begleitsatz steht in der Mitte“
 - A11: Aufgabe rede-gemischt-uebung der Seite „Der Begleitsatz steht in der Mitte“
 - A12: Aufgabe mitte-richtig der Seite „Der Begleitsatz steht in der Mitte“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A13: Aufgabe rede-arten-uebung der Seite „Die Zeichen wandern mit“
-- A14: Aufgabe rede-arten-uebung der Seite „Die Zeichen wandern mit“
-- A15: Aufgabe frage-hinten der Seite „Die Zeichen wandern mit“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A16: Aufgabe aufzaehlung-gruppen der Seite „Gleichrangiges trennen“
-- A17: Aufgabe aufzaehlung-gruppen der Seite „Gleichrangiges trennen“
-- A18: Aufgabe probe-und der Seite „Gleichrangiges trennen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A19: Aufgabe sondern-komma der Seite „Wortgruppen, „oder“ und Gegensatz“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A20: Aufgabe oder-wortgruppen der Seite „Wortgruppen, „oder“ und Gegensatz“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A21: Aufgabe fehler-aufzaehlung der Seite „Einen Text mit der Checkliste prüfen“
-- A22: Aufgabe fehler-aufzaehlung der Seite „Einen Text mit der Checkliste prüfen“
-- A23: Aufgabe checkliste-pruefen der Seite „Einen Text mit der Checkliste prüfen“
-- A24: Aufgabe pfosten-zaehlen-eins der Seite „Wie viele Pfosten hat der Satz?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A25: Aufgabe pfosten-finden der Seite „Wie viele Pfosten hat der Satz?“
-- A26: Aufgabe pfosten-und der Seite „Wie viele Pfosten hat der Satz?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A27: Aufgabe satzreihe-uebung der Seite „Zwei Hauptsätze“
-- A28: Aufgabe satzreihe-uebung der Seite „Zwei Hauptsätze“
-- A29: Aufgabe reihe-richtig der Seite „Zwei Hauptsätze“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A30: Aufgabe gefuege-uebung der Seite „Haupt- und Nebensatz“
-- A31: Aufgabe gefuege-uebung der Seite „Haupt- und Nebensatz“
-- A32: Aufgabe mitte-gefuege der Seite „Haupt- und Nebensatz“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A13: Aufgabe rede-arten-uebung der Seite „Frage oder Ausruf in der Rede“
+- A14: Aufgabe rede-arten-uebung der Seite „Frage oder Ausruf in der Rede“
+- A15: Aufgabe frage-hinten der Seite „Frage oder Ausruf in der Rede“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A16: Aufgabe aufzaehlung-gruppen der Seite „Ein Name oder zwei?“
+- A17: Aufgabe aufzaehlung-gruppen der Seite „Ein Name oder zwei?“
+- A18: Aufgabe probe-und der Seite „Ein Name oder zwei?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A19: Aufgabe sondern-komma der Seite „Zur Wahl oder dagegen?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A20: Aufgabe oder-wortgruppen der Seite „Zur Wahl oder dagegen?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A21: Aufgabe fehler-aufzaehlung der Seite „Einen Aushang prüfen“
+- A22: Aufgabe fehler-aufzaehlung der Seite „Einen Aushang prüfen“
+- A23: Aufgabe checkliste-pruefen der Seite „Einen Aushang prüfen“
+- A24: Aufgabe pfosten-zaehlen-eins der Seite „Wo fängt der nächste Teil an?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A25: Aufgabe pfosten-finden der Seite „Wo fängt der nächste Teil an?“
+- A26: Aufgabe pfosten-und der Seite „Wo fängt der nächste Teil an?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A27: Aufgabe satzreihe-uebung der Seite „Wer hilft hier?“
+- A28: Aufgabe satzreihe-uebung der Seite „Wer hilft hier?“
+- A29: Aufgabe reihe-richtig der Seite „Wer hilft hier?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A30: Aufgabe gefuege-uebung der Seite „Der Nebensatz wandert“
+- A31: Aufgabe gefuege-uebung der Seite „Der Nebensatz wandert“
+- A32: Aufgabe mitte-gefuege der Seite „Der Nebensatz wandert“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A33: Aufgabe fehler-text der Seite „Einen ganzen Text prüfen“
 - A34: Aufgabe fehler-text der Seite „Einen ganzen Text prüfen“
 - A35: Aufgabe checkliste-text der Seite „Einen ganzen Text prüfen“

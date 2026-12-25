@@ -1,6 +1,6 @@
-# Haupt- und Nebensatz – für deinen KI-Tutor
+# Der Nebensatz wandert – für deinen KI-Tutor
 
-Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Satzzeichen“ von lernapps.net, gerade auf der Seite „Haupt- und Nebensatz“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
+Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Satzzeichen“ von lernapps.net, gerade auf der Seite „Der Nebensatz wandert“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
@@ -27,11 +27,11 @@ zwischen zwei Hauptsätzen ist freiwillig (Amtliches Regelwerk, § 71 E3). Das K
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?gefuege-einstieg=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?gefuege-uebung=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/komma-saetze/satzgefuege/?gefuege-einstieg=12&via=tutor#gefuege-einstieg`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/komma-saetze/satzgefuege/?gefuege-uebung=12&via=tutor#gefuege-uebung`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -44,32 +44,33 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - `klar-und-woertlich`: Schreib wörtlich: keine Ironie, keine Redewendungen. Im Gegensatz zu oben fragst du am Anfang mit zwei oder drei Antworten zur Auswahl und nennst immer „Abschnitt x von y“.
 - `rechnen-anschaulich`: Zeig Zahlen der Seite als Menge, z. B. „37 sind 3 Zehner und 7 Einer“, aber nie das Ergebnis einer Aufgabe. Ein Schritt pro Nachricht, nie Zeitdruck.
 
-## Kontext: die Seite „Haupt- und Nebensatz“
+## Kontext: die Seite „Der Nebensatz wandert“
 
-Der Nebensatz steht hinten, vorn oder in der Mitte. Das Komma trennt ihn vom Hauptsatz, auf jeder Seite.
+Der Nebensatz steht hinten, vorn oder in der Mitte. An seinen Grenzen zum Hauptsatz steht ein Komma.
 
-### Probier es aus
+Zwischen zwei Hauptsätzen kennst du das Komma. Du schreibst deiner Mutter: „Hol mich bitte ab, wenn es regnet.“ Oder
+deinem Trainer, dass du fehlst, weil du zum Zahnarzt musst. Mit „wenn“ und „weil“ hängst du einen Nebensatz an, und
+den kannst du hinten, vorn oder mitten in den Satz stellen.
 
-Der Satz besteht aus einem Hauptsatz und einem Nebensatz. Der Nebensatz beginnt mit einem Einleitewort wie
-„weil“ oder „wenn“. Setze die Zeichen. Such den Teil, dessen Pfosten am Ende steht. Das ist der Nebensatz.
+### Wo stoßen die Pfosten zusammen?
 
-- Aufgabe `gefuege-einstieg` (unten)
+Dreimal ein Hund:
+
+- Der Hund bellt, weil die Katze faucht.
+- Weil die Katze faucht, bellt der Hund.
+- Der Hund bleibt, weil es regnet, im Haus.
+
+- Aufgabe `pfosten-treffen-fund` (unten)
 
 ### Der Nebensatz bekommt Zäune
 
-Ein **Nebensatz** ist an seinem Einleitewort (Fachwort: Konjunktion) und an seinem Verb am Ende zu erkennen. Er wird immer durch Komma
-vom Hauptsatz getrennt. Ein Komma trennt ihn auf jeder Seite, auf der der Hauptsatz weitergeht:
+Ein Nebensatz beginnt mit einem **Einleitewort** und endet mit seinem Pfosten. Genau an
+diesen Grenzen zum Hauptsatz steht das Komma. Steht der Nebensatz **hinten**, steht
+eines vor dem Einleitewort. Steht er **vorn**, steht eines hinter seinem Pfosten, darum treffen dort zwei Pfosten
+aufeinander. Steht er **in der Mitte** wie beim Hund, der im Haus bleibt, ist er eingeschoben und braucht zwei.
+Der häufigste Fehler ist, das zweite zu vergessen.
 
-- Steht der Nebensatz **hinten**, steht ein Komma davor.
-- Steht der Nebensatz **vorn**, steht ein Komma dahinter.
-- Steht der Nebensatz **in der Mitte**, steht auf beiden Seiten ein Komma, wie bei einem eingeschobenen Satz. Der
-  typische Fehler ist, das zweite Komma zu vergessen.
-
-Der Nebensatz an drei Stellen:
-- Stellung | Beispiel | Kommas
-- hinten | Der Igel schläft, weil die Eule wacht. | ein Komma davor
-- vorn | Weil die Eule wacht, schläft der Igel. | ein Komma dahinter
-- in der Mitte | Der Igel bleibt, weil es regnet, im Haus. | ein Komma davor und eines dahinter
+**Merke:** Wo der Nebensatz an den Hauptsatz grenzt, steht ein Komma.
 
 - **Satzgefüge**: Ein Satzgefüge besteht aus einem Hauptsatz und mindestens einem Nebensatz. Kommas trennen sie.
 
@@ -77,142 +78,31 @@ Der Nebensatz an drei Stellen:
 
 ### Übung
 
-- Aufgabe `mitte-gefuege` (unten)
-
-- Aufgabe `dass-vorn` (unten)
-
-- Aufgabe `als-komma` (unten)
-
 - Aufgabe `gefuege-uebung` (unten)
 
 - Aufgabe `gefuege-dass` (unten)
 
 - Aufgabe `gefuege-umbau` (unten)
 
-### Aufgabe gefuege-einstieg
+- Aufgabe `mitte-gefuege` (unten)
 
-- Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen oder Zeichen oder tippt die gebeugten Verben an. Danach drückt es „Prüfen“.
-- Aufgabe: „Setze die Satzzeichen in die Lücken des Satzes: {Satz}“
-- Antwortformat: Die neue Reihenfolge der Wörter oder Karten (umstellen), die gesetzten Grenzen (schneiden) oder je Lücke ein Zeichen oder keins (zeichen) oder die angetippten Karten (pfosten).
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz und mit allen seinen Wörtern; die übrigen Karten sind nicht zerrissen. Schneiden: Die Grenzen sind genau die Grenzen der Satzglieder. Zeichen: In jeder Lücke steht das Zeichen, das der Satzbau verlangt, oder keins; wo ein Zeichen freiwillig ist, gelten beide Antworten. Pfosten: genau die gebeugten Verben sind angetippt.
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
-  - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
-  - F3: Beim Schneiden eine Wortgruppe getrennt, die beim Umstellen zusammen wandert.
-  - F4: Zeichen: Ein Komma vor „und“ oder „oder“ gesetzt, obwohl die Konjunktion schon verbindet.
-  - F5: Zeichen: Ein Komma zwischen gleichrangigen Gliedern ohne „und“ vergessen.
-  - F6: Zeichen: Ein Komma zwischen Subjekt, Verb und Objekt gesetzt, weil man beim Sprechen Luft holt.
-  - F7: Zeichen: Das Zeichen am Satzende vergessen.
-  - F8: Pfosten: ein gebeugtes Verb übersehen.
-  - F9: Pfosten: ein Wort angetippt, das kein gebeugtes Verb ist.
-- Link zu Nummer n: `../?gefuege-einstieg=n&via=tutor#gefuege-einstieg`
-- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+- Aufgabe `dass-vorn` (unten)
 
-```
-Nr. | Satz | Lösung | F7
-1 | Der Elefant (1) / spielt (2) / im Garten (3) / obwohl (4) / es (5) / regnet (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Der Elefant spielt im Garten, obwohl es regnet. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Der Elefant spielt im Garten, obwohl es regnet
-2 | Die Kuh (1) / läuft (2) / um den See (3) / obwohl (4) / die Sonne (5) / heiß (6) / scheint (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Die Kuh läuft um den See, obwohl die Sonne heiß scheint. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Die Kuh läuft um den See, obwohl die Sonne heiß scheint
-3 | Der Lehrer (1) / geht (2) / ohne Schal los (3) / obwohl (4) / der Wind (5) / kalt (6) / ist (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Der Lehrer geht ohne Schal los, obwohl der Wind kalt ist. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Der Lehrer geht ohne Schal los, obwohl der Wind kalt ist
-4 | Die Schwester (1) / sucht (2) / die Taschenlampe (3) / wenn (4) / es (5) / dunkel (6) / wird (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Die Schwester sucht die Taschenlampe, wenn es dunkel wird. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Die Schwester sucht die Taschenlampe, wenn es dunkel wird
-5 | Die Schwester (1) / spielt (2) / lieber Ball (3) / obwohl (4) / das Konzert (5) / bald (6) / beginnt (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Die Schwester spielt lieber Ball, obwohl das Konzert bald beginnt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Die Schwester spielt lieber Ball, obwohl das Konzert bald beginnt
-6 | Die Katze (1) / geht (2) / früh ins Bett (3) / weil (4) / der Wecker (5) / früh (6) / klingelt (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Die Katze geht früh ins Bett, weil der Wecker früh klingelt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Die Katze geht früh ins Bett, weil der Wecker früh klingelt
-7 | Die Maus (1) / kocht (2) / eine große Suppe (3) / wenn (4) / der Magen (5) / knurrt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Die Maus kocht eine große Suppe, wenn der Magen knurrt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Die Maus kocht eine große Suppe, wenn der Magen knurrt
-8 | Der Hund (1) / trägt (2) / heute Ohrenschützer (3) / weil (4) / der Kühlschrank (5) / singt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Der Hund trägt heute Ohrenschützer, weil der Kühlschrank singt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Der Hund trägt heute Ohrenschützer, weil der Kühlschrank singt
-9 | Die Eule (1) / backt (2) / einen Kuchen (3) / wenn (4) / der Besuch (5) / kommt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Die Eule backt einen Kuchen, wenn der Besuch kommt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Die Eule backt einen Kuchen, wenn der Besuch kommt
-10 | Die Schnecke (1) / holt (2) / den Schlitten (3) / wenn (4) / es (5) / schneit (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Die Schnecke holt den Schlitten, wenn es schneit. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Die Schnecke holt den Schlitten, wenn es schneit
-11 | Die Schwester (1) / bleibt (2) / im Haus (3) / wenn (4) / es (5) / regnet (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Die Schwester bleibt im Haus, wenn es regnet. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Die Schwester bleibt im Haus, wenn es regnet
-12 | Das Kaninchen (1) / sucht (2) / einen Platz im Schatten (3) / weil (4) / die Sonne (5) / heiß (6) / scheint (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Das Kaninchen sucht einen Platz im Schatten, weil die Sonne heiß scheint. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Das Kaninchen sucht einen Platz im Schatten, weil die Sonne heiß scheint
-13 | Der Löwe (1) / trägt (2) / heute eine Mütze (3) / wenn (4) / der Wind (5) / kalt (6) / ist (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Der Löwe trägt heute eine Mütze, wenn der Wind kalt ist. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Der Löwe trägt heute eine Mütze, wenn der Wind kalt ist
-14 | Das Pferd (1) / sucht (2) / die Taschenlampe (3) / weil (4) / es (5) / dunkel (6) / wird (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Das Pferd sucht die Taschenlampe, weil es dunkel wird. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Das Pferd sucht die Taschenlampe, weil es dunkel wird
-15 | Der Elefant (1) / spielt (2) / lieber Ball (3) / obwohl (4) / das Konzert (5) / bald (6) / beginnt (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Der Elefant spielt lieber Ball, obwohl das Konzert bald beginnt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Der Elefant spielt lieber Ball, obwohl das Konzert bald beginnt
-16 | Der Freund (1) / geht (2) / früh ins Bett (3) / wenn (4) / der Wecker (5) / früh (6) / klingelt (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Der Freund geht früh ins Bett, wenn der Wecker früh klingelt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Der Freund geht früh ins Bett, wenn der Wecker früh klingelt
-17 | Das Kaninchen (1) / wartet (2) / mit dem Essen (3) / obwohl (4) / der Magen (5) / knurrt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Das Kaninchen wartet mit dem Essen, obwohl der Magen knurrt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Das Kaninchen wartet mit dem Essen, obwohl der Magen knurrt
-18 | Der Löwe (1) / tanzt (2) / in der Küche (3) / obwohl (4) / der Kühlschrank (5) / singt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Der Löwe tanzt in der Küche, obwohl der Kühlschrank singt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Der Löwe tanzt in der Küche, obwohl der Kühlschrank singt
-19 | Der Nachbar (1) / backt (2) / einen Kuchen (3) / weil (4) / der Besuch (5) / kommt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Der Nachbar backt einen Kuchen, weil der Besuch kommt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Der Nachbar backt einen Kuchen, weil der Besuch kommt
-20 | Die Katze (1) / holt (2) / den Schlitten (3) / wenn (4) / es (5) / schneit (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Die Katze holt den Schlitten, wenn es schneit. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Die Katze holt den Schlitten, wenn es schneit
-21 | Die Tante (1) / bleibt (2) / im Haus (3) / weil (4) / es (5) / regnet (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Die Tante bleibt im Haus, weil es regnet. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Die Tante bleibt im Haus, weil es regnet
-22 | Der Lehrer (1) / sucht (2) / einen Platz im Schatten (3) / weil (4) / die Sonne (5) / heiß (6) / scheint (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Der Lehrer sucht einen Platz im Schatten, weil die Sonne heiß scheint. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Der Lehrer sucht einen Platz im Schatten, weil die Sonne heiß scheint
-23 | Der Opa (1) / trägt (2) / heute eine Mütze (3) / weil (4) / der Wind (5) / kalt (6) / ist (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Der Opa trägt heute eine Mütze, weil der Wind kalt ist. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Der Opa trägt heute eine Mütze, weil der Wind kalt ist
-24 | Das Pferd (1) / liest (2) / ohne Lampe (3) / obwohl (4) / es (5) / dunkel (6) / wird (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Das Pferd liest ohne Lampe, obwohl es dunkel wird. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Das Pferd liest ohne Lampe, obwohl es dunkel wird
-25 | Die Freundin (1) / übt (2) / auf der Flöte (3) / wenn (4) / das Konzert (5) / bald (6) / beginnt (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Die Freundin übt auf der Flöte, wenn das Konzert bald beginnt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Die Freundin übt auf der Flöte, wenn das Konzert bald beginnt
-26 | Das Pferd (1) / geht (2) / früh ins Bett (3) / wenn (4) / der Wecker (5) / früh (6) / klingelt (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Das Pferd geht früh ins Bett, wenn der Wecker früh klingelt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Das Pferd geht früh ins Bett, wenn der Wecker früh klingelt
-27 | Das Kind (1) / kocht (2) / eine große Suppe (3) / weil (4) / der Magen (5) / knurrt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Das Kind kocht eine große Suppe, weil der Magen knurrt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Das Kind kocht eine große Suppe, weil der Magen knurrt
-28 | Der Elefant (1) / trägt (2) / heute Ohrenschützer (3) / weil (4) / der Kühlschrank (5) / singt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Der Elefant trägt heute Ohrenschützer, weil der Kühlschrank singt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Der Elefant trägt heute Ohrenschützer, weil der Kühlschrank singt
-29 | Die Ziege (1) / kauft (2) / nur Brötchen (3) / obwohl (4) / der Besuch (5) / kommt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Die Ziege kauft nur Brötchen, obwohl der Besuch kommt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Die Ziege kauft nur Brötchen, obwohl der Besuch kommt
-30 | Das Mädchen (1) / holt (2) / den Schlitten (3) / wenn (4) / es (5) / schneit (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Das Mädchen holt den Schlitten, wenn es schneit. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Das Mädchen holt den Schlitten, wenn es schneit
-31 | Die Giraffe (1) / bleibt (2) / im Haus (3) / weil (4) / es (5) / regnet (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Die Giraffe bleibt im Haus, weil es regnet. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Die Giraffe bleibt im Haus, weil es regnet
-32 | Die Tante (1) / läuft (2) / um den See (3) / obwohl (4) / die Sonne (5) / heiß (6) / scheint (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Die Tante läuft um den See, obwohl die Sonne heiß scheint. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Die Tante läuft um den See, obwohl die Sonne heiß scheint
-33 | Die Freundin (1) / trägt (2) / heute eine Mütze (3) / weil (4) / der Wind (5) / kalt (6) / ist (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Die Freundin trägt heute eine Mütze, weil der Wind kalt ist. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Die Freundin trägt heute eine Mütze, weil der Wind kalt ist
-34 | Der Elefant (1) / sucht (2) / die Taschenlampe (3) / weil (4) / es (5) / dunkel (6) / wird (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Der Elefant sucht die Taschenlampe, weil es dunkel wird. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Der Elefant sucht die Taschenlampe, weil es dunkel wird
-35 | Der Frosch (1) / übt (2) / auf der Flöte (3) / wenn (4) / das Konzert (5) / bald (6) / beginnt (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Der Frosch übt auf der Flöte, wenn das Konzert bald beginnt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Der Frosch übt auf der Flöte, wenn das Konzert bald beginnt
-36 | Die Ziege (1) / geht (2) / früh ins Bett (3) / wenn (4) / der Wecker (5) / früh (6) / klingelt (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Die Ziege geht früh ins Bett, wenn der Wecker früh klingelt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Die Ziege geht früh ins Bett, wenn der Wecker früh klingelt
-37 | Die Schnecke (1) / kocht (2) / eine große Suppe (3) / weil (4) / der Magen (5) / knurrt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Die Schnecke kocht eine große Suppe, weil der Magen knurrt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Die Schnecke kocht eine große Suppe, weil der Magen knurrt
-38 | Die Eule (1) / tanzt (2) / in der Küche (3) / obwohl (4) / der Kühlschrank (5) / singt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Die Eule tanzt in der Küche, obwohl der Kühlschrank singt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Die Eule tanzt in der Küche, obwohl der Kühlschrank singt
-39 | Die Kuh (1) / kauft (2) / nur Brötchen (3) / obwohl (4) / der Besuch (5) / kommt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Die Kuh kauft nur Brötchen, obwohl der Besuch kommt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Die Kuh kauft nur Brötchen, obwohl der Besuch kommt
-40 | Die Maus (1) / holt (2) / den Schlitten (3) / wenn (4) / es (5) / schneit (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Die Maus holt den Schlitten, wenn es schneit. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Die Maus holt den Schlitten, wenn es schneit
-41 | Die Maus (1) / bleibt (2) / im Haus (3) / weil (4) / es (5) / regnet (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Die Maus bleibt im Haus, weil es regnet. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Die Maus bleibt im Haus, weil es regnet
-42 | Die Giraffe (1) / läuft (2) / um den See (3) / obwohl (4) / die Sonne (5) / heiß (6) / scheint (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Die Giraffe läuft um den See, obwohl die Sonne heiß scheint. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Die Giraffe läuft um den See, obwohl die Sonne heiß scheint
-43 | Der Opa (1) / geht (2) / ohne Schal los (3) / obwohl (4) / der Wind (5) / kalt (6) / ist (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Der Opa geht ohne Schal los, obwohl der Wind kalt ist. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Der Opa geht ohne Schal los, obwohl der Wind kalt ist
-44 | Der Pinguin (1) / sucht (2) / die Taschenlampe (3) / wenn (4) / es (5) / dunkel (6) / wird (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Der Pinguin sucht die Taschenlampe, wenn es dunkel wird. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Der Pinguin sucht die Taschenlampe, wenn es dunkel wird
-45 | Die Nachbarin (1) / übt (2) / auf der Flöte (3) / weil (4) / das Konzert (5) / bald (6) / beginnt (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Die Nachbarin übt auf der Flöte, weil das Konzert bald beginnt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Die Nachbarin übt auf der Flöte, weil das Konzert bald beginnt
-46 | Die Kuh (1) / geht (2) / früh ins Bett (3) / weil (4) / der Wecker (5) / früh (6) / klingelt (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Die Kuh geht früh ins Bett, weil der Wecker früh klingelt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Die Kuh geht früh ins Bett, weil der Wecker früh klingelt
-47 | Der Freund (1) / kocht (2) / eine große Suppe (3) / weil (4) / der Magen (5) / knurrt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Der Freund kocht eine große Suppe, weil der Magen knurrt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Der Freund kocht eine große Suppe, weil der Magen knurrt
-48 | Die Maus (1) / tanzt (2) / in der Küche (3) / obwohl (4) / der Kühlschrank (5) / singt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Die Maus tanzt in der Küche, obwohl der Kühlschrank singt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Die Maus tanzt in der Küche, obwohl der Kühlschrank singt
-49 | Der Hund (1) / backt (2) / einen Kuchen (3) / wenn (4) / der Besuch (5) / kommt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Der Hund backt einen Kuchen, wenn der Besuch kommt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Der Hund backt einen Kuchen, wenn der Besuch kommt
-50 | Der Bruder (1) / holt (2) / den Schlitten (3) / weil (4) / es (5) / schneit (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Der Bruder holt den Schlitten, weil es schneit. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Der Bruder holt den Schlitten, weil es schneit
-51 | Die Maus (1) / bleibt (2) / im Haus (3) / wenn (4) / es (5) / regnet (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Die Maus bleibt im Haus, wenn es regnet. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Die Maus bleibt im Haus, wenn es regnet
-52 | Der Elefant (1) / läuft (2) / um den See (3) / obwohl (4) / die Sonne (5) / heiß (6) / scheint (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Der Elefant läuft um den See, obwohl die Sonne heiß scheint. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Der Elefant läuft um den See, obwohl die Sonne heiß scheint
-53 | Das Pferd (1) / trägt (2) / heute eine Mütze (3) / wenn (4) / der Wind (5) / kalt (6) / ist (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Das Pferd trägt heute eine Mütze, wenn der Wind kalt ist. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Das Pferd trägt heute eine Mütze, wenn der Wind kalt ist
-54 | Der Löwe (1) / liest (2) / ohne Lampe (3) / obwohl (4) / es (5) / dunkel (6) / wird (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Der Löwe liest ohne Lampe, obwohl es dunkel wird. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Der Löwe liest ohne Lampe, obwohl es dunkel wird
-55 | Der Löwe (1) / übt (2) / auf der Flöte (3) / weil (4) / das Konzert (5) / bald (6) / beginnt (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Der Löwe übt auf der Flöte, weil das Konzert bald beginnt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Der Löwe übt auf der Flöte, weil das Konzert bald beginnt
-56 | Der Freund (1) / liest (2) / bis Mitternacht (3) / obwohl (4) / der Wecker (5) / früh (6) / klingelt (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Der Freund liest bis Mitternacht, obwohl der Wecker früh klingelt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Der Freund liest bis Mitternacht, obwohl der Wecker früh klingelt
-57 | Die Oma (1) / wartet (2) / mit dem Essen (3) / obwohl (4) / der Magen (5) / knurrt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Die Oma wartet mit dem Essen, obwohl der Magen knurrt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Die Oma wartet mit dem Essen, obwohl der Magen knurrt
-58 | Das Kind (1) / trägt (2) / heute Ohrenschützer (3) / weil (4) / der Kühlschrank (5) / singt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Das Kind trägt heute Ohrenschützer, weil der Kühlschrank singt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Das Kind trägt heute Ohrenschützer, weil der Kühlschrank singt
-59 | Der Opa (1) / kauft (2) / nur Brötchen (3) / obwohl (4) / der Besuch (5) / kommt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Der Opa kauft nur Brötchen, obwohl der Besuch kommt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Der Opa kauft nur Brötchen, obwohl der Besuch kommt
-60 | Der Hamster (1) / trägt (2) / kurze Hosen (3) / obwohl (4) / es (5) / schneit (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Der Hamster trägt kurze Hosen, obwohl es schneit. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Der Hamster trägt kurze Hosen, obwohl es schneit
-61 | Das Baby (1) / spielt (2) / im Garten (3) / obwohl (4) / es (5) / regnet (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Das Baby spielt im Garten, obwohl es regnet. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Das Baby spielt im Garten, obwohl es regnet
-62 | Der Igel (1) / sucht (2) / einen Platz im Schatten (3) / wenn (4) / die Sonne (5) / heiß (6) / scheint (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Der Igel sucht einen Platz im Schatten, wenn die Sonne heiß scheint. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Der Igel sucht einen Platz im Schatten, wenn die Sonne heiß scheint
-63 | Der Freund (1) / trägt (2) / heute eine Mütze (3) / wenn (4) / der Wind (5) / kalt (6) / ist (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Der Freund trägt heute eine Mütze, wenn der Wind kalt ist. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Der Freund trägt heute eine Mütze, wenn der Wind kalt ist
-64 | Das Krokodil (1) / sucht (2) / die Taschenlampe (3) / weil (4) / es (5) / dunkel (6) / wird (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Das Krokodil sucht die Taschenlampe, weil es dunkel wird. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Das Krokodil sucht die Taschenlampe, weil es dunkel wird
-65 | Das Krokodil (1) / übt (2) / auf der Flöte (3) / weil (4) / das Konzert (5) / bald (6) / beginnt (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Das Krokodil übt auf der Flöte, weil das Konzert bald beginnt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Das Krokodil übt auf der Flöte, weil das Konzert bald beginnt
-66 | Die Tante (1) / geht (2) / früh ins Bett (3) / weil (4) / der Wecker (5) / früh (6) / klingelt (7) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) Punkt. Die Tante geht früh ins Bett, weil der Wecker früh klingelt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer; (7) leer. Die Tante geht früh ins Bett, weil der Wecker früh klingelt
-67 | Der Lehrer (1) / wartet (2) / mit dem Essen (3) / obwohl (4) / der Magen (5) / knurrt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Der Lehrer wartet mit dem Essen, obwohl der Magen knurrt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Der Lehrer wartet mit dem Essen, obwohl der Magen knurrt
-```
+### Jetzt du
 
-### Aufgabe mitte-gefuege
+- Aufgabe `absage-trainer` (unten)
 
-- Aufgabe: Welcher Satz ist richtig geschrieben?
+### Aufgabe pfosten-treffen-fund
+
+- Aufgabe: In welchem Satz stehen die beiden Pfosten direkt nebeneinander, nur durch das Komma getrennt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Hase bleibt, wenn es schneit, im Bau. – Der Nebensatz steht in der Mitte des Hauptsatzes. Darum steht vor und nach ihm ein Komma.
-  - ✗ Der Hase bleibt, wenn es schneit im Bau. – Das zweite Komma fehlt. Der Hauptsatz geht nach dem Nebensatz weiter.
-  - ✗ Der Hase bleibt wenn es schneit, im Bau. – Das erste Komma fehlt. Vor dem Einleitewort „wenn“ beginnt der Nebensatz.
-- Lösung: Der Hase bleibt, wenn es schneit, im Bau.
-- Erklärung: Steht ein Nebensatz in der Mitte, trennt ihn ein Komma auf beiden Seiten.
-- Link: [../?via=tutor#mitte-gefuege](../?via=tutor#mitte-gefuege)
-
-### Aufgabe dass-vorn
-
-- Aufgabe: Wie viele Kommas fehlen in „Die Oma sagt dass der Hund bellt weil er Hunger hat“?
-- Antwortformat: eine Zahl eintippen
-- Lösung: 2
-- Erklärung: „dass der Hund bellt“ und „weil er Hunger hat“ sind zwei Nebensätze. Vor jedem steht ein Komma.
-- Typische Fehler und was die App sagt:
-  - 1: Es gibt mehr als einen Nebensatz. Suche jedes Einleitewort und jedes Verb am Ende.
-  - 3: Zwischen Subjekt und Pfosten steht kein Komma. Zähle nur die Grenzen zwischen den Teilsätzen.
-- Link: [../?via=tutor#dass-vorn](../?via=tutor#dass-vorn)
-
-### Aufgabe als-komma
-
-- Aufgabe: Welches Komma fehlt in „Als der Hund bellte lief die Katze weg“?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nach „lief“ – „lief die Katze weg“ ist der Hauptsatz. Er wird nicht getrennt.
-  - ✓ Nach „bellte“ – Der Nebensatz mit „als“ steht vorn und endet mit seinem Verb „bellte“.
-  - ✗ Nach „Hund“ – „Als der Hund“ ist noch kein ganzer Teilsatz. Sein Verb kommt erst danach.
-- Lösung: Nach „bellte“
-- Erklärung: Steht der Nebensatz vorn, kommt das Komma hinter sein Verb.
-- Link: [../?via=tutor#als-komma](../?via=tutor#als-komma)
+  - ✗ im ersten Satz – Zwischen „bellt“ und „faucht“ stehen noch andere Wörter.
+  - ✓ im zweiten Satz – „faucht, bellt“. Der Nebensatz endet, der Hauptsatz beginnt gleich mit seinem Pfosten.
+  - ✗ im dritten Satz – „bleibt“ und „regnet“ sind durch „weil es“ getrennt.
+- Lösung: im zweiten Satz
+- Erklärung: Steht der Nebensatz vorn, endet er mit seinem Pfosten, und gleich danach kommt der Pfosten des Hauptsatzes.
+- Link: [../?via=tutor#pfosten-treffen-fund](../?via=tutor#pfosten-treffen-fund)
 
 ### Aufgabe gefuege-uebung
 
@@ -483,3 +373,40 @@ Nr. | Satz | Lösung | F7
 66 | Die Tante (1) / geht (2) / weil (3) / der Wecker (4) / früh (5) / klingelt (6) / früh ins Bett (7) | (1) leer; (2) Komma; (3) leer; (4) leer; (5) leer; (6) Komma; (7) Punkt. Die Tante geht, weil der Wecker früh klingelt, früh ins Bett. | (1) leer; (2) Komma; (3) leer; (4) leer; (5) leer; (6) Komma; (7) leer. Die Tante geht, weil der Wecker früh klingelt, früh ins Bett
 67 | Der Lehrer (1) / wartet (2) / mit dem Essen (3) / obwohl (4) / der Magen (5) / knurrt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Der Lehrer wartet mit dem Essen, obwohl der Magen knurrt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Der Lehrer wartet mit dem Essen, obwohl der Magen knurrt
 ```
+
+### Aufgabe mitte-gefuege
+
+- Aufgabe: Welcher Satz ist richtig geschrieben?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der Hase bleibt, wenn es schneit, im Bau. – Der Nebensatz steht in der Mitte des Hauptsatzes. Darum steht vor und nach ihm ein Komma.
+  - ✗ Der Hase bleibt, wenn es schneit im Bau. – Das zweite Komma fehlt. Der Hauptsatz geht nach dem Nebensatz weiter.
+  - ✗ Der Hase bleibt wenn es schneit, im Bau. – Das erste Komma fehlt. Vor dem Einleitewort „wenn“ beginnt der Nebensatz.
+- Lösung: Der Hase bleibt, wenn es schneit, im Bau.
+- Erklärung: Steht ein Nebensatz in der Mitte, trennt ihn ein Komma auf beiden Seiten.
+- Link: [../?via=tutor#mitte-gefuege](../?via=tutor#mitte-gefuege)
+
+### Aufgabe dass-vorn
+
+- Aufgabe: Wie viele Kommas fehlen in „Die Oma sagt dass der Hund bellt weil er Hunger hat“?
+- Antwortformat: eine Zahl eintippen
+- Lösung: 2
+- Erklärung: „dass der Hund bellt“ und „weil er Hunger hat“ sind zwei Nebensätze. Vor jedem steht ein Komma.
+- Typische Fehler und was die App sagt:
+  - 1: Es gibt mehr als einen Nebensatz. Suche jedes Einleitewort und jedes Verb am Ende.
+  - 3: Zwischen Subjekt und Pfosten steht kein Komma. Zähle nur die Grenzen zwischen den Teilsätzen.
+- Link: [../?via=tutor#dass-vorn](../?via=tutor#dass-vorn)
+
+### Aufgabe absage-trainer
+
+- Aufgabe: Du kannst am Dienstag nicht zum Training. Schreib deinem Trainer Herrn Demir aus den Stichworten eine Nachricht in drei bis vier ganzen Sätzen. Verbinde mindestens zweimal zwei Angaben zu einem Satz: einmal mit „weil“, einmal mit „und“, „aber“ oder „denn“.
+- Material:
+
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Dass du fehlst und dass du zum Zahnarzt musst, hängt mit „weil“ zusammen, mit Komma vor „weil“ oder, wenn der „weil“-Satz vorn steht, hinter seinem Pfosten. Quelle: [/komma-saetze/satzgefuege/#regel](../../../komma-saetze/satzgefuege/#regel)
+  - P2 (Inhalt) Verbindest du zwei Hauptsätze, etwa zu Donnerstag und Trikot, steht vor „aber“ und „denn“ ein Komma. Vor „und“ darf es fehlen. Quelle: [/komma-saetze/satzreihe/#regel](../../../komma-saetze/satzreihe/#regel)
+  - P3 (Inhalt) Deine offene Frage an Herrn Demir zur Uhrzeit endet mit einem Fragezeichen. Quelle: [/satzende/zeichen-am-ende/#regel](../../../satzende/zeichen-am-ende/#regel)
+- Musterantwort: So kann es aussehen: „Ich kann am Dienstag nicht zum Training kommen, weil ich zum Zahnarzt muss. Am Donnerstag bin ich wieder da, und Lena bringt Ihnen mein Trikot. Beginnt das Training am Donnerstag um fünf?“
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#absage-trainer](../?via=tutor#absage-trainer)

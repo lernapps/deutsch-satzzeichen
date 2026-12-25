@@ -55,34 +55,34 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Wörtliche Rede“
 
 - Selbsteinschätzung des Kapitels
-- „Der Begleitsatz steht vorn oder hinten“ · Aufgaben A1, A2, A3
+- „Wer hat was gesagt?“ · Aufgaben A1, A2, A3
 - „Der Begleitsatz steht in der Mitte“ · Aufgaben A4, A5, A6
-- „Die Zeichen wandern mit“ · Aufgaben A7, A8, A9
+- „Frage oder Ausruf in der Rede“ · Aufgaben A7, A8, A9
 
 ### Kapitel „Komma bei Aufzählungen“
 
 - Selbsteinschätzung des Kapitels
-- „Gleichrangiges trennen“
-- „Wortgruppen, „oder“ und Gegensatz“
-- „Einen Text mit der Checkliste prüfen“
+- „Ein Name oder zwei?“
+- „Zur Wahl oder dagegen?“
+- „Einen Aushang prüfen“
 
 ### Kapitel „Komma zwischen Sätzen“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Wie viele Pfosten hat der Satz?“
-- „Zwei Hauptsätze“
-- „Haupt- und Nebensatz“
+- „Wo fängt der nächste Teil an?“
+- „Wer hilft hier?“
+- „Der Nebensatz wandert“
 - „Einen ganzen Text prüfen“
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe rede-uebung der Seite „Der Begleitsatz steht vorn oder hinten“
-- A2: Aufgabe rede-uebung der Seite „Der Begleitsatz steht vorn oder hinten“
-- A3: Aufgabe richtig-geschrieben der Seite „Der Begleitsatz steht vorn oder hinten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A1: Aufgabe rede-uebung der Seite „Wer hat was gesagt?“
+- A2: Aufgabe rede-uebung der Seite „Wer hat was gesagt?“
+- A3: Aufgabe richtig-geschrieben der Seite „Wer hat was gesagt?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe rede-gemischt-uebung der Seite „Der Begleitsatz steht in der Mitte“
 - A5: Aufgabe rede-gemischt-uebung der Seite „Der Begleitsatz steht in der Mitte“
 - A6: Aufgabe mitte-richtig der Seite „Der Begleitsatz steht in der Mitte“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A7: Aufgabe rede-arten-uebung der Seite „Die Zeichen wandern mit“
-- A8: Aufgabe rede-arten-uebung der Seite „Die Zeichen wandern mit“
-- A9: Aufgabe frage-hinten der Seite „Die Zeichen wandern mit“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A7: Aufgabe rede-arten-uebung der Seite „Frage oder Ausruf in der Rede“
+- A8: Aufgabe rede-arten-uebung der Seite „Frage oder Ausruf in der Rede“
+- A9: Aufgabe frage-hinten der Seite „Frage oder Ausruf in der Rede“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

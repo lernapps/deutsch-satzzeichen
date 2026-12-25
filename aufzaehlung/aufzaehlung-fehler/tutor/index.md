@@ -1,6 +1,6 @@
-# Einen Text mit der Checkliste prüfen – für deinen KI-Tutor
+# Einen Aushang prüfen – für deinen KI-Tutor
 
-Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Satzzeichen“ von lernapps.net, gerade auf der Seite „Einen Text mit der Checkliste prüfen“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
+Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Satzzeichen“ von lernapps.net, gerade auf der Seite „Einen Aushang prüfen“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
@@ -44,27 +44,40 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - `klar-und-woertlich`: Schreib wörtlich: keine Ironie, keine Redewendungen. Im Gegensatz zu oben fragst du am Anfang mit zwei oder drei Antworten zur Auswahl und nennst immer „Abschnitt x von y“.
 - `rechnen-anschaulich`: Zeig Zahlen der Seite als Menge, z. B. „37 sind 3 Zehner und 7 Einer“, aber nie das Ergebnis einer Aufgabe. Ein Schritt pro Nachricht, nie Zeitdruck.
 
-## Kontext: die Seite „Einen Text mit der Checkliste prüfen“
+## Kontext: die Seite „Einen Aushang prüfen“
 
-Mit den drei Fragen der Checkliste findest du Fehler in einem kurzen Text.
+Stell eine Frage nach der anderen an den ganzen Text, dann entgeht dir weniger.
 
-### Probier es aus
+Jetzt kennst du Fragen zum Satzende, zur Rede und zur Aufzählung. Einen Aushang für das Klassenfest lesen viele Leute.
+Darum prüfst du ihn, bevor er an die Tür kommt, und zwar so, dass dir nichts entgeht.
 
-Unten steht ein kurzer Text. In einigen Sätzen fehlt ein Zeichen oder steht eines zu viel. Lies den Text und
-stelle jede Frage der Checkliste. Urteile: erfüllt oder nicht erfüllt. Wenn eine Frage nicht erfüllt ist, zeigst
-du den Satz.
+### Findet Mia alles?
 
-- Aufgabe `checkliste-pruefen` (unten)
+Der Entwurf für den Aushang:
 
-### So gehst du vor
+Beim Fest gibt es Waffeln, Saft, und Lose. Wann beginnt es. Die Klasse ruft „Kommt alle!“
 
-Stelle die Fragen nacheinander. Lies den ganzen Text bei jeder Frage noch einmal und achte nur auf diese
-eine Frage. So übersiehst du weniger.
+Mia liest ihn und achtet nur auf die Kommas in der Aufzählung.
 
-Bei Frage 3 hilft dir die „und“-Probe: Setze „und“ zwischen zwei Teile. Passt es, und kein „und“ steht dort,
-muss ein Komma stehen. Steht ein Komma vor „und“ oder „oder“ zwischen Wörtern oder Wortgruppen, ist es überflüssig. Zwischen zwei Hauptsätzen darf es stehen, dazu kommst du im nächsten Kapitel.
+- Aufgabe `fehlerarten-fund` (unten)
+
+### Eine Frage nach der anderen
+
+Wer alles auf einmal prüft, liest am Ende nur, was er ohnehin gemeint hat. Stell darum die Fragen deiner
+Checkliste **nacheinander** und lies bei jeder Frage den ganzen Text neu. Bei Frage 1 schaust du nur auf die
+Satzenden, bei Frage 2 nur auf die Rede, bei Frage 3 nur auf Aufzählungen.
+
+Bei Frage 3 hilft die „und“-Probe: Passt „und“, und nichts verbindet, fehlt ein Komma. Steht ein Komma vor „und“
+oder „oder“ zwischen Wörtern oder Wortgruppen, ist es zu viel. Zwischen zwei Hauptsätzen darf es dort stehen,
+dazu kommst du im nächsten Kapitel.
+
+**Merke:** Ein Durchgang, eine Frage.
 
 ### Übung
+
+Urteile bei jeder Frage, ob der Text sie erfüllt, und zeig bei „nicht erfüllt“ den Satz.
+
+- Aufgabe `checkliste-pruefen` (unten)
 
 - Aufgabe `fehler-aufzaehlung` (unten)
 
@@ -72,11 +85,21 @@ muss ein Komma stehen. Steht ein Komma vor „und“ oder „oder“ zwischen W�
 
 - Aufgabe `satz-frage` (unten)
 
-### Jetzt schreibst du
+### Jetzt du
 
-Zum Schluss des Kapitels schreibst du selbst eine Aufzählung und prüfst mit Frage 3.
+- Aufgabe `aushang-klassenfest` (unten)
 
-- Aufgabe `aufzaehlung-eigener-zettel` (unten)
+### Aufgabe fehlerarten-fund
+
+- Aufgabe: Wie viele der Fehler im Entwurf findet Mia so?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Einen Fehler – Das Komma vor „und“ fällt ihr auf. Nach den anderen Stellen fragt sie nicht.
+  - ✗ Alle drei Fehler – Die Frage am Ende und die Rede liegen nicht in der Aufzählung.
+  - ✗ Keinen Fehler – Vor „und“ steht ein Komma zu viel. Das sieht sie.
+- Lösung: Einen Fehler
+- Erklärung: Es sind drei Fehler, an der Aufzählung, am Satzende und an der Rede. Jede Frage der Checkliste findet einen anderen.
+- Link: [../?via=tutor#fehlerarten-fund](../?via=tutor#fehlerarten-fund)
 
 ### Aufgabe checkliste-pruefen
 
@@ -194,10 +217,7 @@ Nr. | Text | Lösung | F1 | F2 | F3
   - Nr. 19: An ein bis drei Stellen fehlt ein Zeichen, steht eines zu viel oder steht das falsche. Tippe das Wort an, hinter dem etwas nicht stimmt, und schreib es richtig. Das Baby gießt Rosen oder Kakteen. Die Nachbarin baut den Tisch, den Schrank, das Sofa, das Regal den Stuhl. Die Brüder streicheln Katzen, Eulen, Kaninchen. Die Oma ist müde, aber fröhlich. → Lösung: Satz 2: statt „Regal“ richtig „Regal,“.
   - Nr. 20: An ein bis drei Stellen fehlt ein Zeichen, steht eines zu viel oder steht das falsche. Tippe das Wort an, hinter dem etwas nicht stimmt, und schreib es richtig. Die Kuh findet das Klavier, oder die Suppe. Das Kind repariert Fahrräder, Lampen Gitarren oder Bilder. Der Freund, und die Oma holen einen Kuchen. Der Igel ist klein, doch mutig. → Lösung: Satz 1: statt „Klavier,“ richtig „Klavier“. Satz 2: statt „Lampen“ richtig „Lampen,“. Satz 3: statt „Freund,“ richtig „Freund“.
   - Nr. 21: An ein bis drei Stellen fehlt ein Zeichen, steht eines zu viel oder steht das falsche. Tippe das Wort an, hinter dem etwas nicht stimmt, und schreib es richtig. Ein Kind kauft Toaster Fahrräder, Äpfel oder Rucksäcke. Onkel malen keine Lampen, sondern Kakteen Die Kühe kochen, Möhren, Nudeln, Suppen. Igel suchen eine große Oma, eine starke Tante, einen grünen Regenschirm. → Lösung: Satz 1: statt „Toaster“ richtig „Toaster,“. Satz 2: statt „Kakteen“ richtig „Kakteen. oder Kakteen!“. Satz 3: statt „kochen,“ richtig „kochen“.
-  - Nr. 22: An ein bis drei Stellen fehlt ein Zeichen, steht eines zu viel oder steht das falsche. Tippe das Wort an, hinter dem etwas nicht stimmt, und schreib es richtig. Der Nachbar, die Schwester, die Nachbarin und der Opa holen den Rucksack. Die Onkel waschen eine freche Eule eine schnelle Maus, einen starken Hamster, einen alten Affen. Das Buch ist dick, aber spannend. Die Freunde bauen Stühle und Betten → Lösung: Satz 2: statt „Eule“ richtig „Eule,“. Satz 4: statt „Betten“ richtig „Betten. oder Betten!“.
-  - Nr. 23: An ein bis drei Stellen fehlt ein Zeichen, steht eines zu viel oder steht das falsche. Tippe das Wort an, hinter dem etwas nicht stimmt, und schreib es richtig. Onkel reparieren, ein grünes Sofa, ein hartes Fahrrad und eine schöne Mütze. Die Freundin, der Onkel, die Nachbarin und das Baby werfen den Hut. Die Oma ist müde, doch fröhlich. Ein Bruder malt eine freche Ziege und einen kleinen Ball. → Lösung: Satz 1: statt „reparieren,“ richtig „reparieren“.
-  - Nr. 24: An ein bis drei Stellen fehlt ein Zeichen, steht eines zu viel oder steht das falsche. Tippe das Wort an, hinter dem etwas nicht stimmt, und schreib es richtig. Die Onkel streicheln Pferde, Löwen, Hamster und Mäuse Die Nachbarin, die Schwester, die Lehrerin und die Oma lesen die Zeitung. Das Baby holt, ein kurzes Buch und ein schönes Fahrrad. Der Lehrer und der Opa reparieren den Schuh. → Lösung: Satz 1: statt „Mäuse“ richtig „Mäuse. oder Mäuse!“. Satz 3: statt „holt,“ richtig „holt“.
-- Hier stehen die Nummern 1 bis 24 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 21 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe komma-zu-viel-oder-fehlt
 
@@ -219,15 +239,16 @@ Nr. | Text | Lösung | F1 | F2 | F3
 - Erklärung: Frage 1 prüft das Satzende, Frage 2 die Rede, Frage 3 die Aufzählung. Ein fehlerfreier Satz verletzt keine.
 - Link: [../?via=tutor#satz-frage](../?via=tutor#satz-frage)
 
-### Aufgabe aufzaehlung-eigener-zettel
+### Aufgabe aushang-klassenfest
 
-- Aufgabe: Du packst für einen Ausflug. Schreib in einem Satz mindestens vier Dinge auf, die du mitnimmst, darunter eine Wortgruppe. Schreib dann einen zweiten Satz mit „aber“ oder „sondern“.
+- Aufgabe: Deine Klasse lädt die Eltern zum Fest ein. Schreib aus dem Notizzettel einen Aushang mit zwei bis drei ganzen Sätzen: was es zu essen gibt und was die Gäste mitbringen sollen. Prüfe ihn danach mit allen drei Fragen.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Zwischen gleichrangigen Wörtern und Wortgruppen ohne „und“ steht ein Komma. Quelle: [/aufzaehlung/gleichrangig/#regel](../../../aufzaehlung/gleichrangig/#regel)
-  - P2 (Inhalt) Vor „und“ oder „oder“ steht in der Aufzählung kein Komma. Quelle: [/aufzaehlung/gleichrangig/#regel](../../../aufzaehlung/gleichrangig/#regel)
-  - P3 (Inhalt) Vor dem Gegensatz mit „aber“ oder „sondern“ steht ein Komma. Quelle: [/aufzaehlung/wortgruppen-und-oder/#regel](../../../aufzaehlung/wortgruppen-und-oder/#regel)
-  - P4 (Form) Zwischen dem Pfosten und der Aufzählung steht kein Komma.
-- Musterantwort: So kann es aussehen: - Ich packe eine Flasche Wasser, zwei Äpfel, ein Brot und meine Mütze ein. - Ich nehme keinen Ball, sondern ein Seil mit.
+  - P1 (Inhalt) Zwischen den Speisen steht ein Komma oder „und“, vor „und“ keines, und „Waffeln mit heißen Kirschen“ bleibt ohne Komma zusammen. Quelle: [/aufzaehlung/gleichrangig/#regel](../../../aufzaehlung/gleichrangig/#regel)
+  - P2 (Inhalt) Beim Mitbringen steht zwischen Becher und Teller ein Komma, vor „und“ und vor „oder“ (Decke oder Sitzkissen) keines. Quelle: [/aufzaehlung/gleichrangig/#regel](../../../aufzaehlung/gleichrangig/#regel)
+  - P3 (Inhalt) Popcorn und Brezeln stehen im Gegensatz, mit Komma davor: „kein Popcorn, sondern Brezeln“ oder mit „aber“. Quelle: [/aufzaehlung/wortgruppen-und-oder/#regel](../../../aufzaehlung/wortgruppen-und-oder/#regel)
+- Musterantwort: So kann es aussehen: Bei unserem Fest gibt es Apfelsaft, Obstspieße und Waffeln mit heißen Kirschen. Dieses Jahr gibt es kein Popcorn, sondern Brezeln. Bitte bringt einen Becher, einen Teller und eine Decke oder ein Sitzkissen mit.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#aufzaehlung-eigener-zettel](../?via=tutor#aufzaehlung-eigener-zettel)
+- Link: [../?via=tutor#aushang-klassenfest](../?via=tutor#aushang-klassenfest)

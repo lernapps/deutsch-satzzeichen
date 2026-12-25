@@ -1,6 +1,6 @@
-# Der Begleitsatz steht vorn oder hinten – für deinen KI-Tutor
+# Wer hat was gesagt? – für deinen KI-Tutor
 
-Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Satzzeichen“ von lernapps.net, gerade auf der Seite „Der Begleitsatz steht vorn oder hinten“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
+Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Satzzeichen“ von lernapps.net, gerade auf der Seite „Wer hat was gesagt?“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
@@ -44,45 +44,41 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - `klar-und-woertlich`: Schreib wörtlich: keine Ironie, keine Redewendungen. Im Gegensatz zu oben fragst du am Anfang mit zwei oder drei Antworten zur Auswahl und nennst immer „Abschnitt x von y“.
 - `rechnen-anschaulich`: Zeig Zahlen der Seite als Menge, z. B. „37 sind 3 Zehner und 7 Einer“, aber nie das Ergebnis einer Aufgabe. Ein Schritt pro Nachricht, nie Zeitdruck.
 
-## Kontext: die Seite „Der Begleitsatz steht vorn oder hinten“
+## Kontext: die Seite „Wer hat was gesagt?“
 
-Wörtliche Rede und Begleitsatz: Anführungszeichen, Doppelpunkt und Komma setzen, wenn der Begleitsatz vor oder hinter der Rede steht.
+Anführungszeichen, Doppelpunkt und Komma zeigen, wer spricht und was er sagt. Der Begleitsatz steht vorn oder hinten.
 
-### Probier es aus
+Bisher waren alle Sätze deine eigenen. Oft schreibst du aber auf, was jemand anderes gesagt hat: in einer
+Geschichte, in einem Bericht für die Klassenzeitung oder wenn du erzählst, was beim Training los war. Dann muss
+jeder erkennen, wer was gesagt hat.
 
-Wenn du aufschreibst, was jemand genau gesagt hat, ist das **wörtliche Rede**. Der **Begleitsatz** sagt, wer
-spricht, zum Beispiel „sagt der Igel“. In dieser App ist der Begleitsatz eine eigene Karte. Die Rede besteht aus mehreren
-Karten. Nicht in jede Lücke gehört ein Zeichen.
+### Wer steht im Tor?
 
-Setze die Zeichen in die Lücken. Du brauchst Anführungszeichen, den Doppelpunkt, das Komma und den Punkt. Tippe
-erst eine Lücke an und wähle dann ein oder mehrere Zeichen, eines nach dem anderen. Danach erklärt die Seite, woran
-du die Stellen erkennst.
+Im Klassenchat stehen dieselben Wörter in zwei Fassungen:
 
-- Aufgabe `rede-einstieg` (unten)
+- **Fassung A:** Der Trainer sagt: „Paul ist heute Torwart.“
+- **Fassung B:** „Der Trainer“, sagt Paul, „ist heute Torwart.“
 
-### Wo steht der Begleitsatz?
+- Aufgabe `torwart-fund` (unten)
 
-Die Rede steht immer zwischen **Anführungszeichen**: unten „ und oben “. Was zur Rede gehört, steht innerhalb.
-Was zum Begleitsatz gehört, steht außerhalb.
+### Rede und Begleitsatz
 
-**Der Begleitsatz steht vorn.** Er kündigt die Rede an. Danach steht ein **Doppelpunkt**. Die Rede beginnt mit „
-und endet mit dem Satzzeichen der Rede und “.
+Wenn du aufschreibst, was jemand genau gesagt hat, ist das **wörtliche Rede**. Die Wörter, die sagen, wer
+spricht, sind der **Begleitsatz**. Die Rede steht zwischen **Anführungszeichen** (unten „, oben “), der
+Begleitsatz steht außerhalb. Die **Weglassprobe** prüft das: Streich den Begleitsatz. Übrig bleibt genau das,
+was gesagt wurde. In Fassung A bleibt „Paul ist heute Torwart“, in Fassung B „Der Trainer ist heute Torwart“.
 
-**Der Begleitsatz steht hinten.** Dann geht der Satz nach der Rede weiter. Der Punkt der Rede fällt weg. Nach dem
-schließenden “ steht ein **Komma**. Erst am Ende des ganzen Satzes steht der Punkt.
+Die anderen Zeichen zeigen, wie der Satz weitergeht. Steht der Begleitsatz **vorn**, kündigt er die Rede an.
+Darum folgt ein **Doppelpunkt**, die Rede beginnt groß, und ihr Punkt steht noch vor dem “. Steht der
+Begleitsatz **hinten**, ist der Satz nach der Rede noch nicht zu Ende. Darum fällt der Punkt der Rede weg,
+nach dem “ steht ein **Komma**, und der Punkt kommt erst ganz am Schluss: „Paul ist heute Torwart“, sagt der
+Trainer. Steht er in der Mitte wie in Fassung B, schaust du dir das auf der nächsten Seite an.
 
-**Groß oder klein?** Die Rede nach dem Doppelpunkt beginnt groß. Der Begleitsatz hinter der Rede beginnt klein,
-auch nach einem Frage- oder Ausrufezeichen: „Kommst du?“, fragt der Igel.
+Anführungszeichen stehen nur um Wörter, die genau so gesagt wurden. Erzählst du mit „dass“ weiter, gibst du nur
+den Inhalt wieder, ohne Anführungszeichen: Der Trainer sagt, dass Paul heute Torwart ist. Und aus „ich“ wird
+„er“ oder „sie“: Ruft Paul „Ich komme!“, erzählst du, dass er kommt.
 
-**Die Weglassprobe:** Streich den Begleitsatz. Was dann noch gesagt wird, ist die Rede und gehört in die
-Anführungszeichen. Der Begleitsatz steht außerhalb.
-
-Zeichen bei wörtlicher Rede, wenn der Begleitsatz vorn oder hinten steht:
-- Begleitsatz | So sieht der Satz aus | Zeichen
-- vorn | Der Igel sagt: „Ich komme morgen.“ | Doppelpunkt, „ vor der Rede, Punkt der Rede und “
-- hinten | „Ich komme morgen“, sagt der Igel. | „ vor der Rede, “ und Komma danach, Punkt nur am Ende
-
-Bild: Drei Zeilen aus Karten. Vorn: „Der Igel sagt“, Doppelpunkt, dann die Rede in Anführungszeichen mit Punkt. Hinten: die Rede in Anführungszeichen ohne Punkt, ein Komma, „sagt der Igel“ und ein Punkt. In der Mitte: „Ich komme“, Komma, „sagt der Igel“, Komma, „morgen.“. Der Begleitsatz hat einen gestrichelten Rahmen. Bildunterschrift: Der Begleitsatz (gestrichelt) vorn und hinten. Die Zeile „in der Mitte“ zeigt die nächste Seite.
+**Merke:** Frag zuerst: Welche Wörter hat jemand genau so gesagt? Nur die kommen in die Anführungszeichen.
 
 - **wörtliche Rede**: Wörtliche Rede gibt genau wieder, was jemand gesagt hat. Sie steht in Anführungszeichen.
 
@@ -90,13 +86,30 @@ Bild: Drei Zeilen aus Karten. Vorn: „Der Igel sagt“, Doppelpunkt, dann die R
 
 ### Übung
 
-- Aufgabe `richtig-geschrieben` (unten)
+In den Karten ist der Begleitsatz eine eigene Karte. Nicht in jede Lücke gehört ein Zeichen, und manche Lücke
+braucht zwei: Wähle sie nacheinander.
 
-- Aufgabe `vorn-erkennen` (unten)
+- Aufgabe `rede-einstieg` (unten)
 
 - Aufgabe `rede-uebung` (unten)
 
+- Aufgabe `richtig-geschrieben` (unten)
+
 - Aufgabe `weglassprobe` (unten)
+
+- Aufgabe `dass-ohne-zeichen` (unten)
+
+### Aufgabe torwart-fund
+
+- Aufgabe: Wer steht nach Fassung B im Tor?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Paul selbst – In Fassung B spricht Paul. Er redet über jemand anderen.
+  - ✓ Der Trainer – Paul sagt über den Trainer, dass dieser im Tor steht.
+  - ✗ Beide zusammen – Lies nur die Wörter in den Anführungszeichen. Dort kommt nur einer vor.
+- Lösung: Der Trainer
+- Erklärung: Die Wörter sind gleich. Die Anführungszeichen und Kommas zeigen, wer spricht und was er sagt.
+- Link: [../?via=tutor#torwart-fund](../?via=tutor#torwart-fund)
 
 ### Aufgabe rede-einstieg
 
@@ -188,31 +201,6 @@ Nr. | Satz | Lösung
 67 | (1) / Ein Opa (2) / holt (3) / Bilder (4) / sagt die Katze (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Ein Opa holt Bilder“, sagt die Katze.
 ```
 
-### Aufgabe richtig-geschrieben
-
-- Aufgabe: Welcher Satz ist richtig geschrieben?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Ich bin müde“ sagt die Eule. – Zwischen Rede und Begleitsatz fehlt ein Komma. Es trennt die beiden.
-  - ✗ „Ich bin müde.“, sagt die Eule. – Der Punkt der Rede fällt weg, wenn der Begleitsatz folgt. Der Satz endet erst nach dem Begleitsatz.
-  - ✓ „Ich bin müde“, sagt die Eule. – Die Rede ist geschlossen, danach folgt ein Komma und der Begleitsatz. Der Punkt steht am Ende.
-  - ✗ „Ich bin müde,“ sagt die Eule. – Das Komma gehört nicht zur Rede. Es steht nach dem schließenden Anführungszeichen.
-- Lösung: „Ich bin müde“, sagt die Eule.
-- Erklärung: Steht der Begleitsatz hinten, schließt die Rede ohne Punkt, dann folgt ein Komma.
-- Link: [../?via=tutor#richtig-geschrieben](../?via=tutor#richtig-geschrieben)
-
-### Aufgabe vorn-erkennen
-
-- Aufgabe: Die Eule sagt „Ich komme morgen.“ Was fehlt in diesem Satz?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Komma nach „sagt“ – Ein Komma trennt Rede und Begleitsatz, wenn der Begleitsatz hinten steht. Hier steht er vorn.
-  - ✓ Ein Doppelpunkt nach „sagt“ – Der Begleitsatz steht vorn und kündigt die Rede an. Darum steht danach ein Doppelpunkt.
-  - ✗ Ein Punkt nach „sagt“ – Der Begleitsatz ist noch nicht zu Ende. Er kündigt die Rede an. Ein Punkt beendet einen Satz.
-- Lösung: Ein Doppelpunkt nach „sagt“
-- Erklärung: Vor der Rede kündigt der Begleitsatz an, was kommt. Das zeigt der Doppelpunkt.
-- Link: [../?via=tutor#vorn-erkennen](../?via=tutor#vorn-erkennen)
-
 ### Aufgabe rede-uebung
 
 - Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen oder Zeichen oder tippt die gebeugten Verben an. Danach drückt es „Prüfen“.
@@ -303,6 +291,19 @@ Nr. | Satz | Lösung
 67 | (1) / Die Katze sagt (2) / Ein Opa (3) / holt (4) / Bilder (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Die Katze sagt: „Ein Opa holt Bilder.“
 ```
 
+### Aufgabe richtig-geschrieben
+
+- Aufgabe: Die Eule sagt, dass sie müde ist, und du schreibst ihre genauen Worte auf. Welcher Satz ist richtig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Ich bin müde“ sagt die Eule. – Zwischen Rede und Begleitsatz fehlt ein Komma. Es trennt die beiden.
+  - ✗ „Ich bin müde.“, sagt die Eule. – Der Punkt der Rede fällt weg, wenn der Begleitsatz folgt. Der Satz endet erst nach dem Begleitsatz.
+  - ✓ „Ich bin müde“, sagt die Eule. – Die Rede ist geschlossen, danach folgt ein Komma und der Begleitsatz. Der Punkt steht am Ende.
+  - ✗ „Ich bin müde,“ sagt die Eule. – Das Komma gehört nicht zur Rede. Es steht nach dem schließenden Anführungszeichen.
+- Lösung: „Ich bin müde“, sagt die Eule.
+- Erklärung: Steht der Begleitsatz hinten, schließt die Rede ohne Punkt, dann folgt ein Komma.
+- Link: [../?via=tutor#richtig-geschrieben](../?via=tutor#richtig-geschrieben)
+
 ### Aufgabe weglassprobe
 
 - Aufgabe: Prüfe mit der Weglassprobe: Bei welchen Sätzen stehen die Anführungszeichen richtig?
@@ -315,3 +316,15 @@ Nr. | Satz | Lösung
 - Lösung: Die Oma verspricht: „Morgen bringe ich Kuchen mit.“; „Morgen bringe ich Kuchen mit“, verspricht die Oma.
 - Erklärung: Die Weglassprobe trennt Rede und Begleitsatz. Nur die Rede steht zwischen den Anführungszeichen.
 - Link: [../?via=tutor#weglassprobe](../?via=tutor#weglassprobe)
+
+### Aufgabe dass-ohne-zeichen
+
+- Aufgabe: Mia hat gerufen: „Ich komme gleich!“ Du erzählst es deinem Vater mit „dass“ weiter. Wie ist es richtig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Mia hat gerufen, dass „sie gleich kommt“. – Diese Wörter hat Mia nicht gesagt. Sie hat „ich komme“ gesagt.
+  - ✓ Mia hat gerufen, dass sie gleich kommt. – Du gibst den Inhalt mit „dass“ weiter. Das sind nicht mehr Mias genaue Wörter.
+  - ✗ „Mia hat gerufen, dass sie gleich kommt.“ – Das ist dein eigener Satz an deinen Vater. Du zitierst damit niemanden.
+- Lösung: Mia hat gerufen, dass sie gleich kommt.
+- Erklärung: Mit „dass“ erzählst du nach. Anführungszeichen stehen nur um die genauen Wörter.
+- Link: [../?via=tutor#dass-ohne-zeichen](../?via=tutor#dass-ohne-zeichen)

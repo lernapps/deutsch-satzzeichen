@@ -24,7 +24,7 @@
     },
     {
       "path": "woertliche-rede/begleitsatz-vorn-hinten/",
-      "title": "Der Begleitsatz steht vorn oder hinten",
+      "title": "Wer hat was gesagt?",
       "competencies": [
         "woertliche-rede-zeichensetzen"
       ]
@@ -38,28 +38,28 @@
     },
     {
       "path": "woertliche-rede/zeichen-wandern/",
-      "title": "Die Zeichen wandern mit",
+      "title": "Frage oder Ausruf in der Rede",
       "competencies": [
         "woertliche-rede-zeichensetzen"
       ]
     },
     {
       "path": "aufzaehlung/gleichrangig/",
-      "title": "Gleichrangiges trennen",
+      "title": "Ein Name oder zwei?",
       "competencies": [
         "komma-aufzaehlung"
       ]
     },
     {
       "path": "aufzaehlung/wortgruppen-und-oder/",
-      "title": "Wortgruppen, „oder“ und Gegensatz",
+      "title": "Zur Wahl oder dagegen?",
       "competencies": [
         "komma-aufzaehlung"
       ]
     },
     {
       "path": "aufzaehlung/aufzaehlung-fehler/",
-      "title": "Einen Text mit der Checkliste prüfen",
+      "title": "Einen Aushang prüfen",
       "competencies": [
         "komma-aufzaehlung"
       ]
@@ -71,21 +71,21 @@
     },
     {
       "path": "komma-saetze/pfosten-zaehlen/",
-      "title": "Wie viele Pfosten hat der Satz?",
+      "title": "Wo fängt der nächste Teil an?",
       "competencies": [
         "komma-satzreihe-satzgefuege"
       ]
     },
     {
       "path": "komma-saetze/satzreihe/",
-      "title": "Zwei Hauptsätze",
+      "title": "Wer hilft hier?",
       "competencies": [
         "komma-satzreihe-satzgefuege"
       ]
     },
     {
       "path": "komma-saetze/satzgefuege/",
-      "title": "Haupt- und Nebensatz",
+      "title": "Der Nebensatz wandert",
       "competencies": [
         "komma-satzreihe-satzgefuege"
       ]

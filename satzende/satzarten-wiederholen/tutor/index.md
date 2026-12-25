@@ -48,6 +48,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Wiederholung der Satzarten: Aussage, Frage und Aufforderung erkennst du am gebeugten Verb.
 
+Schreibst du deiner Freundin „Du kommst heute“, weiß sie nicht, ob du es schon weißt oder ob du sie fragst. Das
+zeigt erst das Zeichen am Ende. Welches dahin gehört, hängt von der Satzart ab.
+
 Kannst du das schon? **Ich kann Aussage-, Frage- und Aufforderungssätze unterscheiden.** Das ist der Baustein
 „Satzarten“ der Lernlandkarte. Hier die kurze Wiederholung.
 

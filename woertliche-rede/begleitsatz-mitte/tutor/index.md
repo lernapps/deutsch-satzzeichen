@@ -46,37 +46,56 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Der Begleitsatz steht in der Mitte“
 
-Wenn der Begleitsatz mitten in der Rede steht, bekommt er zwei Kommas, und die Rede beginnt danach neu.
+Unterbricht der Begleitsatz die Rede, wird sie geschlossen und wieder geöffnet, und er steht zwischen zwei Kommas.
 
-### Probier es aus
+Auf der letzten Seite stand in Fassung B der Begleitsatz mitten in der Rede. Das liest du oft in Geschichten: Die
+Unterbrechung lässt eine Figur kurz zögern oder hebt das erste Wort hervor. In deinen eigenen Geschichten kannst du
+das genauso nutzen.
 
-Manchmal unterbricht der Begleitsatz die Rede. Dann liegt seine Karte zwischen den Karten der Rede. Setze die Zeichen in die Lücken. Du brauchst Anführungszeichen, Kommas
-und einen Punkt. Eine Lücke kann mehrere Zeichen brauchen. Wähle sie nacheinander.
+### Zweimal auf, zweimal zu
+
+In einer Geschichte steht:
+
+„Morgen“, sagt Mia, „bringe ich den Ball mit.“
+
+- Aufgabe `mitte-fund` (unten)
+
+### Ein Satz mit Unterbrechung
+
+Mia sagt einen einzigen Satz, und der Begleitsatz schiebt sich dazwischen. Weil „sagt Mia“ nicht zur Rede
+gehört, wird die Rede davor **geschlossen** und danach wieder **geöffnet**. Und weil er eingeschoben ist, steht
+vor ihm ein **Komma** und hinter ihm ein **Komma**.
+
+Der Satz der Rede läuft nach der Unterbrechung weiter. Darum beginnt der zweite Teil **klein** („bringe“), außer
+sein erstes Wort ist ein Nomen. Der Punkt der Rede steht erst am Ende, vor dem letzten “.
+
+**Merke:** Ein Satz bleibt ein Satz, auch wenn jemand dazwischen etwas sagt.
+
+Bild: Drei Zeilen aus Karten. Vorn: „Der Igel sagt“, Doppelpunkt, dann die Rede in Anführungszeichen mit Punkt. Hinten: die Rede in Anführungszeichen ohne Punkt, ein Komma, „sagt der Igel“ und ein Punkt. In der Mitte: „Ich komme“, Komma, „sagt der Igel“, Komma, „morgen.“. Der Begleitsatz hat einen gestrichelten Rahmen. Bildunterschrift: Ein Satz, drei Stellen für den Begleitsatz (gestrichelt).
+
+### Übung
+
+Setz die Zeichen. Eine Lücke kann mehrere brauchen: Wähle sie nacheinander.
 
 - Aufgabe `rede-mitte-einstieg` (unten)
 
-### Der Begleitsatz ist eingeschoben
-
-Der Begleitsatz steht hier **zwischen** zwei Teilen der Rede. Er ist ein eingeschobener Satz. Darum steht vor
-ihm ein Komma und hinter ihm ein Komma. Die Rede wird geschlossen und beginnt danach neu.
-
-Der zweite Teil der Rede setzt den Satz fort. Darum beginnt er mit einem **kleinen Buchstaben**, außer das erste
-Wort ist ein Nomen. Ein Nomen nennt eine Person, ein Tier oder eine Sache, zum Beispiel „Igel“ oder „Baum“.
-Der Punkt steht erst am Ende der ganzen Rede, vor dem letzten Anführungszeichen.
-
-Zeichen bei wörtlicher Rede, wenn der Begleitsatz in der Mitte steht:
-- Stelle | Beispiel | Zeichen
-- nach dem ersten Redeteil | „Ich werde“, sagt der Igel | “ und Komma
-- nach dem Begleitsatz | sagt der Igel, „bald kommen.“ | Komma und „
-- am Ende | bald kommen.“ | Punkt der Rede und “
-
-### Übung
+- Aufgabe `rede-gemischt-uebung` (unten)
 
 - Aufgabe `mitte-richtig` (unten)
 
 - Aufgabe `mitte-anfang` (unten)
 
-- Aufgabe `rede-gemischt-uebung` (unten)
+### Aufgabe mitte-fund
+
+- Aufgabe: Streich „sagt Mia“. Was hat Mia gesagt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ nur „Morgen“ – Nach dem Begleitsatz gehen noch einmal Anführungszeichen auf. Auch das sagt Mia.
+  - ✗ nur „bringe ich den Ball mit“ – „Morgen“ steht auch in Anführungszeichen. Mia hat es gesagt.
+  - ✓ „Morgen bringe ich den Ball mit.“ – Beide Stücke zusammen sind ein einziger Satz.
+- Lösung: „Morgen bringe ich den Ball mit.“
+- Erklärung: Die beiden Stücke in Anführungszeichen gehören zu einem Satz, den Mia sagt.
+- Link: [../?via=tutor#mitte-fund](../?via=tutor#mitte-fund)
 
 ### Aufgabe rede-mitte-einstieg
 
@@ -168,30 +187,6 @@ Nr. | Satz | Lösung
 67 | (1) / Ein Opa (2) / holt (3) / sagt die Katze (4) / Bilder (5) | (1) Anführungszeichen unten; (2) leer; (3) Anführungszeichen oben + Komma; (4) Komma + Anführungszeichen unten; (5) Punkt + Anführungszeichen oben. „Ein Opa holt“, sagt die Katze, „Bilder.“
 ```
 
-### Aufgabe mitte-richtig
-
-- Aufgabe: Welcher Satz ist richtig geschrieben?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Ich werde“, sagt der Igel, „Bald kommen.“ – Der zweite Teil setzt den Satz fort. Das erste Wort beginnt darum klein, wenn es kein Nomen ist.
-  - ✗ „Ich werde, sagt der Igel, bald kommen.“ – Der Begleitsatz gehört nicht zur Rede. Schließe die Rede vor ihm und öffne sie danach neu.
-  - ✓ „Ich werde“, sagt der Igel, „bald kommen.“ – Vor und hinter dem Begleitsatz steht ein Komma. Der zweite Redeteil beginnt klein.
-  - ✗ „Ich werde“, sagt der Igel „bald kommen.“ – Hinter dem Begleitsatz fehlt das zweite Komma. Der Begleitsatz ist eingeschoben, also steht er zwischen zwei Kommas.
-- Lösung: „Ich werde“, sagt der Igel, „bald kommen.“
-- Erklärung: Der eingeschobene Begleitsatz steht zwischen zwei Kommas, und die Rede wird davor geschlossen und danach geöffnet.
-- Link: [../?via=tutor#mitte-richtig](../?via=tutor#mitte-richtig)
-
-### Aufgabe mitte-anfang
-
-- Aufgabe: Wie beginnt der zweite Teil der Rede in „Ich werde“, sagt der Igel, „bald kommen.“?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ mit einem kleinen Buchstaben, weil der Satz weitergeht – Die Rede ist ein einziger Satz, der vom Begleitsatz unterbrochen wird. Ein Satz beginnt nur einmal groß.
-  - ✗ mit einem großen Buchstaben, weil ein neues Anführungszeichen beginnt – Das Anführungszeichen macht keinen neuen Satzanfang. Der Satz ist derselbe.
-- Lösung: mit einem kleinen Buchstaben, weil der Satz weitergeht
-- Erklärung: Der zweite Redeteil gehört zum selben Satz. Darum fängt er klein an, wenn sein erstes Wort kein Nomen ist.
-- Link: [../?via=tutor#mitte-anfang](../?via=tutor#mitte-anfang)
-
 ### Aufgabe rede-gemischt-uebung
 
 - Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen oder Zeichen oder tippt die gebeugten Verben an. Danach drückt es „Prüfen“.
@@ -281,3 +276,29 @@ Nr. | Satz | Lösung
 66 | (1) / Ihr (2) / streichelt (3) / den Hund (4) / ruft der Frosch (5) | (1) Anführungszeichen unten; (2) leer; (3) leer; (4) Anführungszeichen oben + Komma; (5) Punkt. „Ihr streichelt den Hund“, ruft der Frosch.
 67 | (1) / Die Katze sagt (2) / Ein Opa (3) / holt (4) / Bilder (5) | (1) leer; (2) Doppelpunkt + Anführungszeichen unten; (3) leer; (4) leer; (5) Punkt + Anführungszeichen oben. Die Katze sagt: „Ein Opa holt Bilder.“
 ```
+
+### Aufgabe mitte-richtig
+
+- Aufgabe: Welcher Satz ist richtig geschrieben?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Ich werde“, sagt der Igel, „Bald kommen.“ – Der zweite Teil setzt den Satz fort. Das erste Wort beginnt darum klein, wenn es kein Nomen ist.
+  - ✗ „Ich werde, sagt der Igel, bald kommen.“ – Der Begleitsatz gehört nicht zur Rede. Schließe die Rede vor ihm und öffne sie danach neu.
+  - ✓ „Ich werde“, sagt der Igel, „bald kommen.“ – Vor und hinter dem Begleitsatz steht ein Komma. Der zweite Redeteil beginnt klein.
+  - ✗ „Ich werde“, sagt der Igel „bald kommen.“ – Hinter dem Begleitsatz fehlt das zweite Komma. Er ist eingeschoben, also steht er zwischen zwei Kommas.
+- Lösung: „Ich werde“, sagt der Igel, „bald kommen.“
+- Erklärung: Der eingeschobene Begleitsatz steht zwischen zwei Kommas, die Rede wird davor geschlossen und danach geöffnet.
+- Link: [../?via=tutor#mitte-richtig](../?via=tutor#mitte-richtig)
+
+### Aufgabe mitte-anfang
+
+- Aufgabe: Welche Begründungen stimmen für „Ich werde“, sagt der Igel, „bald kommen.“?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „bald“ ist klein, weil der Satz der Rede weiterläuft – Der Satz hat schon groß begonnen und wird nur unterbrochen.
+  - ✗ „bald“ ist klein, weil davor ein Komma steht – Nicht das Komma entscheidet, sondern ob ein neuer Satz beginnt.
+  - ✓ Um „sagt der Igel“ stehen Kommas, weil es eingeschoben ist – Der Begleitsatz unterbricht den Satz, den der Igel sagt.
+  - ✗ Vor „bald“ steht „, weil ein neuer Satz beginnt – Die Anführungszeichen öffnen die Rede wieder. Der Satz bleibt derselbe.
+- Lösung: „bald“ ist klein, weil der Satz der Rede weiterläuft; Um „sagt der Igel“ stehen Kommas, weil es eingeschoben ist
+- Erklärung: Die Rede ist ein einziger Satz. Der Begleitsatz unterbricht ihn und steht darum zwischen zwei Kommas.
+- Link: [../?via=tutor#mitte-anfang](../?via=tutor#mitte-anfang)

@@ -46,43 +46,72 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Welches Zeichen steht am Ende?“
 
-Die Satzart entscheidet, ob am Satzende ein Punkt, ein Fragezeichen oder ein Ausrufezeichen steht.
+Am Satzende zeigt das Zeichen dem Leser, ob du etwas mitteilst, wissen willst oder verlangst.
 
-### Probier es aus
+Aussage, Frage und Aufforderung kannst du schon unterscheiden. Das brauchst du, sobald du jemandem schreibst: Beim
+Lesen hört niemand deine Stimme. Ob du etwas weißt, wissen willst oder verlangst, muss am Geschriebenen zu erkennen sein.
 
-Unten liegt ein Satz als Karten. Am Ende liegt eine Lücke. Tippe sie an und wähle das Zeichen, das zum Satz
-passt. Danach erklärt die Seite, wie du es erkennst.
+### Dreimal dieselben Wörter
 
-- Aufgabe `ende-einstieg` (unten)
+Deine große Schwester legt dir einen Zettel hin. Es könnte einer von diesen dreien sein:
 
-### Was will der Satz?
+- Du räumst heute die Küche auf.
+- Du räumst heute die Küche auf?
+- Du räumst heute die Küche auf!
 
-Das Zeichen am Ende ist ein Zaun, der den Satz abschließt. Welcher es ist, hängt davon ab, **was der Satz will**:
-etwas **mitteilen**, etwas **wissen** oder etwas **verlangen**. Das zeigt der Pfosten, das gebeugte Verb, mit dem
-ersten Wort des Satzes.
+- Aufgabe `zettel-fund` (unten)
 
-Das Zeichen am Satzende nach der Satzart:
-- Der Satz will … | Beispiel | Zeichen am Ende
-- etwas mitteilen (Aussage) | Der Igel kauft einen Apfel. | Punkt (bei besonderem Nachdruck auch Ausrufezeichen)
-- etwas wissen (Frage) | Kauft der Igel einen Apfel? Was kauft der Igel? | Fragezeichen
-- etwas verlangen (Aufforderung) | Kauf einen Apfel! | Ausrufezeichen oder Punkt
+### Was das Zeichen dem Leser sagt
 
-Ein **Ausrufezeichen** gibt dem Satz besonderen Nachdruck. Bei einer Aufforderung darfst du es setzen. Ein Punkt
-ist auch richtig, wenn die Aufforderung ruhig gemeint ist: „Komm bitte morgen.“
+Das Zeichen am Ende ist ein **Zaun**: Er schließt den Satz ab und zeigt, **was der Satz will**. Will er etwas
+**mitteilen**, steht ein Punkt. Will er etwas **wissen**, steht ein Fragezeichen. Will er etwas **verlangen**,
+steht ein Ausrufezeichen, oder ein Punkt, wenn es ruhig gemeint ist („Komm bitte morgen.“). Mit Nachdruck darf auch eine
+Mitteilung ein Ausrufezeichen bekommen: „Wir haben gewonnen!“
 
-- **Zaun**: Ein Zaun ist ein Satzzeichen (Fachwort: Satzzeichen). Er steht zwischen zwei Karten oder am Satzende und trennt oder schließt ab.
+Oft verrät schon der Bau, was der Satz will. Schau auf den **Pfosten**, das gebeugte Verb. Steht er an zweiter
+Stelle, teilt der Satz meist etwas mit („Du räumst die Küche auf“). Steht er vorn („Räumst du die Küche auf“)
+oder beginnt der Satz mit einem Fragewort („Wann räumst du auf“), ist es eine Frage. Steht er vorn in der
+Befehlsform, ohne „du“ („Räum die Küche auf“), verlangt der Satz etwas.
 
-- **Pfosten**: Der Pfosten ist das gebeugte Verb eines Satzes (Fachwort: Prädikat). Ein einfacher Satz hat einen Pfosten.
+Auf dem Zettel steht „räumst“ an zweiter Stelle, wie bei einer Mitteilung. Nur das Zeichen sagt dir hier, ob
+deine Schwester fragt oder etwas verlangt.
 
-- **Karte**: Eine Karte ist ein Satzglied (Fachwort: Satzglied). Was beim Umstellen zusammenbleibt, ist eine Karte.
+Wer etwas als Frage baut, setzt ein Fragezeichen, auch wenn niemand
+antworten soll.
+
+In den Kartenaufgaben unten gibt es keinen Zettel und keine Lage. Nimm dort, was der Bau des Satzes zeigt.
+
+**Merke:** Frag bei jedem Satz: Was will er von dem, der ihn liest?
+
+- **Zaun**: Ein Zaun ist ein Satzzeichen. Er steht zwischen zwei Karten oder am Satzende und trennt oder schließt ab.
+
+- **Pfosten**: Der Pfosten ist das gebeugte Verb eines Satzes. Es ändert sich mit dem, der etwas tut: ich räume, du räumst.
+
+- **Karte**: Eine Karte ist ein Satzglied: Was beim Umstellen zusammenbleibt, ist eine Karte.
 
 ### Übung
+
+- Aufgabe `ende-einstieg` (unten)
 
 - Aufgabe `ende-uebung` (unten)
 
 - Aufgabe `frage-oder-aussage` (unten)
 
-- Aufgabe `punkt-moeglich` (unten)
+- Aufgabe `grenzfall-frage` (unten)
+
+- Aufgabe `indirekte-frage` (unten)
+
+### Aufgabe zettel-fund
+
+- Aufgabe: Bei welchem Zettel wartet deine Schwester auf eine Antwort von dir?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Beim Zettel mit dem Punkt – Der Punkt teilt etwas mit. Sie sagt, wie es sein wird, und fragt dich nichts.
+  - ✓ Beim Zettel mit dem Fragezeichen – Das Fragezeichen macht aus den Wörtern eine Frage.
+  - ✗ Beim Zettel mit dem Ausrufezeichen – Das Ausrufezeichen gibt Nachdruck. Sie verlangt etwas, eine Antwort fragt sie nicht ab.
+- Lösung: Beim Zettel mit dem Fragezeichen
+- Erklärung: Die Wörter und ihre Reihenfolge sind gleich. Nur das Zeichen sagt dir, ob du antworten oder anpacken sollst.
+- Link: [../?via=tutor#zettel-fund](../?via=tutor#zettel-fund)
 
 ### Aufgabe ende-einstieg
 
@@ -266,25 +295,37 @@ Nr. | Satz | Lösung
 
 ### Aufgabe frage-oder-aussage
 
-- Aufgabe: Welches Zeichen steht am Ende von „Wann fährt der Zug“?
+- Aufgabe: Du schreibst deinem Vater: „Wann holst du mich ab“. Welches Zeichen mit welcher Begründung passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ausrufezeichen – Ein Ausrufezeichen steht bei Nachdruck oder bei einer Aufforderung. Dieser Satz fordert nichts.
-  - ✓ Fragezeichen – „Wann“ ist ein Fragewort. Der Satz will etwas wissen. Darum steht am Ende ein Fragezeichen.
-  - ✗ Punkt – Ein Punkt steht, wenn der Satz etwas mitteilt. Dieser Satz fragt aber.
-- Lösung: Fragezeichen
-- Erklärung: Fragewort vorn und Pfosten an zweiter Stelle zeigen eine Ergänzungsfrage. Eine Frage endet mit einem Fragezeichen.
+  - ✗ Punkt, weil „holst“ an zweiter Stelle steht – Schau auch auf das erste Wort. „Wann“ fragt nach der Zeit.
+  - ✗ Ausrufezeichen, weil du abgeholt werden willst – Du willst zwar abgeholt werden, aber der Satz fragt nach der Zeit. Er verlangt nichts.
+  - ✓ Fragezeichen, weil du mit „Wann“ eine Auskunft willst – „Wann“ ist ein Fragewort. Du weißt die Zeit noch nicht.
+- Lösung: Fragezeichen, weil du mit „Wann“ eine Auskunft willst
+- Erklärung: Ein Fragewort am Anfang zeigt eine Frage, auch wenn das Verb an zweiter Stelle steht.
 - Link: [../?via=tutor#frage-oder-aussage](../?via=tutor#frage-oder-aussage)
 
-### Aufgabe punkt-moeglich
+### Aufgabe grenzfall-frage
 
-- Aufgabe: Bei welchen Sätzen ist ein Punkt am Ende richtig?
+- Aufgabe: Jemand stöhnt „Wer steht schon gern früh auf“ und erwartet keine Antwort. Welches Zeichen steht am Ende, und warum?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Fragezeichen, weil der Satz wie eine Frage gebaut ist – Das Fragewort „wer“ steht vorn. Auch ohne Antwort ist es der Form nach eine Frage.
+  - ✗ Punkt, weil niemand antworten soll – Der Satz klingt wie eine Meinung, hat aber die Form einer Frage mit dem Fragewort „wer“.
+  - ✗ Punkt, weil jemand nur stöhnt – Das Stöhnen ändert den Bau nicht. Der Satz bleibt eine Frage.
+- Lösung: Fragezeichen, weil der Satz wie eine Frage gebaut ist
+- Erklärung: Die Form des Satzes entscheidet, auch wenn niemand eine Antwort erwartet.
+- Link: [../?via=tutor#grenzfall-frage](../?via=tutor#grenzfall-frage)
+
+### Aufgabe indirekte-frage
+
+- Aufgabe: Bei welchen Sätzen steht am Ende ein Punkt?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Wer hat den Ball – „Wer“ ist ein Fragewort. Der Satz will etwas wissen.
-  - ✓ Bring mir bitte den Ball – Eine ruhige Aufforderung darf mit einem Punkt enden.
-  - ✗ Liegt der Ball im Garten – Der Pfosten „liegt“ steht vorn, dahinter folgt das Subjekt. Der Satz fragt.
-  - ✓ Der Ball liegt im Garten – Der Satz teilt etwas mit.
-- Lösung: Bring mir bitte den Ball; Der Ball liegt im Garten
-- Erklärung: Ein Punkt steht bei Mitteilungen und bei ruhigen Aufforderungen. Eine Frage endet mit einem Fragezeichen.
-- Link: [../?via=tutor#punkt-moeglich](../?via=tutor#punkt-moeglich)
+  - ✓ Die Oma will wissen, wann der Bus kommt – Der ganze Satz teilt mit, was die Oma wissen will. Er stellt selbst keine Frage.
+  - ✗ Wann kommt der Bus heute an – „Wann“ steht vorn, gleich danach der Pfosten. Der Satz fragt.
+  - ✓ Der Igel überlegt, ob er den Schirm mitnimmt – Der Satz sagt, was der Igel tut. Die Frage steckt nur im Teil hinter dem Komma.
+  - ✗ Nimmt der Igel heute den Schirm mit – Der Pfosten steht vorn, dahinter das Subjekt. Der Satz fragt.
+- Lösung: Die Oma will wissen, wann der Bus kommt; Der Igel überlegt, ob er den Schirm mitnimmt
+- Erklärung: Das Zeichen richtet sich nach dem ganzen Satz, nicht nach einem Wort wie „wann“ oder „ob“.
+- Link: [../?via=tutor#indirekte-frage](../?via=tutor#indirekte-frage)

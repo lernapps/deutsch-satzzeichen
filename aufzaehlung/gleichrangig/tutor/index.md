@@ -1,6 +1,6 @@
-# Gleichrangiges trennen – für deinen KI-Tutor
+# Ein Name oder zwei? – für deinen KI-Tutor
 
-Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Satzzeichen“ von lernapps.net, gerade auf der Seite „Gleichrangiges trennen“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
+Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Satzzeichen“ von lernapps.net, gerade auf der Seite „Ein Name oder zwei?“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
@@ -44,36 +44,39 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - `klar-und-woertlich`: Schreib wörtlich: keine Ironie, keine Redewendungen. Im Gegensatz zu oben fragst du am Anfang mit zwei oder drei Antworten zur Auswahl und nennst immer „Abschnitt x von y“.
 - `rechnen-anschaulich`: Zeig Zahlen der Seite als Menge, z. B. „37 sind 3 Zehner und 7 Einer“, aber nie das Ergebnis einer Aufgabe. Ein Schritt pro Nachricht, nie Zeitdruck.
 
-## Kontext: die Seite „Gleichrangiges trennen“
+## Kontext: die Seite „Ein Name oder zwei?“
 
-Die „und“-Probe zeigt, wo in einer Aufzählung ein Komma steht und wo nicht.
+In einer Aufzählung zeigt das Komma, was zusammengehört. Die „und“-Probe findet die Stellen.
 
-### Probier es aus
+Bei der wörtlichen Rede hast du gesehen, dass Kommas den Sinn verschieben. So ist es auch, wenn du mehrere Dinge oder
+Namen hintereinander schreibst, auf einer Einladung, einem Einkaufszettel oder in einer Nachricht an deine Eltern.
 
-Unten liegt ein Satz als Karten. Die Karte mit dem dicken Rahmen ist der **Pfosten**, das gebeugte Verb.
-Zwischen den Karten und am Ende liegen Lücken, jede mit einer Nummer. Tippe eine Lücke an. Dann werden die
-Zeichen darunter anklickbar. Wähle ein Zeichen oder lass die Lücke leer.
+### Wie viele Teller?
 
-Setz die Kommas und den Punkt, wo du sie für richtig hältst. Danach erklärt die Seite, woran du die Stellen
-erkennst.
+Lea schreibt deinem Vater, mit wem sie zum Essen kommt:
 
-- Aufgabe `aufzaehlung-woerter` (unten)
+- **Fassung A:** Ich komme mit Anna, Lena und Ben.
+- **Fassung B:** Ich komme mit Anna Lena und Ben.
+
+- Aufgabe `teller-fund` (unten)
 
 ### Die Probe: Passt „und“ dazwischen?
 
-Im Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ beantworten „Äpfel“, „Birnen“ und „Nüsse“ alle die Frage
-„Was kauft der Igel?“. Sie haben im Satz dieselbe Aufgabe: Sie sind **gleichrangig**. Eine Reihe gleichrangiger
-Wörter heißt **Aufzählung**.
+„Anna“, „Lena“ und „Ben“ haben in Leas Satz dieselbe Aufgabe: Alle sagen, mit wem sie kommt. Sie sind
+**gleichrangig**, und eine Reihe gleichrangiger Wörter oder Wortgruppen heißt **Aufzählung**. Ob zwei Karten
+gleichrangig sind, zeigt die **„und“-Probe**: Passt „und“ dazwischen? „Anna und Lena und Ben“ passt, also sind es
+drei.
 
-Mit der **„und“-Probe** findest du Gleichrangiges: Setze „und“ zwischen zwei Karten. Passt es, sind die Karten
-gleichrangig. Dann steht dort ein Zaun, ein **Komma**. Das gilt nur, wenn kein „und“ oder „oder“ schon dasteht.
-Diese beiden Wörter sind **Konjunktionen**: Sie verbinden Wörter oder Sätze. Wo „und“ oder „oder“ verbindet,
-steht kein Komma davor.
+Steht zwischen zwei gleichrangigen Teilen kein „und“ und kein „oder“, trennt sie ein **Komma**. Ohne Komma liest
+man „Anna Lena“ als einen Namen. Steht „und“ oder „oder“ schon da, braucht es kein Komma: Diese
+**Konjunktionen** verbinden selbst.
 
-Eine Aufzählung kann auch vor dem Pfosten stehen: „Der Igel, die Eule und der Hase kaufen Brot.“ Zwischen die
+Die Aufzählung kann auch vor dem Pfosten stehen: „Der Igel, die Eule und der Hase kaufen Brot.“ Zwischen die
 Aufzählung und den Pfosten kommt kein Komma.
 
-Bild: Der Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ als Karten: Der Igel, kauft, Äpfel, Birnen, und, Nüsse. Ein Komma steht zwischen Äpfel und Birnen. Zwischen kauft und Äpfel steht nichts, weil „und“ dort nicht passt. Vor und nach „und“ steht kein Zeichen. Am Ende steht ein Punkt. Bildunterschrift: Ein Zaun steht nur dort, wo „und“ passt und keine Konjunktion schon verbindet.
+**Merke:** Ein Komma steht, wo „und“ passt und noch nichts verbindet.
+
+Bild: Der Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ als Karten: Der Igel, kauft, Äpfel, Birnen, und, Nüsse. Ein Komma steht zwischen Äpfel und Birnen. Zwischen kauft und Äpfel steht nichts, weil „und“ dort nicht passt. Vor und nach „und“ steht kein Zeichen. Am Ende steht ein Punkt. Bildunterschrift: Dieselbe Probe an Karten.
 
 - **Aufzählung**: Eine Aufzählung reiht gleichrangige Wörter oder Wortgruppen aneinander.
 
@@ -83,8 +86,9 @@ Bild: Der Satz „Der Igel kauft Äpfel, Birnen und Nüsse.“ als Karten: Der I
 
 ### Übung
 
-Auch ganze Wortgruppen können gleichrangig sein. Eine Wortgruppe ist eine Karte, zum Beispiel „ein leises Klavier“.
-Die „und“-Probe gilt für die ganze Karte.
+- Aufgabe `aufzaehlung-woerter` (unten)
+
+Auch ganze Wortgruppen wie „ein leises Klavier“ können gleichrangig sein. Die „und“-Probe gilt für die ganze Karte.
 
 - Aufgabe `aufzaehlung-gruppen` (unten)
 
@@ -92,7 +96,17 @@ Die „und“-Probe gilt für die ganze Karte.
 
 - Aufgabe `komma-zu-viel` (unten)
 
-Auf der nächsten Seite trennst du auch ganze Wortgruppen.
+### Aufgabe teller-fund
+
+- Aufgabe: Wie viele Teller deckt dein Vater bei Fassung A, Lea mitgezählt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Zwei Teller – Lea bringt mehrere Kinder mit. Zähle die Namen, die durch Komma oder „und“ getrennt sind.
+  - ✗ Drei Teller – Das passt zu Fassung B. In Fassung A trennt ein Komma „Anna“ und „Lena“.
+  - ✓ Vier Teller – Lea, Anna, Lena und Ben.
+- Lösung: Vier Teller
+- Erklärung: In A sind es drei Gäste und Lea. In B ist „Anna Lena“ ein Doppelname, also nur zwei Gäste und Lea.
+- Link: [../?via=tutor#teller-fund](../?via=tutor#teller-fund)
 
 ### Aufgabe aufzaehlung-woerter
 

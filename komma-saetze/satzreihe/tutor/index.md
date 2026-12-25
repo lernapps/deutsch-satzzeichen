@@ -1,6 +1,6 @@
-# Zwei Hauptsätze – für deinen KI-Tutor
+# Wer hilft hier? – für deinen KI-Tutor
 
-Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Satzzeichen“ von lernapps.net, gerade auf der Seite „Zwei Hauptsätze“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
+Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Satzzeichen“ von lernapps.net, gerade auf der Seite „Wer hilft hier?“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
@@ -44,47 +44,63 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - `klar-und-woertlich`: Schreib wörtlich: keine Ironie, keine Redewendungen. Im Gegensatz zu oben fragst du am Anfang mit zwei oder drei Antworten zur Auswahl und nennst immer „Abschnitt x von y“.
 - `rechnen-anschaulich`: Zeig Zahlen der Seite als Menge, z. B. „37 sind 3 Zehner und 7 Einer“, aber nie das Ergebnis einer Aufgabe. Ein Schritt pro Nachricht, nie Zeitdruck.
 
-## Kontext: die Seite „Zwei Hauptsätze“
+## Kontext: die Seite „Wer hilft hier?“
 
-Zwischen zwei Hauptsätzen steht ein Komma. Vor „und“ und „oder“ darf es stehen, muss aber nicht.
+Zwischen zwei Hauptsätzen steht ein Komma. Vor „und“ und „oder“ darf es fehlen, vor „aber“ und „denn“ nicht.
 
-### Probier es aus
+Teilsätze kannst du jetzt finden. Als Nächstes setzt du zwischen zwei Hauptsätze das Komma. Davon kann abhängen,
+wer in deiner Nachricht gemeint ist.
 
-Der Satz besteht aus zwei Hauptsätzen. Setze die Zeichen. Bei manchen Lücken sind zwei Antworten richtig. Die
-Seite sagt dir danach, bei welchen.
+### Eine Antwort, zwei Bedeutungen
 
-- Aufgabe `satzreihe-einstieg` (unten)
+Deine Mutter fragt, wer beim Tragen hilft. Du tippst: „ich helfe nicht mein Bruder hilft“. Zwei Fassungen mit
+Zeichen:
+
+- **Fassung A:** Ich helfe nicht, mein Bruder hilft.
+- **Fassung B:** Ich helfe, nicht mein Bruder hilft.
+
+- Aufgabe `wer-hilft-fund` (unten)
 
 ### Wann steht das Komma?
 
-Eine **Satzreihe** besteht aus zwei oder mehr Hauptsätzen. Die Hauptsätze sind gleichrangig, wie die Glieder
-einer Aufzählung. Darum gilt hier eine ähnliche Regel wie bei der Aufzählung: Ein Zaun trennt sie, außer „und“ oder „oder“ verbindet sie
-schon. Für Sätze fragt die Frage 4 deiner Checkliste, für Wörter und Wortgruppen die Frage 3.
+Eine **Satzreihe** besteht aus Hauptsätzen. Sie sind gleichrangig wie die Glieder einer Aufzählung: Zwischen ihnen
+steht ein **Komma**, außer „und“ oder „oder“ verbindet sie schon. In deiner Antwort entscheidet das Komma, ob
+„nicht“ zum ersten oder zum zweiten Hauptsatz gehört.
 
-Zwischen Hauptsätzen steht aber auch dann ein Komma, wenn **„aber“** oder **„denn“** sie verbindet. „aber“ und „denn“ sind
-nicht „und“ oder „oder“: Bei ihnen ist das Komma nie freiwillig. Vor „und“ und „oder“ zwischen zwei Hauptsätzen darfst du ein
-Komma setzen, damit man den Satz leichter liest. Du musst es nicht.
+Anders als bei Wörtern darf zwischen zwei Hauptsätzen auch vor „und“ und „oder“ ein Komma stehen, damit man
+leichter liest. Du musst es nicht setzen. Vor **„aber“** und **„denn“** muss es stehen, denn diese Wörter sind
+weder „und“ noch „oder“. Hat der zweite Teil kein eigenes Subjekt („Der Igel schläft und träumt“), ist er kein
+zweiter Hauptsatz, und es steht kein Komma.
 
-Das Komma zwischen zwei Hauptsätzen:
-- Verbindung | Beispiel | Komma
-- ohne Konjunktion | Der Igel schläft, die Eule wacht. | muss stehen
-- aber, denn | Der Igel schläft, denn die Eule wacht. | muss stehen
-- und, oder | Der Igel schläft(,) und die Eule wacht. | darf stehen, muss aber nicht
-- und ohne zweites Subjekt | Der Igel schläft und träumt. | steht nicht
+**Merke:** Zwischen Hauptsätzen steht ein Komma. Nur vor „und“ und „oder“ darf es fehlen.
 
 - **Satzreihe**: Eine Satzreihe besteht aus zwei oder mehr gleichrangigen Hauptsätzen. Zwischen ihnen steht meist ein Komma.
 
 ### Übung
 
-- Aufgabe `reihe-richtig` (unten)
+Vor „und“ und „oder“ nimmt die Aufgabe beides an, mit und ohne Komma.
+
+- Aufgabe `satzreihe-einstieg` (unten)
 
 - Aufgabe `satzreihe-uebung` (unten)
 
 - Aufgabe `satzreihe-ohne-rahmen` (unten)
 
-- Aufgabe `denn-ohne-komma` (unten)
+- Aufgabe `reihe-richtig` (unten)
 
 - Aufgabe `kommas-zaehlen` (unten)
+
+### Aufgabe wer-hilft-fund
+
+- Aufgabe: Bei welcher Fassung darf dein Bruder sitzen bleiben?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Bei Fassung B – In B hilfst du, und „nicht“ gehört zum Bruder.
+  - ✗ Bei Fassung A – In A hilfst du nicht, und dein Bruder hilft.
+  - ✗ Bei keiner der beiden – Die Fassungen sagen das Gegenteil. Lies jeden Teilsatz einzeln.
+- Lösung: Bei Fassung B
+- Erklärung: Die Wörter sind gleich. Das Komma zeigt, wo der erste Teilsatz endet, und damit, wohin „nicht“ gehört.
+- Link: [../?via=tutor#wer-hilft-fund](../?via=tutor#wer-hilft-fund)
 
 ### Aufgabe satzreihe-einstieg
 
@@ -175,20 +191,6 @@ Nr. | Satz | Lösung | F7
 66 | Die Tante (1) / geht (2) / früh ins Bett (3) / die Fledermaus (4) / bleibt (5) / lange wach (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Die Tante geht früh ins Bett, die Fledermaus bleibt lange wach. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Die Tante geht früh ins Bett, die Fledermaus bleibt lange wach
 67 | Der Lehrer (1) / kocht (2) / eine große Suppe (3) / denn (4) / der Magen (5) / knurrt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Der Lehrer kocht eine große Suppe, denn der Magen knurrt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Der Lehrer kocht eine große Suppe, denn der Magen knurrt
 ```
-
-### Aufgabe reihe-richtig
-
-- Aufgabe: Welche Schreibungen sind richtig?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Igel schläft, und die Eule wacht. – Zwischen Hauptsätzen darf das Komma vor „und“ stehen.
-  - ✓ Der Igel schläft und die Eule wacht. – Das Komma vor „und“ ist zwischen Hauptsätzen freiwillig. Beide Schreibungen sind richtig.
-  - ✓ Der Igel schläft, denn die Eule wacht. – Vor „denn“ steht ein Komma. „denn“ ist nicht „und“ oder „oder“.
-  - ✗ Der Igel schläft denn die Eule wacht. – Zwischen zwei Hauptsätzen mit „denn“ fehlt das Komma. Zähle die Pfosten, „schläft“ und „wacht“.
-  - ✓ Bleibst du hier oder kommst du mit? – Zwei Hauptsätze mit „oder“. Das Komma davor ist freiwillig.
-- Lösung: Der Igel schläft, und die Eule wacht.; Der Igel schläft und die Eule wacht.; Der Igel schläft, denn die Eule wacht.; Bleibst du hier oder kommst du mit?
-- Erklärung: Vor „und“ und „oder“ zwischen Hauptsätzen darf das Komma stehen, muss aber nicht. Vor „denn“ und „aber“ muss es stehen.
-- Link: [../?via=tutor#reihe-richtig](../?via=tutor#reihe-richtig)
 
 ### Aufgabe satzreihe-uebung
 
@@ -370,13 +372,19 @@ Nr. | Satz | Lösung | F7
 67 | Der Lehrer (1) / kocht (2) / eine große Suppe (3) / denn (4) / der Magen (5) / knurrt (6) | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) Punkt. Der Lehrer kocht eine große Suppe, denn der Magen knurrt. | (1) leer; (2) leer; (3) Komma; (4) leer; (5) leer; (6) leer. Der Lehrer kocht eine große Suppe, denn der Magen knurrt
 ```
 
-### Aufgabe denn-ohne-komma
+### Aufgabe reihe-richtig
 
-- Aufgabe: Vor „denn“ zwischen zwei Hauptsätzen steht kein Komma, weil „denn“ wie „und“ verbindet.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: „denn“ ist nicht „und“ oder „oder“. Zwischen zwei Hauptsätzen mit „denn“ steht ein Komma.
-- Link: [../?via=tutor#denn-ohne-komma](../?via=tutor#denn-ohne-komma)
+- Aufgabe: Welche Schreibungen sind richtig?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der Igel schläft, und die Eule wacht. – Zwischen Hauptsätzen darf das Komma vor „und“ stehen.
+  - ✓ Der Igel schläft und die Eule wacht. – Das Komma vor „und“ ist zwischen Hauptsätzen freiwillig. Beide Schreibungen sind richtig.
+  - ✓ Der Igel schläft, denn die Eule wacht. – Vor „denn“ steht ein Komma. „denn“ ist nicht „und“ oder „oder“.
+  - ✗ Der Igel schläft denn die Eule wacht. – Zwischen zwei Hauptsätzen mit „denn“ fehlt das Komma. Zähle die Pfosten, „schläft“ und „wacht“.
+  - ✓ Bleibst du hier oder kommst du mit? – Zwei Hauptsätze mit „oder“. Das Komma davor ist freiwillig.
+- Lösung: Der Igel schläft, und die Eule wacht.; Der Igel schläft und die Eule wacht.; Der Igel schläft, denn die Eule wacht.; Bleibst du hier oder kommst du mit?
+- Erklärung: Vor „und“ und „oder“ zwischen Hauptsätzen darf das Komma stehen, muss aber nicht. Vor „denn“ und „aber“ muss es stehen.
+- Link: [../?via=tutor#reihe-richtig](../?via=tutor#reihe-richtig)
 
 ### Aufgabe kommas-zaehlen
 

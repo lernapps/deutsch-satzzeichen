@@ -55,37 +55,37 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Wörtliche Rede“
 
 - Selbsteinschätzung des Kapitels
-- „Der Begleitsatz steht vorn oder hinten“
+- „Wer hat was gesagt?“
 - „Der Begleitsatz steht in der Mitte“
-- „Die Zeichen wandern mit“
+- „Frage oder Ausruf in der Rede“
 
 ### Kapitel „Komma bei Aufzählungen“
 
 - Selbsteinschätzung des Kapitels
-- „Gleichrangiges trennen“
-- „Wortgruppen, „oder“ und Gegensatz“
-- „Einen Text mit der Checkliste prüfen“
+- „Ein Name oder zwei?“
+- „Zur Wahl oder dagegen?“
+- „Einen Aushang prüfen“
 
 ### Kapitel „Komma zwischen Sätzen“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Wie viele Pfosten hat der Satz?“ · Aufgaben A1, A2, A3
-- „Zwei Hauptsätze“ · Aufgaben A4, A5, A6
-- „Haupt- und Nebensatz“ · Aufgaben A7, A8, A9
+- „Wo fängt der nächste Teil an?“ · Aufgaben A1, A2, A3
+- „Wer hilft hier?“ · Aufgaben A4, A5, A6
+- „Der Nebensatz wandert“ · Aufgaben A7, A8, A9
 - „Einen ganzen Text prüfen“ · Aufgaben A10, A11, A12
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe pfosten-zaehlen-eins der Seite „Wie viele Pfosten hat der Satz?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A2: Aufgabe pfosten-finden der Seite „Wie viele Pfosten hat der Satz?“
-- A3: Aufgabe pfosten-und der Seite „Wie viele Pfosten hat der Satz?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe satzreihe-uebung der Seite „Zwei Hauptsätze“
-- A5: Aufgabe satzreihe-uebung der Seite „Zwei Hauptsätze“
-- A6: Aufgabe reihe-richtig der Seite „Zwei Hauptsätze“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A7: Aufgabe gefuege-uebung der Seite „Haupt- und Nebensatz“
-- A8: Aufgabe gefuege-uebung der Seite „Haupt- und Nebensatz“
-- A9: Aufgabe mitte-gefuege der Seite „Haupt- und Nebensatz“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A1: Aufgabe pfosten-zaehlen-eins der Seite „Wo fängt der nächste Teil an?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe pfosten-finden der Seite „Wo fängt der nächste Teil an?“
+- A3: Aufgabe pfosten-und der Seite „Wo fängt der nächste Teil an?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A4: Aufgabe satzreihe-uebung der Seite „Wer hilft hier?“
+- A5: Aufgabe satzreihe-uebung der Seite „Wer hilft hier?“
+- A6: Aufgabe reihe-richtig der Seite „Wer hilft hier?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A7: Aufgabe gefuege-uebung der Seite „Der Nebensatz wandert“
+- A8: Aufgabe gefuege-uebung der Seite „Der Nebensatz wandert“
+- A9: Aufgabe mitte-gefuege der Seite „Der Nebensatz wandert“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A10: Aufgabe fehler-text der Seite „Einen ganzen Text prüfen“
 - A11: Aufgabe fehler-text der Seite „Einen ganzen Text prüfen“
 - A12: Aufgabe checkliste-text der Seite „Einen ganzen Text prüfen“

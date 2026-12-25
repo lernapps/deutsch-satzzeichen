@@ -46,57 +46,70 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Wo endet ein Satz?“
 
-In einem Text ohne Satzzeichen findest du die Satzenden am Pfosten und am großen Anfangsbuchstaben.
+Fehlen die Zeichen, kann eine Nachricht Verschiedenes heißen. Pfosten und Umstellprobe zeigen, wo ein Satz enden kann.
 
-### Probier es aus
+Bisher hatte jeder Zettel nur einen Satz. In einer schnell getippten Nachricht stehen oft mehrere hintereinander,
+ohne ein einziges Zeichen. Wer sie liest, muss raten, wo einer aufhört, und versteht dann vielleicht etwas ganz
+anderes, als du gemeint hast.
 
-Hier liegen mehrere Sätze hintereinander, ohne ein einziges Zeichen. Nach jeder Karte liegt eine Lücke. Setze am
-Ende jedes Satzes das richtige Zeichen. Nur dort steht eines. Lass die anderen Lücken leer.
+### Eine Nachricht, zwei Bedeutungen
 
-- Aufgabe `text-trennen` (unten)
+Mira schreibt: „am Nachmittag übt Lena mit Jonas spielt sie erst am Abend“
+
+Du liest: „Am Nachmittag übt Lena. Mit Jonas spielt sie erst am Abend.“ Dein Bruder liest: „Am Nachmittag übt
+Lena mit Jonas. Spielt sie erst am Abend?“
+
+- Aufgabe `zwei-lesarten` (unten)
 
 ### Den Satz am Pfosten finden
 
-In den Texten dieser Seite hat jeder Satz genau einen **Pfosten**, ein gebeugtes Verb. Kommt ein zweiter Pfosten,
-hat dazwischen ein neuer Satz begonnen. Wo genau, zeigt die **Umstellprobe**: Stell die Wörter rund um einen
-Pfosten um. Was mitwandern kann, gehört zu seinem Satz.
+Satzenden findest du über den **Pfosten**. In Miras Nachricht und in den Karten unten hat jeder Satz genau einen. Miras
+Nachricht hat zwei, „übt“ und „spielt“, also sind es zwei Sätze. Wo der eine endet, prüfst du mit der
+**Umstellprobe**: Stell die Wörter rund um einen Pfosten um. Was mitwandern kann, kann zu seinem Satz gehören.
+„Lena übt am Nachmittag.“ geht. „Mit Jonas übt Lena am Nachmittag.“ geht auch. „sie“ dagegen
+gehört zu „spielt“, denn „spielt“ braucht jemanden, der spielt. Und „erst am Abend“ passt nicht zu „am
+Nachmittag“.
 
-Beispiel: „Am Abend liest die Oma ein Buch der Hund schläft“. Umgestellt: „Die Oma liest am Abend ein Buch.“ Die
-Wörter „der Hund“ haben darin keinen Platz. Sie gehören zum nächsten Satz: „Der Hund schläft.“ Der typische Fehler
-ist, erst hinter „der Hund“ zu trennen, obwohl „der Hund“ schon zum Pfosten „schläft“ gehört.
+Die Probe zeigt dir also, welche Schnitte möglich sind. Passen zwei, entscheidet, was du sagen willst, und der
+Leser erfährt es nur durch dein Zeichen.
 
-Das Zeichen richtet sich nach der Satzart des Satzes davor. Manchmal ist die Entscheidung nicht leicht:
+Welches Zeichen an den Schnitt kommt, richtet sich danach, was der Satz davor will.
 
-Grenzfälle am Satzende:
-- Satz | Zeichen | Grund
-- Komm bitte morgen | Punkt oder Ausrufezeichen | Eine Aufforderung darf mit Punkt enden, wenn sie nicht besonders drängt.
-- Wer will schon Hausaufgaben | Fragezeichen | Es ist eine Frage in der Form, auch wenn niemand eine Antwort erwartet.
-- Der Igel fragt, ob es regnet | Punkt | Der Satz teilt etwas mit. Die Frage steckt nur in dem Teil nach dem Komma.
+**Merke:** Zähle die Pfosten und prüfe die Schnitte mit der Umstellprobe.
 
 ### Übung
 
+Hier liegen mehrere Sätze hintereinander, ohne ein einziges Zeichen. Nach jeder Karte liegt eine Lücke. Nur am
+Ende eines Satzes steht ein Zeichen. Eine Lage gibt es hier nicht: Nimm, was der Bau des Satzes zeigt.
+
+- Aufgabe `text-trennen` (unten)
+
 - Aufgabe `umstellprobe` (unten)
-
-- Aufgabe `grenzfall-aufforderung` (unten)
-
-- Aufgabe `grenzfall-frage` (unten)
-
-- Aufgabe `indirekte-frage` (unten)
 
 - Aufgabe `text-trennen-zwei` (unten)
 
 ### Deine Checkliste wächst
 
-Die Frage dieses Kapitels kommt in deine Satzzeichen-Checkliste. Sie wächst mit jedem Kapitel. Die neue Frage steht unten
-mit einem Etikett.
+Die Frage dieses Kapitels kommt in deine Satzzeichen-Checkliste. Du stellst sie später an jeden Text. Die neue
+Frage steht unten mit einem Etikett.
 
 Interaktiv: Die Satzzeichen-Checkliste hat eine Frage. 1. Steht am Ende jedes Satzes das Zeichen, das zu dem passt, was der Satz will? Sie ist neu.
 
-### Jetzt schreibst du
+### Jetzt du
 
-Zum Schluss des Kapitels schreibst du selbst und prüfst mit Frage 1.
+- Aufgabe `satzende-nachricht` (unten)
 
-- Aufgabe `satzende-eigene-saetze` (unten)
+### Aufgabe zwei-lesarten
+
+- Aufgabe: Was ist in den beiden Lesarten verschieden?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Nur die Zeichen, gemeint ist dasselbe – Lies, was Lena am Nachmittag tut. In der ersten Lesart kommt Jonas dabei nicht vor.
+  - ✗ Ob Jonas am Nachmittag oder am Morgen übt – Vom Morgen steht in der Nachricht nichts.
+  - ✓ Ob Lena am Nachmittag allein übt oder mit Jonas – „mit Jonas“ gehört einmal zum zweiten und einmal zum ersten Satz.
+- Lösung: Ob Lena am Nachmittag allein übt oder mit Jonas
+- Erklärung: „mit Jonas“ kann zu „übt“ oder zu „spielt“ gehören. Erst dein Zeichen legt fest, wohin.
+- Link: [../?via=tutor#zwei-lesarten](../?via=tutor#zwei-lesarten)
 
 ### Aufgabe text-trennen
 
@@ -200,42 +213,6 @@ Nr. | Satz | Lösung
 - Erklärung: Die Umstellprobe zeigt, welche Wörter zu einem Pfosten gehören. Dahinter endet der Satz.
 - Link: [../?via=tutor#umstellprobe](../?via=tutor#umstellprobe)
 
-### Aufgabe grenzfall-aufforderung
-
-- Aufgabe: „Bring bitte den Ball mit“ ist eine ruhige Aufforderung. Welche Zeichen am Ende sind richtig?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nur das Ausrufezeichen – Das Ausrufezeichen ist möglich. Es gibt Nachdruck. Aber auch der Punkt ist richtig, wenn die Aufforderung ruhig gemeint ist.
-  - ✓ Ausrufezeichen oder Punkt – Das Ausrufezeichen gibt Nachdruck. Ohne besonderen Nachdruck steht bei einer Aufforderung der Punkt.
-  - ✗ Fragezeichen – Der Satz will nichts wissen. Er verlangt etwas.
-- Lösung: Ausrufezeichen oder Punkt
-- Erklärung: Bei einer Aufforderung entscheidet der Nachdruck, ob ein Ausrufezeichen oder ein Punkt steht.
-- Link: [../?via=tutor#grenzfall-aufforderung](../?via=tutor#grenzfall-aufforderung)
-
-### Aufgabe grenzfall-frage
-
-- Aufgabe: Jemand stöhnt „Wer steht schon gern früh auf“ und erwartet keine Antwort. Welches Zeichen steht am Ende?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Fragezeichen – Die Form ist eine Frage, mit dem Fragewort „wer“ am Anfang. Auch ohne Antwort steht ein Fragezeichen.
-  - ✗ Punkt – Der Satz klingt wie eine Meinung, hat aber die Form einer Frage mit dem Fragewort „wer“.
-  - ✗ Ausrufezeichen oder Punkt – Diese Zeichen passen zu Aufforderungen. Der Satz fordert niemanden auf.
-- Lösung: Fragezeichen
-- Erklärung: Die Form des Satzes entscheidet, auch wenn niemand eine Antwort erwartet.
-- Link: [../?via=tutor#grenzfall-frage](../?via=tutor#grenzfall-frage)
-
-### Aufgabe indirekte-frage
-
-- Aufgabe: Welches Zeichen steht am Ende von „Die Oma will wissen, wann der Bus kommt“?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Punkt – Der ganze Satz teilt mit, was die Oma wissen will. Er stellt selbst keine Frage.
-  - ✗ Ausrufezeichen – Der Satz fordert nichts und hat keinen besonderen Nachdruck.
-  - ✗ Fragezeichen – Die Frage steckt nur im Teil hinter dem Komma. Der ganze Satz beginnt mit „Die Oma will wissen“ und teilt das mit.
-- Lösung: Punkt
-- Erklärung: Das Zeichen richtet sich nach dem ganzen Satz, nicht nach dem Wort „wann“.
-- Link: [../?via=tutor#indirekte-frage](../?via=tutor#indirekte-frage)
-
 ### Aufgabe text-trennen-zwei
 
 - Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen oder Zeichen oder tippt die gebeugten Verben an. Danach drückt es „Prüfen“.
@@ -326,15 +303,16 @@ Nr. | Satz | Lösung
 67 | Lies (1) / das Buch (2) / Fangen (3) / die Brüder (4) / die Lampen (5) | (1) leer; (2) Ausrufezeichen; (3) leer; (4) leer; (5) Fragezeichen. Lies das Buch! Fangen die Brüder die Lampen?
 ```
 
-### Aufgabe satzende-eigene-saetze
+### Aufgabe satzende-nachricht
 
-- Aufgabe: Schreib drei eigene Sätze über deinen Nachmittag: eine Frage, eine ruhige Aufforderung mit Punkt und eine Aussage. Prüfe danach jeden Satz mit Frage 1 deiner Checkliste.
+- Aufgabe: Dein kleiner Bruder Ben hat eine Nachricht an Oma ins Handy diktiert. Das Handy hat keine Zeichen gesetzt. 1. Schreib die Nachricht mit Zeichen und großen Satzanfängen auf. 2. Ben fragt: „Warum nicht ‚Theater mit Opa‘? Und warum am Schluss kein Punkt?“ Erkläre es ihm.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Frage endet mit einem Fragezeichen. Quelle: [/satzende/zeichen-am-ende/#regel](../../../satzende/zeichen-am-ende/#regel)
-  - P2 (Inhalt) Die ruhige Aufforderung endet mit einem Punkt und verlangt etwas. Quelle: [/satzende/zeichen-am-ende/#regel](../../../satzende/zeichen-am-ende/#regel)
-  - P3 (Inhalt) Die Aussage teilt etwas mit und endet mit einem Punkt. Quelle: [/satzende/zeichen-am-ende/#regel](../../../satzende/zeichen-am-ende/#regel)
-  - P4 (Form) Jeder Satz beginnt mit einem großen Buchstaben.
-- Musterantwort: So kann es aussehen: - Kommst du heute mit in den Park? - Bring bitte den Ball mit. - Am Nachmittag scheint die Sonne.
+  - P1 (Inhalt) Nach „Theater“ ist der erste Satz zu Ende: Opa arbeitet am Samstag, er spielt nicht mit. „Mit Opa“ sagt, mit wem Oma nicht kommen kann. Quelle: [/satzende/saetze-trennen/#regel](../../../satzende/saetze-trennen/#regel)
+  - P2 (Inhalt) Nach „kommen“ und nach „arbeiten“ steht ein Punkt: Ben teilt Oma etwas mit und fragt sie hier nichts. Quelle: [/satzende/zeichen-am-ende/#regel](../../../satzende/zeichen-am-ende/#regel)
+  - P3 (Inhalt) Nach „du kommst doch“ steht ein Fragezeichen: Der Satz ist wie eine Mitteilung gebaut, aber Ben weiß es noch nicht und will eine Antwort. Quelle: [/satzende/zeichen-am-ende/#regel](../../../satzende/zeichen-am-ende/#regel)
+- Musterantwort: „Am Samstag spiele ich Theater. Mit Opa kannst du nicht kommen. Er muss arbeiten. Du kommst doch?“ Zu Ben: „Opa arbeitet, er spielt nicht mit dir Theater. ‚Mit Opa‘ gehört deshalb zum Satz über Omas Kommen. Am Ende willst du etwas von Oma wissen, darum steht ein Fragezeichen, auch wenn der Satz wie eine Mitteilung klingt.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#satzende-eigene-saetze](../?via=tutor#satzende-eigene-saetze)
+- Link: [../?via=tutor#satzende-nachricht](../?via=tutor#satzende-nachricht)

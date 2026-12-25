@@ -55,24 +55,24 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Wörtliche Rede“
 
 - Selbsteinschätzung des Kapitels
-- „Der Begleitsatz steht vorn oder hinten“
+- „Wer hat was gesagt?“
 - „Der Begleitsatz steht in der Mitte“
-- „Die Zeichen wandern mit“
+- „Frage oder Ausruf in der Rede“
 
 ### Kapitel „Komma bei Aufzählungen“
 
 - Selbsteinschätzung des Kapitels
-- „Gleichrangiges trennen“
-- „Wortgruppen, „oder“ und Gegensatz“
-- „Einen Text mit der Checkliste prüfen“
+- „Ein Name oder zwei?“
+- „Zur Wahl oder dagegen?“
+- „Einen Aushang prüfen“
 
 ### Kapitel „Komma zwischen Sätzen“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Wie viele Pfosten hat der Satz?“
-- „Zwei Hauptsätze“
-- „Haupt- und Nebensatz“
+- „Wo fängt der nächste Teil an?“
+- „Wer hilft hier?“
+- „Der Nebensatz wandert“
 - „Einen ganzen Text prüfen“
 
 ## Die Aufgaben dieser Selbsteinschätzung
@@ -82,4 +82,4 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A3: Aufgabe frage-oder-aussage der Seite „Welches Zeichen steht am Ende?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe text-trennen der Seite „Wo endet ein Satz?“
 - A5: Aufgabe text-trennen der Seite „Wo endet ein Satz?“
-- A6: Aufgabe grenzfall-frage der Seite „Wo endet ein Satz?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A6: Aufgabe umstellprobe der Seite „Wo endet ein Satz?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

@@ -55,33 +55,33 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Wörtliche Rede“
 
 - Selbsteinschätzung des Kapitels
-- „Der Begleitsatz steht vorn oder hinten“
+- „Wer hat was gesagt?“
 - „Der Begleitsatz steht in der Mitte“
-- „Die Zeichen wandern mit“
+- „Frage oder Ausruf in der Rede“
 
 ### Kapitel „Komma bei Aufzählungen“
 
 - Selbsteinschätzung des Kapitels
-- „Gleichrangiges trennen“ · Aufgaben A1, A2, A3
-- „Wortgruppen, „oder“ und Gegensatz“ · Aufgaben A4, A5
-- „Einen Text mit der Checkliste prüfen“ · Aufgaben A6, A7, A8
+- „Ein Name oder zwei?“ · Aufgaben A1, A2, A3
+- „Zur Wahl oder dagegen?“ · Aufgaben A4, A5
+- „Einen Aushang prüfen“ · Aufgaben A6, A7, A8
 
 ### Kapitel „Komma zwischen Sätzen“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Wie viele Pfosten hat der Satz?“
-- „Zwei Hauptsätze“
-- „Haupt- und Nebensatz“
+- „Wo fängt der nächste Teil an?“
+- „Wer hilft hier?“
+- „Der Nebensatz wandert“
 - „Einen ganzen Text prüfen“
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe aufzaehlung-gruppen der Seite „Gleichrangiges trennen“
-- A2: Aufgabe aufzaehlung-gruppen der Seite „Gleichrangiges trennen“
-- A3: Aufgabe probe-und der Seite „Gleichrangiges trennen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe sondern-komma der Seite „Wortgruppen, „oder“ und Gegensatz“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe oder-wortgruppen der Seite „Wortgruppen, „oder“ und Gegensatz“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A6: Aufgabe fehler-aufzaehlung der Seite „Einen Text mit der Checkliste prüfen“
-- A7: Aufgabe fehler-aufzaehlung der Seite „Einen Text mit der Checkliste prüfen“
-- A8: Aufgabe checkliste-pruefen der Seite „Einen Text mit der Checkliste prüfen“
+- A1: Aufgabe aufzaehlung-gruppen der Seite „Ein Name oder zwei?“
+- A2: Aufgabe aufzaehlung-gruppen der Seite „Ein Name oder zwei?“
+- A3: Aufgabe probe-und der Seite „Ein Name oder zwei?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A4: Aufgabe sondern-komma der Seite „Zur Wahl oder dagegen?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A5: Aufgabe oder-wortgruppen der Seite „Zur Wahl oder dagegen?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A6: Aufgabe fehler-aufzaehlung der Seite „Einen Aushang prüfen“
+- A7: Aufgabe fehler-aufzaehlung der Seite „Einen Aushang prüfen“
+- A8: Aufgabe checkliste-pruefen der Seite „Einen Aushang prüfen“

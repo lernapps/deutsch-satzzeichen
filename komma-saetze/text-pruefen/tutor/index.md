@@ -46,37 +46,58 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Einen ganzen Text prüfen“
 
-Mit allen vier Fragen der Satzzeichen-Checkliste prüfst du einen Text.
+Vier Fragen, vier Durchgänge. Du änderst nur, was eine Frage verlangt.
 
-### Probier es aus
+Du kennst jetzt alle vier Fragen. Ein Text für andere, etwa ein Artikel in der Klassenzeitung, braucht sie alle. Und
+manchmal sieht etwas nach einem Fehler aus und ist keiner.
 
-Du kennst jetzt vier Fragen. Mit ihnen prüfst du einen Text. Lies ihn bei jeder Frage noch einmal und achte nur
-auf diese eine Frage. Urteile bei jeder Frage mit „erfüllt“ oder „nicht erfüllt“ und zeige bei „nicht erfüllt“
-den Satz.
+### Ein Satz, mehrere Regeln
 
-- Aufgabe `checkliste-text` (unten)
+Im Bericht steht:
 
-### Die Fragen im Überblick
+Lea fragt: „Kommst du, wenn du fertig bist?“
 
-Die vier Fragen gehören zusammen. Jede stellt eine Probe an den Text: das Satzende prüfst du an der Satzart, die
-wörtliche Rede am Begleitsatz, die Aufzählung mit der „und“-Probe, die Sätze am Pfosten. Die neue Frage steht
-unten.
+- Aufgabe `zwei-fragen-fund` (unten)
 
-Interaktiv: Die Satzzeichen-Checkliste hat vier Fragen. 1. Steht am Ende jedes Satzes das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz? 3. Steht zwischen Gleichrangigem ohne „und“ oder „oder“ ein Komma, und steht kein Komma zu viel? 4. Steht zwischen den Teilsätzen ein Komma, wo eines hingehört? Die vierte Frage ist neu.
+### Vier Fragen, vier Durchgänge
+
+Jede Frage sieht nur ihre Zeichen. Frage 1 prüft, was jeder Satz will. Frage 2 prüft die wörtliche Rede am
+Begleitsatz. Frage 3 prüft Aufzählungen mit der „und“-Probe, Frage 4 die Teilsätze an den Pfosten. In Leas Satz
+findet Frage 2 Doppelpunkt und Anführungszeichen, Frage 4 das Komma vor „wenn“.
+
+Nicht alles Ungewohnte ist falsch: Vor „und“ zwischen zwei Hauptsätzen darf ein Komma stehen oder fehlen.
+
+**Merke:** Ändere ein Zeichen nur, wenn du sagen kannst, welche Frage es verlangt.
+
+### Deine Checkliste ist fertig
+
+Die vierte Frage steht unten mit einem Etikett.
+
+Interaktiv: Die Satzzeichen-Checkliste hat vier Fragen. 1. Steht am Ende jedes Satzes das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz? 3. Steht zwischen Gleichrangigem ohne „und“ oder „oder“ ein Komma, und steht kein Komma zu viel? 4. Steht zwischen den Teilsätzen ein Komma, wo eines hingehört, und keines, wo kein neuer Teilsatz beginnt? Die vierte Frage ist neu.
 
 ### Übung
+
+- Aufgabe `checkliste-text` (unten)
 
 - Aufgabe `fehler-text` (unten)
 
 - Aufgabe `text-frage-4` (unten)
 
-### Jetzt schreibst du
+### Jetzt du
 
-Zum Schluss schreibst du selbst: erst zwei Sätze zu diesem Kapitel, dann einen eigenen Text mit allen vier Fragen.
+- Aufgabe `noah-artikel` (unten)
 
-- Aufgabe `saetze-verbinden` (unten)
+### Aufgabe zwei-fragen-fund
 
-- Aufgabe `eigener-text` (unten)
+- Aufgabe: Welches Zeichen steht hier wegen des Nebensatzes und nicht wegen der wörtlichen Rede?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ der Doppelpunkt – Er kündigt die Rede an.
+  - ✗ das Fragezeichen – Es gehört zu dem, was Lea fragt.
+  - ✓ das Komma vor „wenn“ – Mit „wenn“ beginnt ein Nebensatz.
+- Lösung: das Komma vor „wenn“
+- Erklärung: In einem Satz arbeiten mehrere Regeln zugleich. Darum prüfst du Frage für Frage.
+- Link: [../?via=tutor#zwei-fragen-fund](../?via=tutor#zwei-fragen-fund)
 
 ### Aufgabe checkliste-text
 
@@ -179,7 +200,8 @@ Nr. | Text | Lösung | F1 | F2 | F3
   - Nr. 4: An ein bis drei Stellen fehlt ein Zeichen, steht eines zu viel oder steht das falsche. Tippe das Wort an, hinter dem etwas nicht stimmt, und schreib es richtig. Der Hund sucht die Taschenlampe die Fledermaus fliegt durch den Garten. Die Giraffe, die Ziege, der Esel und der Lehrer holen Mützen. Malen Babys den Hund? Die Schnecke übt auf der Flöte weil das Konzert bald beginnt. → Lösung: Satz 1: statt „Taschenlampe“ richtig „Taschenlampe,“. Satz 4: statt „Flöte“ richtig „Flöte,“.
   - Nr. 5: An ein bis drei Stellen fehlt ein Zeichen, steht eines zu viel oder steht das falsche. Tippe das Wort an, hinter dem etwas nicht stimmt, und schreib es richtig. Wenn das Konzert bald beginnt, übt der Igel auf der Flöte. Das Pferd sucht einen Platz im Schatten, weil die Sonne heiß scheint. Die Oma backt einen Kuchen und malt eine Karte. Der Esel geht wenn der Wecker früh klingelt, früh ins Bett. → Lösung: Satz 4: statt „geht“ richtig „geht,“.
   - Nr. 6: An ein bis drei Stellen fehlt ein Zeichen, steht eines zu viel oder steht das falsche. Tippe das Wort an, hinter dem etwas nicht stimmt, und schreib es richtig. Der Frosch liest obwohl der Wecker früh klingelt, bis Mitternacht. Der Affe trägt heute eine Mütze die Katze bleibt am Ofen. Repariere die Fahrräder! Der Bruder kocht eine große Suppe, weil der Magen knurrt → Lösung: Satz 1: statt „liest“ richtig „liest,“. Satz 2: statt „Mütze“ richtig „Mütze,“. Satz 4: statt „knurrt“ richtig „knurrt. oder knurrt!“.
-- Hier stehen die Nummern 1 bis 6 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 7: An ein bis drei Stellen fehlt ein Zeichen, steht eines zu viel oder steht das falsche. Tippe das Wort an, hinter dem etwas nicht stimmt, und schreib es richtig. Eine Lehrerin malt Frösche oder Regenschirme Omas fangen, Lampen, Gitarren, Fahrräder, Hüte. Der Löwe bleibt im Haus wenn es regnet. Iss ein Ei! → Lösung: Satz 1: statt „Regenschirme“ richtig „Regenschirme. oder Regenschirme!“. Satz 2: statt „fangen,“ richtig „fangen“. Satz 3: statt „Haus“ richtig „Haus,“.
+- Hier stehen die Nummern 1 bis 7 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe text-frage-4
 
@@ -193,29 +215,17 @@ Nr. | Text | Lösung | F1 | F2 | F3
 - Erklärung: Zähle die Verben mit eigenem Subjekt. Vor jedem Nebensatz steht ein Komma, vor einem zweiten Verb ohne eigenes Subjekt nicht.
 - Link: [../?via=tutor#text-frage-4](../?via=tutor#text-frage-4)
 
-### Aufgabe saetze-verbinden
+### Aufgabe noah-artikel
 
-- Aufgabe: Verbinde „Es regnet“ und „Wir bleiben im Haus“ dreimal: mit „denn“, mit „weil“ hinten und mit „weil“ vorn.
+- Aufgabe: Noah hat für die Klassenzeitung geschrieben. Sein Freund Tim rät ihm: „Vor ‚und‘ darf nie ein Komma stehen. Streich es!“ 1. Schreib Noahs Text richtig auf. 2. Schreib Noah, was er von Tims Rat halten soll.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Vor „denn“ steht ein Komma. Quelle: [/komma-saetze/satzreihe/#regel](../../../komma-saetze/satzreihe/#regel)
-  - P2 (Inhalt) Vor „weil“ steht ein Komma, wenn der Nebensatz hinten steht. Quelle: [/komma-saetze/satzgefuege/#regel](../../../komma-saetze/satzgefuege/#regel)
-  - P3 (Inhalt) Steht der Nebensatz vorn, steht das Komma hinter seinem Verb. Quelle: [/komma-saetze/satzgefuege/#regel](../../../komma-saetze/satzgefuege/#regel)
-  - P4 (Inhalt) Im Nebensatz steht das gebeugte Verb am Ende. Quelle: [/komma-saetze/pfosten-zaehlen/#regel](../../../komma-saetze/pfosten-zaehlen/#regel)
-- Musterantwort: So kann es aussehen: - Wir bleiben im Haus, denn es regnet. - Wir bleiben im Haus, weil es regnet. - Weil es regnet, bleiben wir im Haus.
+  - P1 (Inhalt) In deinem Text steht „Bücher, Spiele und alte Schuhe“ ohne Komma vor „und“. Quelle: [/aufzaehlung/gleichrangig/#regel](../../../aufzaehlung/gleichrangig/#regel)
+  - P2 (Inhalt) Nach „rief“ steht bei dir ein Doppelpunkt, und hinter „Wer kommt nächstes Jahr wieder“ ein Fragezeichen. Quelle: [/woertliche-rede/zeichen-wandern/#regel](../../../woertliche-rede/zeichen-wandern/#regel)
+  - P3 (Inhalt) Nach „Als es regnete“ steht ein Komma: Der Nebensatz steht vorn, „regnete“ und „packten“ treffen aufeinander. Quelle: [/komma-saetze/satzgefuege/#regel](../../../komma-saetze/satzgefuege/#regel)
+  - P4 (Inhalt) Du schreibst Noah, dass Tim nur für Aufzählungen recht hat: In „Die Sonne schien, und wir hatten viele Gäste.“ sind es zwei Hauptsätze, das Komma darf bleiben. Quelle: [/komma-saetze/satzreihe/#regel](../../../komma-saetze/satzreihe/#regel)
+- Musterantwort: Am Samstag war unser Flohmarkt. Wir haben Bücher, Spiele und alte Schuhe verkauft. Frau Kaya rief: „Alles muss raus!“ Die Sonne schien, und wir hatten viele Gäste. Als es regnete, packten wir schnell ein. Wer kommt nächstes Jahr wieder? Zu Noah: „Tim hat nicht ganz recht. In der Aufzählung steht vor ‚und‘ kein Komma. Bei ‚Die Sonne schien, und wir hatten viele Gäste‘ verbindet ‚und‘ aber zwei Hauptsätze. Dort darfst du das Komma behalten.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#saetze-verbinden](../?via=tutor#saetze-verbinden)
-
-### Aufgabe eigener-text
-
-- Aufgabe: Schreib eine kleine Geschichte mit mindestens fünf Sätzen. Darin soll jemand sprechen, etwas aufgezählt werden und ein Nebensatz vorkommen. Prüfe deinen Text danach viermal, je einmal mit einer Frage der Checkliste.
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
-- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Jeder Satz endet mit dem Zeichen, das zu dem passt, was er will. Quelle: [/satzende/zeichen-am-ende/#regel](../../../satzende/zeichen-am-ende/#regel)
-  - P2 (Inhalt) Bei der wörtlichen Rede stehen Anführungszeichen, Doppelpunkt oder Komma richtig. Quelle: [/woertliche-rede/zeichen-wandern/#regel](../../../woertliche-rede/zeichen-wandern/#regel)
-  - P3 (Inhalt) In der Aufzählung stehen die Kommas, und vor „und“ steht keines. Quelle: [/aufzaehlung/gleichrangig/#regel](../../../aufzaehlung/gleichrangig/#regel)
-  - P4 (Inhalt) Vor oder nach jedem Nebensatz steht ein Komma. Quelle: [/komma-saetze/satzgefuege/#regel](../../../komma-saetze/satzgefuege/#regel)
-  - P5 (Form) Die Sätze hängen zusammen und erzählen etwas.
-- Musterantwort: So kann es aussehen: Am Samstag ging Tom in den Wald. Er nahm ein Brot, eine Flasche und eine Lampe mit. Plötzlich raschelte es, weil ein Igel im Laub wühlte. „Wer ist da?“, fragte Tom. Der Igel schnaufte nur.
-- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#eigener-text](../?via=tutor#eigener-text)
+- Link: [../?via=tutor#noah-artikel](../?via=tutor#noah-artikel)
