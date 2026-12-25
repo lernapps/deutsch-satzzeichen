@@ -1,16 +1,56 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Wortgruppen, „oder“ und Gegensatz
-description: "Auch Wortgruppen trennst du. Vor „aber“ und „sondern“ steht ein Komma, vor „und“ und „oder“ nicht."
+title: Zur Wahl oder dagegen?
+description: "„und“ und „oder“ verbinden ohne Komma. Vor einem Gegensatz mit „aber“ oder „sondern“ steht eines."
 competencies: [komma-aufzaehlung]
 blocks:
+  - type: text
+    text: |
+      Die „und“-Probe findet Dinge, die du aneinanderreihst. Manchmal stellst du aber zwei Dinge gegeneinander: nicht das,
+      sondern das. So sagst du deutlich, was du wirklich willst.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Welcher Pulli?
     blocks:
       - type: text
         text: |
-          Diesmal sind die Glieder länger, oder sie stehen im Gegensatz. Setze die Kommas und den Punkt. Frage dich bei jeder
-          Lücke: Stehen die Karten gleichrangig in einer Reihe, oder bilden sie einen Gegensatz?
+          Du schreibst deiner Mutter, welchen Pulli sie einpacken soll:
+
+          - **Zettel A:** Bitte den blauen oder den roten Pulli.
+          - **Zettel B:** Bitte nicht den roten Pulli, sondern den blauen.
+      - type: single-choice
+        id: pulli-fund
+        text: Warum steht auf Zettel B ein Komma und auf Zettel A keines?
+        options:
+          - text: Weil B zwei Dinge gegeneinander stellt
+            correct: true
+            info: B nimmt den roten Pulli zurück und setzt den blauen dagegen.
+          - text: Weil B länger ist als A
+            correct: false
+            info: Die Länge spielt keine Rolle. Auch ein kurzer Gegensatz bekommt sein Komma, „klein, aber fein“.
+          - text: Weil auf B zwei Farben stehen
+            correct: false
+            info: Auch A nennt zwei Farben. Schau auf das Wort zwischen ihnen.
+        explanation: „oder“ lässt beide zur Wahl und verbindet. „sondern“ schließt das eine aus.
+  - type: section
+    id: regel
+    title: Ein Gegensatz braucht ein Komma
+    blocks:
+      - type: text
+        text: |
+          Auf Zettel A bietest du zwei Pullis an. „oder“ verbindet sie wie „und“, darum steht kein Komma. Auf Zettel B
+          stellst du einen **Gegensatz** her, und die „und“-Probe passt nicht: „nicht den roten und den blauen“ hieße etwas
+          anderes. Vor dem Wort, das den Gegensatz macht, steht ein Komma: vor **„sondern“**, **„aber“**, **„doch“** und
+          **„jedoch“** („Der Hut ist alt, aber schön.“). Steht „aber“ oder „doch“ nur mitten im Satz und verbindet nichts,
+          kommt kein Komma: „Komm doch mit.“
+
+          Aufzählen kannst du auch ganze **Wortgruppen** wie „ein leises Klavier“. Die Probe gilt zwischen den Gruppen,
+          nicht in ihnen: „ein leises Klavier“ bleibt ohne Komma.
+
+          **Merke:** „und“ und „oder“ verbinden ohne Komma, ein Gegensatz bekommt eines.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
       - type: vue-component
         id: gruppen-einstieg
         component: SatzKarten
@@ -34,32 +74,6 @@ blocks:
             - { answer: ["", "", ",", "", "."], seed: 1 }
           rejected:
             - { answer: ["", "", "", "", "."], seed: 1 }
-  - type: section
-    id: regel
-    title: Ein Gegensatz braucht ein Komma
-    blocks:
-      - type: text
-        text: |
-          Eine **Wortgruppe** wie „ein leises Klavier“ ist eine Karte und kann gleichrangig neben einer anderen stehen. Die
-          „und“-Probe gilt für die ganze Gruppe. In den Gruppen dieser Seite steht zwischen den Wörtern, die zusammengehören, kein Komma („ein leises Klavier“).
-
-          **„oder“** verbindet wie „und“. Davor steht kein Komma. Anders ist es bei **„aber“** und **„sondern“**: Sie
-          drücken einen **Gegensatz** aus. Die „und“-Probe passt hier nicht. Verbinden sie zwei gleichrangige Teile als
-          Gegensatz, steht davor ein Komma. Dasselbe gilt für „doch“ und „jedoch“: „Der Hut ist alt, aber schön.“
-
-          Steht „aber“ oder „doch“ nur mitten im Satz und verbindet nichts, kommt kein Komma: „Das ist aber schön.“
-          „Komm doch mit.“
-      - type: table
-        caption: Verbindungswörter und das Komma
-        header: ["Verbindungswort", "Beispiel", "Komma davor"]
-        rows:
-          - ["und, oder", "Der Igel kauft einen Apfel oder eine Birne.", "nein"]
-          - ["aber, doch, jedoch", "Die Suppe ist heiß, aber lecker.", "ja"]
-          - ["nicht … sondern", "Der Igel kauft keinen Apfel, sondern eine Birne.", "ja"]
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
       - type: single-choice
         id: sondern-komma
         text: Welcher Satz ist richtig geschrieben?
@@ -121,8 +135,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Du hast jetzt drei Fragen, die du an jeden Text stellen kannst. Die neue Frage steht unten. Mit dieser Liste
-          prüfst du auf der nächsten Seite einen ganzen Text.
+          Du hast jetzt drei Fragen für jeden Text. Die neue Frage steht unten. Mit dieser Liste prüfst du auf der nächsten
+          Seite einen ganzen Text.
       - type: vue-component
         id: checkliste-anzeigen
         component: ChecklisteAnzeige
