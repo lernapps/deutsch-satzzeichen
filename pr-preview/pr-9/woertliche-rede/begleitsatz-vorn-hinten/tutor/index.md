@@ -75,8 +75,8 @@ nach dem “ steht ein **Komma**, und der Punkt kommt erst ganz am Schluss: „P
 Trainer. Steht er in der Mitte wie in Fassung B, schaust du dir das auf der nächsten Seite an.
 
 Anführungszeichen stehen nur um Wörter, die genau so gesagt wurden. Erzählst du mit „dass“ weiter, gibst du nur
-den Inhalt wieder, ohne Anführungszeichen, und aus „ich“ wird „er“ oder „sie“: Paul sagt, dass er heute im Tor
-steht.
+den Inhalt wieder, ohne Anführungszeichen: Der Trainer sagt, dass Paul heute Torwart ist. Und aus „ich“ wird
+„er“ oder „sie“: Ruft Paul „Ich komme!“, erzählst du, dass er kommt.
 
 **Merke:** Frag zuerst: Welche Wörter hat jemand genau so gesagt? Nur die kommen in die Anführungszeichen.
 
@@ -319,12 +319,12 @@ Nr. | Satz | Lösung
 
 ### Aufgabe dass-ohne-zeichen
 
-- Aufgabe: Mia hat gerufen „Ich komme gleich“. Du erzählst es deinem Vater weiter. Wie ist es richtig?
+- Aufgabe: Mia hat gerufen: „Ich komme gleich!“ Du erzählst es deinem Vater mit „dass“ weiter. Wie ist es richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Mia ruft, dass „sie gleich kommt“. – Diese Wörter hat Mia nicht gesagt. Sie hat „ich komme“ gesagt.
-  - ✓ Mia ruft, dass sie gleich kommt. – Du gibst den Inhalt mit „dass“ weiter. Das sind nicht mehr Mias genaue Wörter.
-  - ✗ „Mia ruft, dass sie gleich kommt.“ – Das ist dein eigener Satz an deinen Vater. Du zitierst damit niemanden.
-- Lösung: Mia ruft, dass sie gleich kommt.
+  - ✗ Mia hat gerufen, dass „sie gleich kommt“. – Diese Wörter hat Mia nicht gesagt. Sie hat „ich komme“ gesagt.
+  - ✓ Mia hat gerufen, dass sie gleich kommt. – Du gibst den Inhalt mit „dass“ weiter. Das sind nicht mehr Mias genaue Wörter.
+  - ✗ „Mia hat gerufen, dass sie gleich kommt.“ – Das ist dein eigener Satz an deinen Vater. Du zitierst damit niemanden.
+- Lösung: Mia hat gerufen, dass sie gleich kommt.
 - Erklärung: Mit „dass“ erzählst du nach. Anführungszeichen stehen nur um die genauen Wörter.
 - Link: [../?via=tutor#dass-ohne-zeichen](../?via=tutor#dass-ohne-zeichen)

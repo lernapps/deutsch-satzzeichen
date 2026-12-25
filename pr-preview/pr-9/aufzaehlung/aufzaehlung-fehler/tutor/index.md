@@ -55,7 +55,7 @@ Darum prüfst du ihn, bevor er an die Tür kommt, und zwar so, dass dir nichts e
 
 Der Entwurf für den Aushang:
 
-„Beim Fest gibt es Waffeln, Saft, und Lose. Wann beginnt es. Die Klasse ruft „Kommt alle!““
+Beim Fest gibt es Waffeln, Saft, und Lose. Wann beginnt es. Die Klasse ruft „Kommt alle!“
 
 Mia liest ihn und achtet nur auf die Kommas in der Aufzählung.
 
@@ -241,7 +241,7 @@ Nr. | Text | Lösung | F1 | F2 | F3
 
 ### Aufgabe aushang-klassenfest
 
-- Aufgabe: Deine Klasse lädt die Eltern zum Fest ein. Schreib aus dem Notizzettel einen Aushang mit zwei bis drei ganzen Sätzen: was es zu essen gibt und was die Gäste mitbringen sollen. Prüfe ihn danach mit Frage 3.
+- Aufgabe: Deine Klasse lädt die Eltern zum Fest ein. Schreib aus dem Notizzettel einen Aushang mit zwei bis drei ganzen Sätzen: was es zu essen gibt und was die Gäste mitbringen sollen. Prüfe ihn danach mit allen drei Fragen.
 - Material:
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
@@ -249,6 +249,6 @@ Nr. | Text | Lösung | F1 | F2 | F3
   - P1 (Inhalt) Zwischen den Speisen steht ein Komma oder „und“, vor „und“ keines, und „Waffeln mit heißen Kirschen“ bleibt ohne Komma zusammen. Quelle: [/aufzaehlung/gleichrangig/#regel](../../../aufzaehlung/gleichrangig/#regel)
   - P2 (Inhalt) Beim Mitbringen steht zwischen Becher und Teller ein Komma, vor „und“ und vor „oder“ (Decke oder Sitzkissen) keines. Quelle: [/aufzaehlung/gleichrangig/#regel](../../../aufzaehlung/gleichrangig/#regel)
   - P3 (Inhalt) Popcorn und Brezeln stehen im Gegensatz, mit Komma davor: „kein Popcorn, sondern Brezeln“ oder mit „aber“. Quelle: [/aufzaehlung/wortgruppen-und-oder/#regel](../../../aufzaehlung/wortgruppen-und-oder/#regel)
-- Musterantwort: So kann es aussehen: „Bei unserem Fest gibt es Waffeln mit heißen Kirschen und Apfelsaft. Dieses Jahr gibt es kein Popcorn, sondern Brezeln. Bitte bringt einen Becher, einen Teller und eine Decke oder ein Sitzkissen mit.“
+- Musterantwort: So kann es aussehen: Bei unserem Fest gibt es Apfelsaft, Obstspieße und Waffeln mit heißen Kirschen. Dieses Jahr gibt es kein Popcorn, sondern Brezeln. Bitte bringt einen Becher, einen Teller und eine Decke oder ein Sitzkissen mit.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#aushang-klassenfest](../?via=tutor#aushang-klassenfest)

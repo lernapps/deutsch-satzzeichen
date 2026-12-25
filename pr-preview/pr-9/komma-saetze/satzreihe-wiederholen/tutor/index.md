@@ -63,7 +63,7 @@ Satzreihe und Satzgefüge:
 - Satzgefüge | Der Igel schläft, weil die Eule wacht. | Hauptsatz und Nebensatz. Im Nebensatz steht der Pfosten am Ende, nach einem Einleitewort wie „weil“.
 
 Das Komma zwischen gleichrangigen Hauptsätzen kennst du schon von der Aufzählung: Es ist dieselbe Reihung, nur
-zwischen Sätzen. Die Seite Gleichrangiges trennen zeigt die „und“-Probe.
+zwischen Sätzen. Die Seite Ein Name oder zwei? zeigt die „und“-Probe.
 
 Kurztest: Welcher Satz ist ein Satzgefüge?
 - Der Igel schläft, die Eule wacht.: Beide Teile sind Hauptsätze mit dem Pfosten an zweiter Stelle. Das ist eine Satzreihe.

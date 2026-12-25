@@ -82,7 +82,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A3: Aufgabe frage-oder-aussage der Seite „Welches Zeichen steht am Ende?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe text-trennen der Seite „Wo endet ein Satz?“
 - A5: Aufgabe text-trennen der Seite „Wo endet ein Satz?“
-- A6: Aufgabe grenzfall-frage der Seite „Wo endet ein Satz?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A6: Aufgabe umstellprobe der Seite „Wo endet ein Satz?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A7: Aufgabe rede-uebung der Seite „Wer hat was gesagt?“
 - A8: Aufgabe rede-uebung der Seite „Wer hat was gesagt?“
 - A9: Aufgabe richtig-geschrieben der Seite „Wer hat was gesagt?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

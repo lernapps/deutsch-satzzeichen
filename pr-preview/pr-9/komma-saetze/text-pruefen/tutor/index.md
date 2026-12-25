@@ -73,7 +73,7 @@ Nicht alles Ungewohnte ist falsch: Vor „und“ zwischen zwei Hauptsätzen darf
 
 Die vierte Frage steht unten mit einem Etikett.
 
-Interaktiv: Die Satzzeichen-Checkliste hat vier Fragen. 1. Steht am Ende jedes Satzes das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz? 3. Steht zwischen Gleichrangigem ohne „und“ oder „oder“ ein Komma, und steht kein Komma zu viel? 4. Steht zwischen den Teilsätzen ein Komma, wo eines hingehört? Die vierte Frage ist neu.
+Interaktiv: Die Satzzeichen-Checkliste hat vier Fragen. 1. Steht am Ende jedes Satzes das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz? 3. Steht zwischen Gleichrangigem ohne „und“ oder „oder“ ein Komma, und steht kein Komma zu viel? 4. Steht zwischen den Teilsätzen ein Komma, wo eines hingehört, und keines, wo kein neuer Teilsatz beginnt? Die vierte Frage ist neu.
 
 ### Übung
 
@@ -222,10 +222,10 @@ Nr. | Text | Lösung | F1 | F2 | F3
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) In „Bücher, Spiele und alte Schuhe“ steht vor „und“ kein Komma, und nach „rief“ fehlt der Doppelpunkt. Quelle: [/aufzaehlung/gleichrangig/#regel](../../../aufzaehlung/gleichrangig/#regel)
-  - P2 (Inhalt) Nach „Als es regnete“ fehlt ein Komma: Der Nebensatz steht vorn, „regnete“ und „packten“ treffen aufeinander. Quelle: [/komma-saetze/satzgefuege/#regel](../../../komma-saetze/satzgefuege/#regel)
-  - P3 (Inhalt) „Wer kommt nächstes Jahr wieder?“ bekommt ein Fragezeichen. Quelle: [/satzende/zeichen-am-ende/#regel](../../../satzende/zeichen-am-ende/#regel)
-  - P4 (Inhalt) Tim hat nur für Aufzählungen recht: „Die Sonne schien, und wir hatten viele Gäste.“ sind zwei Hauptsätze, das Komma darf bleiben. Quelle: [/komma-saetze/satzreihe/#regel](../../../komma-saetze/satzreihe/#regel)
-- Musterantwort: „Am Samstag war unser Flohmarkt. Wir haben Bücher, Spiele und alte Schuhe verkauft. Frau Kaya rief: „Alles muss raus!“ Die Sonne schien, und wir hatten viele Gäste. Als es regnete, packten wir schnell ein. Wer kommt nächstes Jahr wieder?“ Zu Noah: „Tim hat nicht ganz recht. In der Aufzählung steht vor ‚und‘ kein Komma. Bei ‚Die Sonne schien, und wir hatten viele Gäste‘ verbindet ‚und‘ aber zwei Hauptsätze. Dort darfst du das Komma behalten.“
+  - P1 (Inhalt) In deinem Text steht „Bücher, Spiele und alte Schuhe“ ohne Komma vor „und“. Quelle: [/aufzaehlung/gleichrangig/#regel](../../../aufzaehlung/gleichrangig/#regel)
+  - P2 (Inhalt) Nach „rief“ steht bei dir ein Doppelpunkt, und hinter „Wer kommt nächstes Jahr wieder“ ein Fragezeichen. Quelle: [/woertliche-rede/zeichen-wandern/#regel](../../../woertliche-rede/zeichen-wandern/#regel)
+  - P3 (Inhalt) Nach „Als es regnete“ steht ein Komma: Der Nebensatz steht vorn, „regnete“ und „packten“ treffen aufeinander. Quelle: [/komma-saetze/satzgefuege/#regel](../../../komma-saetze/satzgefuege/#regel)
+  - P4 (Inhalt) Du schreibst Noah, dass Tim nur für Aufzählungen recht hat: In „Die Sonne schien, und wir hatten viele Gäste.“ sind es zwei Hauptsätze, das Komma darf bleiben. Quelle: [/komma-saetze/satzreihe/#regel](../../../komma-saetze/satzreihe/#regel)
+- Musterantwort: Am Samstag war unser Flohmarkt. Wir haben Bücher, Spiele und alte Schuhe verkauft. Frau Kaya rief: „Alles muss raus!“ Die Sonne schien, und wir hatten viele Gäste. Als es regnete, packten wir schnell ein. Wer kommt nächstes Jahr wieder? Zu Noah: „Tim hat nicht ganz recht. In der Aufzählung steht vor ‚und‘ kein Komma. Bei ‚Die Sonne schien, und wir hatten viele Gäste‘ verbindet ‚und‘ aber zwei Hauptsätze. Dort darfst du das Komma behalten.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#noah-artikel](../?via=tutor#noah-artikel)

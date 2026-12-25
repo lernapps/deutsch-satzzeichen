@@ -48,9 +48,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Zwei gebeugte Verben mit eigenem Subjekt heißen zwei Teilsätze. Zwischen ihnen steht meist ein Komma.
 
-Bisher standen Wörter nebeneinander. Wenn du etwas begründest oder erzählst, stehen ganze Sätze nebeneinander: „Ich
-komme später, weil der Bus ausfällt.“ Wo das Komma hingehört, siehst du erst, wenn du weißt, wo ein Teil aufhört
-und der nächste anfängt.
+Satzreihe und Satzgefüge hast du eben wiederholt. Schreibst du selbst eine Nachricht wie „Ich komme später, weil der
+Bus ausfällt“, musst du die Grenze finden: wo ein Teil aufhört und der nächste anfängt. Dort steht das Komma.
 
 ### Zweimal „und“
 
@@ -289,10 +288,10 @@ Nr. | Satz | Lösung | F8 | F9
 - Aufgabe: Wie viele gebeugte Verben hat der Satz „Die Kuh liest die Zeitung, und das Sofa schnarcht“?
 - Antwortformat: eine Zahl eintippen
 - Lösung: 2
-- Erklärung: „liest“ und „schnarcht“ sind gebeugt. Zwei Pfosten bedeuten zwei Sätze, die durch „und“ verbunden sind.
+- Erklärung: „liest“ und „schnarcht“ sind gebeugt. Zwei Pfosten bedeuten zwei Teilsätze, die durch „und“ verbunden sind.
 - Typische Fehler und was die App sagt:
   - 1: Du hast nur eines gefunden. Lies jeden Teil des Satzes einzeln. Jeder hat sein eigenes gebeugtes Verb.
-  - 3: Du hast ein Wort mitgezählt, das kein gebeugtes Verb ist. Prüfe jedes Verb. Passt es zu „er“?
+  - 3: Du hast ein Wort mitgezählt, das kein gebeugtes Verb ist. Prüfe jedes Verb. Ändert es sich, wenn du „wir“ einsetzt?
 - Link: [../?via=tutor#pfosten-zaehlen-eins](../?via=tutor#pfosten-zaehlen-eins)
 
 ### Aufgabe pfosten-zaehlen-zwei

@@ -48,8 +48,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Der Nebensatz steht hinten, vorn oder in der Mitte. An seinen Grenzen zum Hauptsatz steht ein Komma.
 
-Zwischen zwei Hauptsätzen kennst du das Komma. Wenn du begründest („weil“) oder eine Bedingung nennst („wenn“), hängst
-du einen Nebensatz an. Den kannst du vorn, hinten oder mitten in den Satz stellen, und das Komma zieht mit.
+Zwischen zwei Hauptsätzen kennst du das Komma. Du schreibst deiner Mutter: „Hol mich bitte ab, wenn es regnet.“ Oder
+deinem Trainer, dass du fehlst, weil du zum Zahnarzt musst. Mit „wenn“ und „weil“ hängst du einen Nebensatz an, und
+den kannst du hinten, vorn oder mitten in den Satz stellen.
 
 ### Wo stoßen die Pfosten zusammen?
 
@@ -63,8 +64,8 @@ Dreimal ein Hund:
 
 ### Der Nebensatz bekommt Zäune
 
-Ein Nebensatz beginnt mit einem **Einleitewort** (Fachwort: Konjunktion) und endet mit seinem Pfosten. Genau an
-diesen Grenzen steht das Komma, überall dort, wo der Hauptsatz weitergeht. Steht der Nebensatz **hinten**, steht
+Ein Nebensatz beginnt mit einem **Einleitewort** und endet mit seinem Pfosten. Genau an
+diesen Grenzen zum Hauptsatz steht das Komma. Steht der Nebensatz **hinten**, steht
 eines vor dem Einleitewort. Steht er **vorn**, steht eines hinter seinem Pfosten, darum treffen dort zwei Pfosten
 aufeinander. Steht er **in der Mitte** wie beim Hund, der im Haus bleibt, ist er eingeschoben und braucht zwei.
 Der häufigste Fehler ist, das zweite zu vergessen.

@@ -65,17 +65,21 @@ Deine große Schwester legt dir einen Zettel hin. Es könnte einer von diesen dr
 
 Das Zeichen am Ende ist ein **Zaun**: Er schließt den Satz ab und zeigt, **was der Satz will**. Will er etwas
 **mitteilen**, steht ein Punkt. Will er etwas **wissen**, steht ein Fragezeichen. Will er etwas **verlangen**,
-steht ein Ausrufezeichen, oder ein Punkt, wenn es ruhig gemeint ist („Komm bitte morgen.“). Ein Ausrufezeichen
-gibt besonderen Nachdruck. Darum darf es auch hinter einer Mitteilung stehen, die dir sehr wichtig ist: „Wir
-haben gewonnen!“
+steht ein Ausrufezeichen, oder ein Punkt, wenn es ruhig gemeint ist („Komm bitte morgen.“). Mit Nachdruck darf auch eine
+Mitteilung ein Ausrufezeichen bekommen: „Wir haben gewonnen!“
 
 Oft verrät schon der Bau, was der Satz will. Schau auf den **Pfosten**, das gebeugte Verb. Steht er an zweiter
 Stelle, teilt der Satz meist etwas mit („Du räumst die Küche auf“). Steht er vorn („Räumst du die Küche auf“)
 oder beginnt der Satz mit einem Fragewort („Wann räumst du auf“), ist es eine Frage. Steht er vorn in der
 Befehlsform, ohne „du“ („Räum die Küche auf“), verlangt der Satz etwas.
 
-Auf dem Zettel deiner Schwester steht der Pfosten „räumst“ an zweiter Stelle, wie bei einer Mitteilung. Darum
-kann dir hier nur das Zeichen sagen, ob sie fragt oder etwas verlangt.
+Auf dem Zettel steht „räumst“ an zweiter Stelle, wie bei einer Mitteilung. Nur das Zeichen sagt dir hier, ob
+deine Schwester fragt oder etwas verlangt.
+
+Wer etwas als Frage baut, setzt ein Fragezeichen, auch wenn niemand
+antworten soll.
+
+In den Kartenaufgaben unten gibt es keinen Zettel und keine Lage. Nimm dort, was der Bau des Satzes zeigt.
 
 **Merke:** Frag bei jedem Satz: Was will er von dem, der ihn liest?
 
@@ -93,7 +97,9 @@ kann dir hier nur das Zeichen sagen, ob sie fragt oder etwas verlangt.
 
 - Aufgabe `frage-oder-aussage` (unten)
 
-- Aufgabe `punkt-moeglich` (unten)
+- Aufgabe `grenzfall-frage` (unten)
+
+- Aufgabe `indirekte-frage` (unten)
 
 ### Aufgabe zettel-fund
 
@@ -299,15 +305,27 @@ Nr. | Satz | Lösung
 - Erklärung: Ein Fragewort am Anfang zeigt eine Frage, auch wenn das Verb an zweiter Stelle steht.
 - Link: [../?via=tutor#frage-oder-aussage](../?via=tutor#frage-oder-aussage)
 
-### Aufgabe punkt-moeglich
+### Aufgabe grenzfall-frage
 
-- Aufgabe: Du willst nicht drängeln. Bei welchen Zetteln passt am Ende ein Punkt?
+- Aufgabe: Jemand stöhnt „Wer steht schon gern früh auf“ und erwartet keine Antwort. Welches Zeichen steht am Ende, und warum?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Fragezeichen, weil der Satz wie eine Frage gebaut ist – Das Fragewort „wer“ steht vorn. Auch ohne Antwort ist es der Form nach eine Frage.
+  - ✗ Punkt, weil niemand antworten soll – Der Satz klingt wie eine Meinung, hat aber die Form einer Frage mit dem Fragewort „wer“.
+  - ✗ Punkt, weil jemand nur stöhnt – Das Stöhnen ändert den Bau nicht. Der Satz bleibt eine Frage.
+- Lösung: Fragezeichen, weil der Satz wie eine Frage gebaut ist
+- Erklärung: Die Form des Satzes entscheidet, auch wenn niemand eine Antwort erwartet.
+- Link: [../?via=tutor#grenzfall-frage](../?via=tutor#grenzfall-frage)
+
+### Aufgabe indirekte-frage
+
+- Aufgabe: Bei welchen Sätzen steht am Ende ein Punkt?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Bring mir bitte meine Sporttasche mit – Eine ruhige Aufforderung darf mit einem Punkt enden.
-  - ✗ Holst du mich um fünf ab – Der Pfosten „holst“ steht vorn, dahinter folgt „du“. Der Satz fragt.
-  - ✓ Das Training dauert heute länger – Der Satz teilt etwas mit.
-  - ✗ Wer holt mich ab – „Wer“ ist ein Fragewort. Der Satz will etwas wissen.
-- Lösung: Bring mir bitte meine Sporttasche mit; Das Training dauert heute länger
-- Erklärung: Ein Punkt steht bei Mitteilungen und bei ruhigen Aufforderungen, nicht bei Fragen.
-- Link: [../?via=tutor#punkt-moeglich](../?via=tutor#punkt-moeglich)
+  - ✓ Die Oma will wissen, wann der Bus kommt – Der ganze Satz teilt mit, was die Oma wissen will. Er stellt selbst keine Frage.
+  - ✗ Wann kommt der Bus heute an – „Wann“ steht vorn, gleich danach der Pfosten. Der Satz fragt.
+  - ✓ Der Igel überlegt, ob er den Schirm mitnimmt – Der Satz sagt, was der Igel tut. Die Frage steckt nur im Teil hinter dem Komma.
+  - ✗ Nimmt der Igel heute den Schirm mit – Der Pfosten steht vorn, dahinter das Subjekt. Der Satz fragt.
+- Lösung: Die Oma will wissen, wann der Bus kommt; Der Igel überlegt, ob er den Schirm mitnimmt
+- Erklärung: Das Zeichen richtet sich nach dem ganzen Satz, nicht nach einem Wort wie „wann“ oder „ob“.
+- Link: [../?via=tutor#indirekte-frage](../?via=tutor#indirekte-frage)

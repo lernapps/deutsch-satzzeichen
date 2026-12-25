@@ -76,8 +76,6 @@ zwei. Das Zeichen der Rede bleibt bei der Rede:
 
 **Merke:** Frag bei jedem Zeichen: Gehört es zur Rede oder zum Begleitsatz?
 
-Bild: Drei Zeilen aus Karten. Vorn: „Der Igel sagt“, Doppelpunkt, dann die Rede in Anführungszeichen mit Punkt. Hinten: die Rede in Anführungszeichen ohne Punkt, ein Komma, „sagt der Igel“ und ein Punkt. In der Mitte: „Ich komme“, Komma, „sagt der Igel“, Komma, „morgen.“. Der Begleitsatz hat einen gestrichelten Rahmen. Bildunterschrift: Derselbe Satz als Karten. Der Begleitsatz (gestrichelt) nimmt seine Zeichen mit.
-
 ### Übung
 
 - Aufgabe `rede-arten-einstieg` (unten)

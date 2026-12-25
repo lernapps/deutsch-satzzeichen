@@ -67,10 +67,11 @@ gehört, wird die Rede davor **geschlossen** und danach wieder **geöffnet**. Un
 vor ihm ein **Komma** und hinter ihm ein **Komma**.
 
 Der Satz der Rede läuft nach der Unterbrechung weiter. Darum beginnt der zweite Teil **klein** („bringe“), außer
-sein erstes Wort ist ein Nomen. Ein Nomen nennt eine Person, ein Tier oder eine Sache, zum Beispiel „Igel“ oder
-„Baum“. Der Punkt der Rede steht erst am Ende, vor dem letzten “.
+sein erstes Wort ist ein Nomen. Der Punkt der Rede steht erst am Ende, vor dem letzten “.
 
 **Merke:** Ein Satz bleibt ein Satz, auch wenn jemand dazwischen etwas sagt.
+
+Bild: Drei Zeilen aus Karten. Vorn: „Der Igel sagt“, Doppelpunkt, dann die Rede in Anführungszeichen mit Punkt. Hinten: die Rede in Anführungszeichen ohne Punkt, ein Komma, „sagt der Igel“ und ein Punkt. In der Mitte: „Ich komme“, Komma, „sagt der Igel“, Komma, „morgen.“. Der Begleitsatz hat einen gestrichelten Rahmen. Bildunterschrift: Ein Satz, drei Stellen für den Begleitsatz (gestrichelt).
 
 ### Übung
 

@@ -78,7 +78,7 @@ zweiter Hauptsatz, und es steht kein Komma.
 
 ### Übung
 
-Bei manchen Lücken sind zwei Antworten richtig. Die Seite sagt dir danach, bei welchen.
+Vor „und“ und „oder“ nimmt die Aufgabe beides an, mit und ohne Komma.
 
 - Aufgabe `satzreihe-einstieg` (unten)
 

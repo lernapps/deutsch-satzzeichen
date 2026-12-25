@@ -48,8 +48,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 „und“ und „oder“ verbinden ohne Komma. Vor einem Gegensatz mit „aber“ oder „sondern“ steht eines.
 
-Die „und“-Probe findet Dinge, die du aneinanderreihst. Manchmal stellst du aber zwei Dinge gegeneinander: nicht das,
-sondern das. So sagst du deutlich, was du wirklich willst.
+Mit der „und“-Probe hast du Dinge gefunden, die du aneinanderreihst. Schreibst du einen Wunsch oder eine Bitte, willst
+du aber nicht immer aufzählen, sondern deutlich sagen, was du wirklich meinst.
 
 ### Welcher Pulli?
 
@@ -67,9 +67,6 @@ stellst du einen **Gegensatz** her, und die „und“-Probe passt nicht: „nich
 anderes. Vor dem Wort, das den Gegensatz macht, steht ein Komma: vor **„sondern“**, **„aber“**, **„doch“** und
 **„jedoch“** („Der Hut ist alt, aber schön.“). Steht „aber“ oder „doch“ nur mitten im Satz und verbindet nichts,
 kommt kein Komma: „Komm doch mit.“
-
-Aufzählen kannst du auch ganze **Wortgruppen** wie „ein leises Klavier“. Die Probe gilt zwischen den Gruppen,
-nicht in ihnen: „ein leises Klavier“ bleibt ohne Komma.
 
 **Merke:** „und“ und „oder“ verbinden ohne Komma, ein Gegensatz bekommt eines.
 

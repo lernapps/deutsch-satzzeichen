@@ -63,34 +63,28 @@ Lena mit Jonas. Spielt sie erst am Abend?“
 
 ### Den Satz am Pfosten finden
 
-Satzenden findest du über den **Pfosten**. In den Texten dieser Seite hat jeder Satz genau einen. Miras
+Satzenden findest du über den **Pfosten**. In Miras Nachricht und in den Karten unten hat jeder Satz genau einen. Miras
 Nachricht hat zwei, „übt“ und „spielt“, also sind es zwei Sätze. Wo der eine endet, prüfst du mit der
 **Umstellprobe**: Stell die Wörter rund um einen Pfosten um. Was mitwandern kann, kann zu seinem Satz gehören.
-„Lena übt am Nachmittag.“ geht. „Lena übt am Nachmittag mit Jonas.“ geht aber auch, denn „Mit Jonas übt Lena
-am Nachmittag“ klingt richtig. „der Abend“ oder „sie“ kannst du dagegen nicht zu „übt“ ziehen.
+„Lena übt am Nachmittag.“ geht. „Mit Jonas übt Lena am Nachmittag.“ geht auch. „sie“ dagegen
+gehört zu „spielt“, denn „spielt“ braucht jemanden, der spielt. Und „erst am Abend“ passt nicht zu „am
+Nachmittag“.
 
 Die Probe zeigt dir also, welche Schnitte möglich sind. Passen zwei, entscheidet, was du sagen willst, und der
 Leser erfährt es nur durch dein Zeichen.
 
-Das Zeichen selbst richtet sich danach, was der Satz will. Ein Wort wie „wann“ oder „ob“ allein macht noch
-keine Frage: „Der Igel fragt, ob es regnet.“ teilt mit, dass gefragt wird, und endet mit einem Punkt. „Wer will
-schon Hausaufgaben?“ ist nach seiner Form eine Frage, auch wenn niemand antworten soll. Und „Du kommst morgen?“
-ist wie eine Mitteilung gebaut, fragt aber nach, darum steht ein Fragezeichen.
+Welches Zeichen an den Schnitt kommt, richtet sich danach, was der Satz davor will.
 
-**Merke:** Zähle die Pfosten, prüfe die Schnitte mit der Umstellprobe und frag dann, was jeder Satz will.
+**Merke:** Zähle die Pfosten und prüfe die Schnitte mit der Umstellprobe.
 
 ### Übung
 
 Hier liegen mehrere Sätze hintereinander, ohne ein einziges Zeichen. Nach jeder Karte liegt eine Lücke. Nur am
-Ende eines Satzes steht ein Zeichen.
+Ende eines Satzes steht ein Zeichen. Eine Lage gibt es hier nicht: Nimm, was der Bau des Satzes zeigt.
 
 - Aufgabe `text-trennen` (unten)
 
 - Aufgabe `umstellprobe` (unten)
-
-- Aufgabe `grenzfall-frage` (unten)
-
-- Aufgabe `indirekte-frage` (unten)
 
 - Aufgabe `text-trennen-zwei` (unten)
 
@@ -219,30 +213,6 @@ Nr. | Satz | Lösung
 - Erklärung: Die Umstellprobe zeigt, welche Wörter zu einem Pfosten gehören. Dahinter endet der Satz.
 - Link: [../?via=tutor#umstellprobe](../?via=tutor#umstellprobe)
 
-### Aufgabe grenzfall-frage
-
-- Aufgabe: Jemand stöhnt „Wer steht schon gern früh auf“ und erwartet keine Antwort. Welches Zeichen steht am Ende, und warum?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Fragezeichen, weil der Satz wie eine Frage gebaut ist – Das Fragewort „wer“ steht vorn. Auch ohne Antwort ist es der Form nach eine Frage.
-  - ✗ Punkt, weil niemand antworten soll – Der Satz klingt wie eine Meinung, hat aber die Form einer Frage mit dem Fragewort „wer“.
-  - ✗ Ausrufezeichen, weil jemand stöhnt – Das Stöhnen ändert den Bau nicht. Der Satz fordert niemanden auf.
-- Lösung: Fragezeichen, weil der Satz wie eine Frage gebaut ist
-- Erklärung: Die Form des Satzes entscheidet, auch wenn niemand eine Antwort erwartet.
-- Link: [../?via=tutor#grenzfall-frage](../?via=tutor#grenzfall-frage)
-
-### Aufgabe indirekte-frage
-
-- Aufgabe: Welches Zeichen steht am Ende von „Die Oma will wissen, wann der Bus kommt“?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Fragezeichen, weil „wann“ ein Fragewort ist – Die Frage steckt nur im Teil hinter dem Komma. Der ganze Satz beginnt mit „Die Oma will wissen“.
-  - ✗ Ausrufezeichen, weil die Oma etwas will – Der Satz sagt, was die Oma will. Er fordert dich zu nichts auf.
-  - ✓ Punkt, weil der ganze Satz etwas mitteilt – Er sagt dir, was die Oma wissen will, und stellt selbst keine Frage.
-- Lösung: Punkt, weil der ganze Satz etwas mitteilt
-- Erklärung: Das Zeichen richtet sich nach dem ganzen Satz, nicht nach einem einzelnen Wort.
-- Link: [../?via=tutor#indirekte-frage](../?via=tutor#indirekte-frage)
-
 ### Aufgabe text-trennen-zwei
 
 - Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen oder Zeichen oder tippt die gebeugten Verben an. Danach drückt es „Prüfen“.
@@ -342,7 +312,7 @@ Nr. | Satz | Lösung
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Nach „Theater“ ist der erste Satz zu Ende: Opa arbeitet am Samstag, er spielt nicht mit. „Mit Opa“ sagt, mit wem Oma nicht kommen kann. Quelle: [/satzende/saetze-trennen/#regel](../../../satzende/saetze-trennen/#regel)
   - P2 (Inhalt) Nach „kommen“ und nach „arbeiten“ steht ein Punkt: Ben teilt Oma etwas mit und fragt sie hier nichts. Quelle: [/satzende/zeichen-am-ende/#regel](../../../satzende/zeichen-am-ende/#regel)
-  - P3 (Inhalt) Nach „du kommst doch“ steht ein Fragezeichen: Der Satz ist wie eine Mitteilung gebaut, aber Ben weiß es noch nicht und will eine Antwort. Quelle: [/satzende/saetze-trennen/#regel](../../../satzende/saetze-trennen/#regel)
+  - P3 (Inhalt) Nach „du kommst doch“ steht ein Fragezeichen: Der Satz ist wie eine Mitteilung gebaut, aber Ben weiß es noch nicht und will eine Antwort. Quelle: [/satzende/zeichen-am-ende/#regel](../../../satzende/zeichen-am-ende/#regel)
 - Musterantwort: „Am Samstag spiele ich Theater. Mit Opa kannst du nicht kommen. Er muss arbeiten. Du kommst doch?“ Zu Ben: „Opa arbeitet, er spielt nicht mit dir Theater. ‚Mit Opa‘ gehört deshalb zum Satz über Omas Kommen. Am Ende willst du etwas von Oma wissen, darum steht ein Fragezeichen, auch wenn der Satz wie eine Mitteilung klingt.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#satzende-nachricht](../?via=tutor#satzende-nachricht)
