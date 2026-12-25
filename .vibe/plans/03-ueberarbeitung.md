@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -45,7 +45,7 @@ Keine neuen Kompetenzen (Nachtrag 7 aus #488). Ansatz je Seite:
 4. Übung: erst die Kartenaufgaben, dann Fragen, die eine Begründung verlangen.
 5. Kapitelende: offene Aufgabe mit Lage, Adressat, abgedrucktem Material, Checkliste mit Inhalt, Musterlösung.
 
-Umfang: nur Texte, Fragen und offene Aufgaben in `src/`. Quellen wie bisher (Amtliches Regelwerk 2024, §§ 67-73, 79); neu gestützt: § 79 (1) wörtliche Rede ist im Wortlaut Wiedergegebenes, § 75 E1 indirekte Rede ohne Doppelpunkt, § 69 E1 Frage in Aussageform mit Fragezeichen (gelesen in der Online-Fassung https://grammis.ids-mannheim.de/rechtschreibung/6198, nicht mit dem PDF verglichen).
+Umfang: nur Texte, Fragen und offene Aufgaben in `src/`. Quellen wie bisher (Amtliches Regelwerk 2024, §§ 67-73, 75, 79); neu gestützt: § 79 (1) wörtliche Rede ist im Wortlaut Wiedergegebenes, § 75 E1 indirekte Rede ohne Doppelpunkt, § 69 E1 Frage in Aussageform mit Fragezeichen (gelesen in der Online-Fassung https://grammis.ids-mannheim.de/rechtschreibung/6198, nicht mit dem PDF verglichen).
 
 ## Explore
 
@@ -68,8 +68,9 @@ Umfang: nur Texte, Fragen und offene Aufgaben in `src/`. Quellen wie bisher (Amt
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] (skipped: keine neue Art von Inhalt, nur vorhandene Blöcke) The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Ja zu Recherche und Plan. Die Funde sind gut, weil das Zeichen dort den Sinn entscheidet. Indirekte Rede mit „dass“ ohne Anführungszeichen ist richtig. Ja auch zu Kapitel 1 als Muster und dann dem Rest ohne Zwischenstopp. Ich prüfe am Ende alles in der Vorschau.
 
 ### Answers
 
@@ -84,24 +85,22 @@ Umfang: nur Texte, Fragen und offene Aufgaben in `src/`. Quellen wie bisher (Amt
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] (skipped: keine neue Komponente und keine neue Art von Übung) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] (skipped: Orchestrator hat den Plan schon bestätigt) Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Ja zu Recherche und Plan. Ja auch zu Kapitel 1 als Muster und dann dem Rest ohne Zwischenstopp. Ich prüfe am Ende alles in der Vorschau.
 
 ### Content method
 
-<!-- One line each: the guide's patterns, figures and components used, and where; anything new, what it does and
-cannot. Something new goes into the guide in the slice that adds it. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+- Keine neuen Komponenten, Generatoren oder Figurenarten. Fragen (`single-choice`, `multiple-choice`, `matching`, `true-false`, `number`), `SatzKarten`, `Checkliste`, `Fehlertext`, `ChecklisteAnzeige`, `open-task` wie bisher.
+- Neuer Seitenaufbau (alle Übungsseiten): Anschluss und Wozu, `einstieg` mit Fund als Frage, `regel` als Fließtext mit höchstens einem Merksatz, `uebung`, am Kapitelende `rueckblick` und `schreiben`.
 
 ## Code
 
@@ -114,15 +113,19 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] (skipped: Branch ueberarbeitung laut Auftrag) `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] (skipped: Werkzeug-Update liegt schon auf main (1a505fa)) Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [ ] Kapitel satzende (Muster): zeichen-am-ende, saetze-trennen, Wiederholung; ohne Sub-Agent
+- [ ] Kapitel woertliche-rede: drei Seiten; ohne Sub-Agent
+- [ ] Kapitel aufzaehlung: drei Seiten; ohne Sub-Agent
+- [ ] Kapitel komma-saetze: vier Seiten, Wiederholung; ohne Sub-Agent
+<!-- tasks: slices (4 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
