@@ -123,7 +123,7 @@ Umfang: nur Texte, Fragen und offene Aufgaben in `src/`. Quellen wie bisher (Amt
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Kapitel satzende (Muster): zeichen-am-ende, saetze-trennen, Wiederholung; ohne Sub-Agent
-- [ ] Kapitel woertliche-rede: drei Seiten; ohne Sub-Agent
+- [x] Kapitel woertliche-rede: drei Seiten; ohne Sub-Agent
 - [ ] Kapitel aufzaehlung: drei Seiten; ohne Sub-Agent
 - [ ] Kapitel komma-saetze: vier Seiten, Wiederholung; ohne Sub-Agent
 <!-- tasks: slices (4 added): one per competency, as written in Plan -->
