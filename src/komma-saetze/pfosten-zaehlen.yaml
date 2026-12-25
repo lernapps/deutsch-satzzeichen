@@ -5,9 +5,8 @@ competencies: [komma-satzreihe-satzgefuege]
 blocks:
   - type: text
     text: |
-      Bisher standen Wörter nebeneinander. Wenn du etwas begründest oder erzählst, stehen ganze Sätze nebeneinander: „Ich
-      komme später, weil der Bus ausfällt.“ Wo das Komma hingehört, siehst du erst, wenn du weißt, wo ein Teil aufhört
-      und der nächste anfängt.
+      Satzreihe und Satzgefüge hast du eben wiederholt. Schreibst du selbst eine Nachricht wie „Ich komme später, weil der
+      Bus ausfällt“, musst du die Grenze finden: wo ein Teil aufhört und der nächste anfängt. Dort steht das Komma.
   - type: section
     id: einstieg
     title: Zweimal „und“
@@ -119,8 +118,8 @@ blocks:
           - answer: 1
             message: Du hast nur eines gefunden. Lies jeden Teil des Satzes einzeln. Jeder hat sein eigenes gebeugtes Verb.
           - answer: 3
-            message: Du hast ein Wort mitgezählt, das kein gebeugtes Verb ist. Prüfe jedes Verb. Passt es zu „er“?
-        explanation: „liest“ und „schnarcht“ sind gebeugt. Zwei Pfosten bedeuten zwei Sätze, die durch „und“ verbunden sind.
+            message: Du hast ein Wort mitgezählt, das kein gebeugtes Verb ist. Prüfe jedes Verb. Ändert es sich, wenn du „wir“ einsetzt?
+        explanation: „liest“ und „schnarcht“ sind gebeugt. Zwei Pfosten bedeuten zwei Teilsätze, die durch „und“ verbunden sind.
       - type: number
         id: pfosten-zaehlen-zwei
         text: Wie viele gebeugte Verben hat der Satz „Der Igel will heute früh schlafen gehen“?

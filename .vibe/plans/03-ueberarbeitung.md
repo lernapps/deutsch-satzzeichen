@@ -35,6 +35,7 @@ Lernende verstehen auf jeder Seite, wozu sie das lernen und wie Fund, Erklärung
 - Alle 12 Übungsseiten werden umgebaut, die 2 Wiederholungen bekommen Anschluss und Wozu. Generatoren, Komponenten, Aufgaben-ids und Quellen bleiben.
 - Kein `scope`: Die Seiten behandeln die Regeln so weit wie bisher, die Abgrenzung steht im Issue (7-8: Einschübe, Infinitivgruppen).
 - Lern- und Fachprüfung: Kapitelseiten selbst in den Screenshots angesehen; die Prüfung als Kind und fachlich übernimmt der Fable-Prüfer vor der Fertigmeldung (Auftrag, Schritt 6).
+- Fable-Funde an Seiten und Daten behoben. Offen (Komponenten, Generator, Laufzeit; nur gemeldet): große Satzanfänge verraten Satzgrenzen; falsche Rückmeldung bei Anführungszeichen um den Begleitsatz; Lösung zeigt beim freiwilligen Komma nur „leer“; Screenreader-Beschriftung nennt das Satzende; gleiche Aufgaben bei gleichem Bauplan.
 
 ## Notes
 
@@ -173,12 +174,13 @@ Umfang: nur Texte, Fragen und offene Aufgaben in `src/`. Quellen wie bisher (Amt
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; Recherche und Plan bestätigt, Kapitel 1 als Muster freigegeben, Veröffentlichung offen (Merge macht der Orchestrator).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Keine Nachricht des Creators; die Checkpoints hat der Orchestrator beantwortet (eine Nachricht).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Lagen und Material der Funde und offenen Aufgaben sind selbst erfunden.
+- Die Regelstellen zu indirekter Rede und Frage in Aussageform stammen aus der Online-Fassung (grammis); nur § 79 ist am PDF nachgesehen.

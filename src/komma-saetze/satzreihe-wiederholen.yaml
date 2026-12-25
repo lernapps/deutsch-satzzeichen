@@ -30,7 +30,7 @@ blocks:
   - type: text
     text: |
       Das Komma zwischen gleichrangigen Hauptsätzen kennst du schon von der Aufzählung: Es ist dieselbe Reihung, nur
-      zwischen Sätzen. Die Seite [Gleichrangiges trennen](/aufzaehlung/gleichrangig/) zeigt die „und“-Probe.
+      zwischen Sätzen. Die Seite [Ein Name oder zwei?](/aufzaehlung/gleichrangig/) zeigt die „und“-Probe.
   - type: self-test
     question: Welcher Satz ist ein Satzgefüge?
     options:

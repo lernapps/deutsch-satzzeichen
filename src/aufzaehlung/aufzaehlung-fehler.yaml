@@ -15,7 +15,7 @@ blocks:
         text: |
           Der Entwurf für den Aushang:
 
-          „Beim Fest gibt es Waffeln, Saft, und Lose. Wann beginnt es. Die Klasse ruft „Kommt alle!““
+          Beim Fest gibt es Waffeln, Saft, und Lose. Wann beginnt es. Die Klasse ruft „Kommt alle!“
 
           Mia liest ihn und achtet nur auf die Kommas in der Aufzählung.
       - type: single-choice
@@ -167,7 +167,7 @@ blocks:
         id: aushang-klassenfest
         task: |
           Deine Klasse lädt die Eltern zum Fest ein. Schreib aus dem Notizzettel einen Aushang mit zwei bis drei ganzen
-          Sätzen: was es zu essen gibt und was die Gäste mitbringen sollen. Prüfe ihn danach mit Frage 3.
+          Sätzen: was es zu essen gibt und was die Gäste mitbringen sollen. Prüfe ihn danach mit allen drei Fragen.
         material:
           - type: text
             text: |
@@ -175,6 +175,7 @@ blocks:
 
               - Waffeln mit heißen Kirschen
               - Apfelsaft
+              - Obstspieße
               - Popcorn: dieses Jahr nicht, dafür Brezeln
               - mitbringen: Becher / Teller / Decke oder Sitzkissen (eins reicht)
         points:
@@ -193,5 +194,5 @@ blocks:
         solution: |
           So kann es aussehen:
 
-          „Bei unserem Fest gibt es Waffeln mit heißen Kirschen und Apfelsaft. Dieses Jahr gibt es kein Popcorn, sondern
-          Brezeln. Bitte bringt einen Becher, einen Teller und eine Decke oder ein Sitzkissen mit.“
+          Bei unserem Fest gibt es Apfelsaft, Obstspieße und Waffeln mit heißen Kirschen. Dieses Jahr gibt es kein Popcorn,
+          sondern Brezeln. Bitte bringt einen Becher, einen Teller und eine Decke oder ein Sitzkissen mit.

@@ -59,7 +59,7 @@ blocks:
           texte: { data: meldungen }
         nojs: |
           Die Satzzeichen-Checkliste hat vier Fragen. 1. Steht am Ende jedes Satzes das Zeichen, das zu dem passt, was der Satz will? 2. Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den
-          Begleitsatz? 3. Steht zwischen Gleichrangigem ohne „und“ oder „oder“ ein Komma, und steht kein Komma zu viel? 4. Steht zwischen den Teilsätzen ein Komma, wo eines hingehört? Die vierte Frage ist neu.
+          Begleitsatz? 3. Steht zwischen Gleichrangigem ohne „und“ oder „oder“ ein Komma, und steht kein Komma zu viel? 4. Steht zwischen den Teilsätzen ein Komma, wo eines hingehört, und keines, wo kein neuer Teilsatz beginnt? Die vierte Frage ist neu.
   - type: section
     id: uebung
     title: Übung
@@ -175,30 +175,30 @@ blocks:
             text: |
               **Noahs Text:**
 
-              „Am Samstag war unser Flohmarkt. Wir haben Bücher, Spiele, und alte Schuhe verkauft. Frau Kaya rief „Alles muss
+              Am Samstag war unser Flohmarkt. Wir haben Bücher, Spiele, und alte Schuhe verkauft. Frau Kaya rief „Alles muss
               raus!“ Die Sonne schien, und wir hatten viele Gäste. Als es regnete packten wir schnell ein. Wer kommt
-              nächstes Jahr wieder.“
+              nächstes Jahr wieder.
         points:
           - {
-              text: "In „Bücher, Spiele und alte Schuhe“ steht vor „und“ kein Komma, und nach „rief“ fehlt der Doppelpunkt.",
+              text: "In deinem Text steht „Bücher, Spiele und alte Schuhe“ ohne Komma vor „und“.",
               source: /aufzaehlung/gleichrangig/#regel,
             }
           - {
-              text: "Nach „Als es regnete“ fehlt ein Komma: Der Nebensatz steht vorn, „regnete“ und „packten“ treffen aufeinander.",
+              text: "Nach „rief“ steht bei dir ein Doppelpunkt, und hinter „Wer kommt nächstes Jahr wieder“ ein Fragezeichen.",
+              source: /woertliche-rede/zeichen-wandern/#regel,
+            }
+          - {
+              text: "Nach „Als es regnete“ steht ein Komma: Der Nebensatz steht vorn, „regnete“ und „packten“ treffen aufeinander.",
               source: /komma-saetze/satzgefuege/#regel,
             }
           - {
-              text: "„Wer kommt nächstes Jahr wieder?“ bekommt ein Fragezeichen.",
-              source: /satzende/zeichen-am-ende/#regel,
-            }
-          - {
-              text: "Tim hat nur für Aufzählungen recht: „Die Sonne schien, und wir hatten viele Gäste.“ sind zwei Hauptsätze, das Komma darf bleiben.",
+              text: "Du schreibst Noah, dass Tim nur für Aufzählungen recht hat: In „Die Sonne schien, und wir hatten viele Gäste.“ sind es zwei Hauptsätze, das Komma darf bleiben.",
               source: /komma-saetze/satzreihe/#regel,
             }
         solution: |
-          „Am Samstag war unser Flohmarkt. Wir haben Bücher, Spiele und alte Schuhe verkauft. Frau Kaya rief: „Alles muss
+          Am Samstag war unser Flohmarkt. Wir haben Bücher, Spiele und alte Schuhe verkauft. Frau Kaya rief: „Alles muss
           raus!“ Die Sonne schien, und wir hatten viele Gäste. Als es regnete, packten wir schnell ein. Wer kommt nächstes
-          Jahr wieder?“
+          Jahr wieder?
 
           Zu Noah: „Tim hat nicht ganz recht. In der Aufzählung steht vor ‚und‘ kein Komma. Bei ‚Die Sonne schien, und wir
           hatten viele Gäste‘ verbindet ‚und‘ aber zwei Hauptsätze. Dort darfst du das Komma behalten.“

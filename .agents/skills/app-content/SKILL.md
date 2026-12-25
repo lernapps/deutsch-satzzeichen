@@ -40,7 +40,7 @@ Bauplan-Dateien: `src/data/bauplaene.yaml` (ab Zeile „E04“ die Baupläne die
 
 Sätze für Satzreihe und Satzgefüge kommen aus `src/data/satzpaare.yaml` (je Thema sinnvoll zusammenpassende Teile, höchstens etwa jedes zehnte Thema absurd), Gegensätze zwischen Wörtern aus `src/data/gegensaetze.yaml`. Ein neues Thema braucht alle Felder; jeder Satz muss mit „weil“, „wenn“ und „denn“ sinnvoll sein. Jede Komponente mit Bauplänen bekommt die Props `satzpaare` und `gegensaetze`.
 
-Offene Aufgaben (`open-task`) stehen auf `saetze-trennen`, `zeichen-wandern`, `aufzaehlung-fehler`, `satzgefuege` und `text-pruefen` (diese über alle vier Fragen). Jede hat: eine echte Lage mit Adressat, das Material abgedruckt (`material`), mehr Anspruch als die Aufgaben davor (Transfer, Unterscheiden, Urteil), 3 bis 4 Checkpunkte zum Inhalt an diesem Material (nicht zur Form) und eine Musterlösung, die genau diese Punkte erfüllt.
+Offene Aufgaben (`open-task`) stehen auf `saetze-trennen`, `zeichen-wandern`, `aufzaehlung-fehler`, `satzgefuege` und `text-pruefen` (diese über alle vier Fragen). Jede hat: eine echte Lage mit Adressat, das Material abgedruckt (`material`), mehr Anspruch als die Aufgaben davor (Transfer, Unterscheiden, Urteil), 3 bis 4 Checkpunkte zum Inhalt an diesem Material (nicht zur Form) und eine Musterlösung, die genau diese Punkte erfüllt.  Die Checkpunkte sind Aussagen über die Antwort des Kindes („Bei dir steht …“), nicht über die Fehler im Material. Texte mit wörtlicher Rede stehen ohne äußere Anführungszeichen.
 
 ## Terminology
 
@@ -59,7 +59,7 @@ Begriffe: Zaun (Satzzeichen zwischen oder nach Karten), Pfosten (gebeugtes Verb)
 
 ## Figures
 
-Selbst gezeichnete SVG in `src/images/` (Quelle „eigene Zeichnung“, CC0-1.0): `reihe-zaun.svg` (Aufzählung, Seite `gleichrangig`), `rede-stellungen.svg` (Begleitsatz an drei Stellen, Seite `zeichen-wandern`), `pfosten-saetze.svg` (zwei Pfosten, zwei Sätze). Karten haben einen Rahmen, der Pfosten einen dicken Rahmen, der Begleitsatz einen gestrichelten Rahmen, jede Beschriftung steht im Bild; Farbe allein trägt nie eine Bedeutung. Der Alt-Text nennt die Kartenfolge und jedes Zeichen. Hell und dunkel werden mit `prefers-color-scheme` im SVG umgeschaltet.
+Selbst gezeichnete SVG in `src/images/` (Quelle „eigene Zeichnung“, CC0-1.0): `reihe-zaun.svg` (Aufzählung, Seite `gleichrangig`), `rede-stellungen.svg` (Begleitsatz an drei Stellen, Seite `begleitsatz-mitte`), `pfosten-saetze.svg` (zwei Pfosten, zwei Sätze). Karten haben einen Rahmen, der Pfosten einen dicken Rahmen, der Begleitsatz einen gestrichelten Rahmen, jede Beschriftung steht im Bild; Farbe allein trägt nie eine Bedeutung. Der Alt-Text nennt die Kartenfolge und jedes Zeichen. Hell und dunkel werden mit `prefers-color-scheme` im SVG umgeschaltet.
 
 ## Sources
 

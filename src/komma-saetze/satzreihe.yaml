@@ -57,7 +57,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Bei manchen Lücken sind zwei Antworten richtig. Die Seite sagt dir danach, bei welchen.
+          Vor „und“ und „oder“ nimmt die Aufgabe beides an, mit und ohne Komma.
       - type: vue-component
         id: satzreihe-einstieg
         component: SatzKarten

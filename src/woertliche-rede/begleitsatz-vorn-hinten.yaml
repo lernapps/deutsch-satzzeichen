@@ -50,8 +50,8 @@ blocks:
           Trainer. Steht er in der Mitte wie in Fassung B, schaust du dir das auf der nächsten Seite an.
 
           Anführungszeichen stehen nur um Wörter, die genau so gesagt wurden. Erzählst du mit „dass“ weiter, gibst du nur
-          den Inhalt wieder, ohne Anführungszeichen, und aus „ich“ wird „er“ oder „sie“: Paul sagt, dass er heute im Tor
-          steht.
+          den Inhalt wieder, ohne Anführungszeichen: Der Trainer sagt, dass Paul heute Torwart ist. Und aus „ich“ wird
+          „er“ oder „sie“: Ruft Paul „Ich komme!“, erzählst du, dass er kommt.
 
           **Merke:** Frag zuerst: Welche Wörter hat jemand genau so gesagt? Nur die kommen in die Anführungszeichen.
       - type: definition
@@ -150,15 +150,15 @@ blocks:
         explanation: Die Weglassprobe trennt Rede und Begleitsatz. Nur die Rede steht zwischen den Anführungszeichen.
       - type: single-choice
         id: dass-ohne-zeichen
-        text: Mia hat gerufen „Ich komme gleich“. Du erzählst es deinem Vater weiter. Wie ist es richtig?
+        text: "Mia hat gerufen: „Ich komme gleich!“ Du erzählst es deinem Vater mit „dass“ weiter. Wie ist es richtig?"
         options:
-          - text: Mia ruft, dass „sie gleich kommt“.
+          - text: Mia hat gerufen, dass „sie gleich kommt“.
             correct: false
             info: Diese Wörter hat Mia nicht gesagt. Sie hat „ich komme“ gesagt.
-          - text: Mia ruft, dass sie gleich kommt.
+          - text: Mia hat gerufen, dass sie gleich kommt.
             correct: true
             info: Du gibst den Inhalt mit „dass“ weiter. Das sind nicht mehr Mias genaue Wörter.
-          - text: „Mia ruft, dass sie gleich kommt.“
+          - text: „Mia hat gerufen, dass sie gleich kommt.“
             correct: false
             info: Das ist dein eigener Satz an deinen Vater. Du zitierst damit niemanden.
         explanation: Mit „dass“ erzählst du nach. Anführungszeichen stehen nur um die genauen Wörter.

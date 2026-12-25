@@ -38,21 +38,19 @@ blocks:
     blocks:
       - type: text
         text: |
-          Satzenden findest du über den **Pfosten**. In den Texten dieser Seite hat jeder Satz genau einen. Miras
+          Satzenden findest du über den **Pfosten**. In Miras Nachricht und in den Karten unten hat jeder Satz genau einen. Miras
           Nachricht hat zwei, „übt“ und „spielt“, also sind es zwei Sätze. Wo der eine endet, prüfst du mit der
           **Umstellprobe**: Stell die Wörter rund um einen Pfosten um. Was mitwandern kann, kann zu seinem Satz gehören.
-          „Lena übt am Nachmittag.“ geht. „Lena übt am Nachmittag mit Jonas.“ geht aber auch, denn „Mit Jonas übt Lena
-          am Nachmittag“ klingt richtig. „der Abend“ oder „sie“ kannst du dagegen nicht zu „übt“ ziehen.
+          „Lena übt am Nachmittag.“ geht. „Mit Jonas übt Lena am Nachmittag.“ geht auch. „sie“ dagegen
+          gehört zu „spielt“, denn „spielt“ braucht jemanden, der spielt. Und „erst am Abend“ passt nicht zu „am
+          Nachmittag“.
 
           Die Probe zeigt dir also, welche Schnitte möglich sind. Passen zwei, entscheidet, was du sagen willst, und der
           Leser erfährt es nur durch dein Zeichen.
 
-          Das Zeichen selbst richtet sich danach, was der Satz will. Ein Wort wie „wann“ oder „ob“ allein macht noch
-          keine Frage: „Der Igel fragt, ob es regnet.“ teilt mit, dass gefragt wird, und endet mit einem Punkt. „Wer will
-          schon Hausaufgaben?“ ist nach seiner Form eine Frage, auch wenn niemand antworten soll. Und „Du kommst morgen?“
-          ist wie eine Mitteilung gebaut, fragt aber nach, darum steht ein Fragezeichen.
+          Welches Zeichen an den Schnitt kommt, richtet sich danach, was der Satz davor will.
 
-          **Merke:** Zähle die Pfosten, prüfe die Schnitte mit der Umstellprobe und frag dann, was jeder Satz will.
+          **Merke:** Zähle die Pfosten und prüfe die Schnitte mit der Umstellprobe.
   - type: section
     id: uebung
     title: Übung
@@ -60,7 +58,7 @@ blocks:
       - type: text
         text: |
           Hier liegen mehrere Sätze hintereinander, ohne ein einziges Zeichen. Nach jeder Karte liegt eine Lücke. Nur am
-          Ende eines Satzes steht ein Zeichen.
+          Ende eines Satzes steht ein Zeichen. Eine Lage gibt es hier nicht: Nimm, was der Bau des Satzes zeigt.
       - type: vue-component
         id: text-trennen
         component: SatzKarten
@@ -98,38 +96,11 @@ blocks:
             correct: false
             info: Mit „der Frosch“ hätte der erste Satz zwei, die etwas tun. Das Verb „lacht“ passt nur zu einem.
         explanation: Die Umstellprobe zeigt, welche Wörter zu einem Pfosten gehören. Dahinter endet der Satz.
-      - type: single-choice
-        id: grenzfall-frage
-        text: Jemand stöhnt „Wer steht schon gern früh auf“ und erwartet keine Antwort. Welches Zeichen steht am Ende, und warum?
-        options:
-          - text: Fragezeichen, weil der Satz wie eine Frage gebaut ist
-            correct: true
-            info: Das Fragewort „wer“ steht vorn. Auch ohne Antwort ist es der Form nach eine Frage.
-          - text: Punkt, weil niemand antworten soll
-            correct: false
-            info: Der Satz klingt wie eine Meinung, hat aber die Form einer Frage mit dem Fragewort „wer“.
-          - text: Ausrufezeichen, weil jemand stöhnt
-            correct: false
-            info: Das Stöhnen ändert den Bau nicht. Der Satz fordert niemanden auf.
-        explanation: Die Form des Satzes entscheidet, auch wenn niemand eine Antwort erwartet.
-      - type: single-choice
-        id: indirekte-frage
-        text: Welches Zeichen steht am Ende von „Die Oma will wissen, wann der Bus kommt“?
-        options:
-          - text: Fragezeichen, weil „wann“ ein Fragewort ist
-            correct: false
-            info: Die Frage steckt nur im Teil hinter dem Komma. Der ganze Satz beginnt mit „Die Oma will wissen“.
-          - text: Ausrufezeichen, weil die Oma etwas will
-            correct: false
-            info: Der Satz sagt, was die Oma will. Er fordert dich zu nichts auf.
-          - text: Punkt, weil der ganze Satz etwas mitteilt
-            correct: true
-            info: Er sagt dir, was die Oma wissen will, und stellt selbst keine Frage.
-        explanation: Das Zeichen richtet sich nach dem ganzen Satz, nicht nach einem einzelnen Wort.
       - type: vue-component
         id: text-trennen-zwei
         component: SatzKarten
         props:
+          ohneRahmen: true
           modus: zeichen
           zeichen: [".", "?", "!"]
           plaene: [satzende-text]
@@ -196,7 +167,7 @@ blocks:
             }
           - {
               text: "Nach „du kommst doch“ steht ein Fragezeichen: Der Satz ist wie eine Mitteilung gebaut, aber Ben weiß es noch nicht und will eine Antwort.",
-              source: /satzende/saetze-trennen/#regel,
+              source: /satzende/zeichen-am-ende/#regel,
             }
         solution: |
           „Am Samstag spiele ich Theater. Mit Opa kannst du nicht kommen. Er muss arbeiten. Du kommst doch?“
