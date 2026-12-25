@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -34,6 +34,7 @@ Lernende verstehen auf jeder Seite, wozu sie das lernen und wie Fund, Erklärung
 - Branch `ueberarbeitung` statt `increment/03-…`: so hat es der Orchestrator angeordnet.
 - Alle 12 Übungsseiten werden umgebaut, die 2 Wiederholungen bekommen Anschluss und Wozu. Generatoren, Komponenten, Aufgaben-ids und Quellen bleiben.
 - Kein `scope`: Die Seiten behandeln die Regeln so weit wie bisher, die Abgrenzung steht im Issue (7-8: Einschübe, Infinitivgruppen).
+- Lern- und Fachprüfung: Kapitelseiten selbst in den Screenshots angesehen; die Prüfung als Kind und fachlich übernimmt der Fable-Prüfer vor der Fertigmeldung (Auftrag, Schritt 6).
 
 ## Notes
 
@@ -127,15 +128,16 @@ Umfang: nur Texte, Fragen und offene Aufgaben in `src/`. Quellen wie bisher (Amt
 - [x] Kapitel aufzaehlung: drei Seiten; ohne Sub-Agent
 - [x] Kapitel komma-saetze: vier Seiten, Wiederholung; ohne Sub-Agent
 <!-- tasks: slices (4 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
+- [x] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
+- [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+      Creator: Ja auch zu Kapitel 1 als Muster und dann dem Rest ohne Zwischenstopp. Ich prüfe am Ende alles in der Vorschau.
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
 
@@ -146,7 +148,7 @@ Umfang: nur Texte, Fragen und offene Aufgaben in `src/`. Quellen wie bisher (Amt
 
 ### Tasks
 
-- [ ] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
+- [x] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
 - [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.

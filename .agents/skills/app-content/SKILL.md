@@ -27,13 +27,20 @@ Kapitel und Seiten (Dateien `src/<kapitel>/<seite>.yaml`, Reihenfolge in `src/ap
 - `aufzaehlung`: `gleichrangig`, `wortgruppen-und-oder`, `aufzaehlung-fehler`
 - `komma-saetze`: `satzreihe-wiederholen` (recap `deutsch/satzreihe-und-satzgefuege`), `pfosten-zaehlen`, `satzreihe`, `satzgefuege`, `text-pruefen`
 
-Eine Übungsseite hat die Sektionen `einstieg` („Probier es aus“: zuerst eine Aufgabe mit `SatzKarten`), `regel` (Erklärung als Frage an den Satz, mit Tabelle, Figur und Definitionen), `uebung` (Fragen und eine weitere Aufgabe) und, wo das Kapitel eine Frage beisteuert (`saetze-trennen`, `zeichen-wandern`, `wortgruppen-und-oder`, `text-pruefen`), `rueckblick` mit `ChecklisteAnzeige`. Eine Seite hat 4 bis 6 Übungen aus mindestens zwei Arten (Karten mit Lücken, Einzel- oder Mehrfachauswahl, Zuordnen, Wahr oder falsch, Zahl). Recap-Seiten haben keine Übung außer einem `self-test`.
+Eine Übungsseite ist so gebaut (Regeln #488, Nachtrag 7):
+1. Ein Textblock oben: knüpft an die vorige Seite an und sagt an einer Lage aus dem Alltag, wozu das Kind das lernt. Nie „Hier lernst du“.
+2. `einstieg`: ein Fund als Frage (`single-choice`, ids `…-fund`, `zwei-lesarten`): meist zwei Schreibungen derselben Wörter mit verschiedenem Sinn, an denen das Kind selbst etwas bemerkt. Keine Definition, keine Kartenaufgabe.
+3. `regel`: ein zusammenhängender Fließtext, der genau diesen Fund erklärt, mit höchstens einem „**Merke:**“-Satz. Keine Tabelle und keine Liste, die den Text wiederholt. Definitionskarten nur für neue Fachwörter. Eine Figur nur, wenn sie etwas zeigt, das der Text nicht schon als Beispiel nennt.
+4. `uebung`: Kartenaufgaben (`SatzKarten`) und Fragen, die begründen oder anwenden.
+5. Kapitelende: `rueckblick` mit `ChecklisteAnzeige` (wo das Kapitel eine Frage beisteuert) und `schreiben`.
+
+Eine Seite hat 3 bis 6 Übungen aus mindestens zwei Arten. Recap-Seiten beginnen mit Anschluss und Wozu und haben keine Übung außer einem `self-test`.
 
 Bauplan-Dateien: `src/data/bauplaene.yaml` (ab Zeile „E04“ die Baupläne dieser App). Der Satzgenerator `SatzbaukastenZeichen.ts` kennt die Arten `reihe`, `sondern` (Kapitel aufzaehlung), `rede` (woertliche-rede), `ende`, `text` (satzende) und `paare` (komma-saetze). Der Bauplan nennt die Art im Feld `extra.zeichen`.
 
 Sätze für Satzreihe und Satzgefüge kommen aus `src/data/satzpaare.yaml` (je Thema sinnvoll zusammenpassende Teile, höchstens etwa jedes zehnte Thema absurd), Gegensätze zwischen Wörtern aus `src/data/gegensaetze.yaml`. Ein neues Thema braucht alle Felder; jeder Satz muss mit „weil“, „wenn“ und „denn“ sinnvoll sein. Jede Komponente mit Bauplänen bekommt die Props `satzpaare` und `gegensaetze`.
 
-Jede letzte Seite eines Kapitels endet mit einer Sektion `schreiben`: eine offene Aufgabe (`open-task`) mit 2 bis 5 Punkten zur Selbstkontrolle und Musterlösung; `text-pruefen` hat zusätzlich eine offene Aufgabe über alle vier Fragen.
+Offene Aufgaben (`open-task`) stehen auf `saetze-trennen`, `zeichen-wandern`, `aufzaehlung-fehler`, `satzgefuege` und `text-pruefen` (diese über alle vier Fragen). Jede hat: eine echte Lage mit Adressat, das Material abgedruckt (`material`), mehr Anspruch als die Aufgaben davor (Transfer, Unterscheiden, Urteil), 3 bis 4 Checkpunkte zum Inhalt an diesem Material (nicht zur Form) und eine Musterlösung, die genau diese Punkte erfüllt.
 
 ## Terminology
 
@@ -52,11 +59,11 @@ Begriffe: Zaun (Satzzeichen zwischen oder nach Karten), Pfosten (gebeugtes Verb)
 
 ## Figures
 
-Selbst gezeichnete SVG in `src/images/` (Quelle „eigene Zeichnung“, CC0-1.0): `reihe-zaun.svg` (Aufzählung, Seite `gleichrangig`), `rede-stellungen.svg` (Begleitsatz an drei Stellen), `pfosten-saetze.svg` (zwei Pfosten, zwei Sätze). Karten haben einen Rahmen, der Pfosten einen dicken Rahmen, der Begleitsatz einen gestrichelten Rahmen, jede Beschriftung steht im Bild; Farbe allein trägt nie eine Bedeutung. Der Alt-Text nennt die Kartenfolge und jedes Zeichen. Hell und dunkel werden mit `prefers-color-scheme` im SVG umgeschaltet.
+Selbst gezeichnete SVG in `src/images/` (Quelle „eigene Zeichnung“, CC0-1.0): `reihe-zaun.svg` (Aufzählung, Seite `gleichrangig`), `rede-stellungen.svg` (Begleitsatz an drei Stellen, Seite `zeichen-wandern`), `pfosten-saetze.svg` (zwei Pfosten, zwei Sätze). Karten haben einen Rahmen, der Pfosten einen dicken Rahmen, der Begleitsatz einen gestrichelten Rahmen, jede Beschriftung steht im Bild; Farbe allein trägt nie eine Bedeutung. Der Alt-Text nennt die Kartenfolge und jedes Zeichen. Hell und dunkel werden mit `prefers-color-scheme` im SVG umgeschaltet.
 
 ## Sources
 
-Amtliches Regelwerk des Rats für deutsche Rechtschreibung (2024): https://www.rechtschreibrat.com/DOX/RfdR_Amtliches-Regelwerk_2024.pdf. Lernlandkarte Deutsch. KMK-Bildungsstandards Deutsch. Beispielsätze sind erfunden und werden aus Wortlisten erzeugt; keine Texte Dritter.
+Amtliches Regelwerk des Rats für deutsche Rechtschreibung (2024): https://grammis.ids-mannheim.de/rechtschreibung/6198 (Zeichensetzung), PDF unter https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/. Wörtliche gegen indirekte Rede: § 79 (1), § 75 E1; Frage in Aussageform: § 69 E1. Lernlandkarte Deutsch. KMK-Bildungsstandards Deutsch. Beispielsätze sind erfunden und werden aus Wortlisten erzeugt; keine Texte Dritter.
 
 ## Adding a chapter or round
 
@@ -64,7 +71,7 @@ Amtliches Regelwerk des Rats für deutsche Rechtschreibung (2024): https://www.r
 2. Bauplan für die Sätze in `src/data/bauplaene.yaml` ergänzen (am Ende, mit Kommentar „E04“) und in `extra.zeichen` die Art nennen. Eine neue Art (Lückenregel) kommt in `src/components/SatzbaukastenZeichen.ts` hinzu (Funktion in `zeichenSatz` verteilen), die Meldungen dazu in `src/data/meldungen.yaml` (`sz.<Art>.fehlt`, `.zuviel`, `.anders`).
 3. Test ergänzen: `SatzKartenZeichen.test.ts` baut jeden Bauplan mit 1000 Seeds; die Lösung muss bestehen, `wrong` nicht, jede Meldung ein fertiger Text.
 4. Frage der Satzzeichen-Checkliste in `src/data/checkfragen.yaml` (Feld `kapitel` steigt um eins) und Mängel in `src/data/checkmaengel.yaml`; `Checkliste` und `Fehlertext` nehmen sie ohne Änderung.
-5. Seite nach dem Muster von `src/aufzaehlung/gleichrangig.yaml`: `einstieg` mit Aufgabe, `regel`, `uebung`. `examples` (accepted, rejected) je Komponente mit `seed`: die Lösung und die falsche Antwort des Generators für diesen Seed (am einfachsten über einen kurzen Test, der `solution` und `wrong` ausgibt).
+5. Seite nach dem Muster von `src/aufzaehlung/gleichrangig.yaml`: Wozu-Absatz, `einstieg` mit Fund, `regel`, `uebung`. `examples` (accepted, rejected) je Komponente mit `seed`: die Lösung und die falsche Antwort des Generators für diesen Seed (am einfachsten über einen kurzen Test, der `solution` und `wrong` ausgibt).
 6. 1 bis 3 ihrer Übungen in `selfAssessment` des Kapitels aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (Komponenten doppelt listen).
 7. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit.
 
@@ -72,7 +79,7 @@ Amtliches Regelwerk des Rats für deutsche Rechtschreibung (2024): https://www.r
 
 - `reason` und Rückmeldungen verraten die Lösung nicht und nennen keine „Pausenregel“: Das Komma folgt dem Bau des Satzes (Amtliches Regelwerk § 70 E1), nicht dem Atmen. Sie nennen Regel, Probe oder Frage.
 - Eine leere Lücke zeigt keinen Punkt („·“), weil ein Kind ihn für das Satzzeichen halten kann. Sie zeigt nur ihre Nummer.
-- Jedes Fachwort (Konjunktion, gleichrangig, Aufzählung, Pfosten) steht erklärt, bevor eine Aufgabe es braucht; eine Seite beginnt mit einer Aufgabe, deren Erklärung danach folgt.
+- Jedes Fachwort (Konjunktion, gleichrangig, Aufzählung, Pfosten) steht erklärt, bevor eine Aufgabe es braucht; eine Seite beginnt mit einem Fund, dessen Erklärung danach folgt.
 - Eine Regel steht auf einer Seite einmal im Text; die Figur zeigt sie, die Bildunterschrift wiederholt sie nicht.
 - Pflichtfragen deuten und wenden an („Zwischen welchen Karten steht ein Komma?“), sie wiederholen nicht den Text der Seite.
 - Meldungen verweisen nicht auf eine Checkliste, die auf der Seite noch nicht steht.
