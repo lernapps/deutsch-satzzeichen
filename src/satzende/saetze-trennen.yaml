@@ -57,7 +57,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Hier liegen mehrere Sätze hintereinander, ohne ein einziges Zeichen. Nach jeder Karte liegt eine Lücke. Nur am
+          Hier liegen mehrere Sätze hintereinander, ohne ein einziges Zeichen. Auch die großen
+          Satzanfänge fehlen, damit sie nichts verraten. Nach jeder Karte liegt eine Lücke. Nur am
           Ende eines Satzes steht ein Zeichen. Eine Lage gibt es hier nicht: Nimm, was der Bau des Satzes zeigt.
       - type: vue-component
         id: text-trennen

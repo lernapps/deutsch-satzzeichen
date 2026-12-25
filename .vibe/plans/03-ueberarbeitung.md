@@ -35,7 +35,7 @@ Lernende verstehen auf jeder Seite, wozu sie das lernen und wie Fund, Erklärung
 - Alle 12 Übungsseiten werden umgebaut, die 2 Wiederholungen bekommen Anschluss und Wozu. Generatoren, Komponenten, Aufgaben-ids und Quellen bleiben.
 - Kein `scope`: Die Seiten behandeln die Regeln so weit wie bisher, die Abgrenzung steht im Issue (7-8: Einschübe, Infinitivgruppen).
 - Lern- und Fachprüfung: Kapitelseiten selbst in den Screenshots angesehen; die Prüfung als Kind und fachlich übernimmt der Fable-Prüfer vor der Fertigmeldung (Auftrag, Schritt 6).
-- Fable-Funde an Seiten und Daten behoben. Offen (Komponenten, Generator, Laufzeit; nur gemeldet): große Satzanfänge verraten Satzgrenzen; falsche Rückmeldung bei Anführungszeichen um den Begleitsatz; Lösung zeigt beim freiwilligen Komma nur „leer“; Screenreader-Beschriftung nennt das Satzende; gleiche Aufgaben bei gleichem Bauplan.
+- Fable-Funde an Seiten und Daten behoben. In einem zweiten Pull Request in den eigenen Komponenten behoben: große Satzanfänge im Text-Modus, falsche Rückmeldung bei einem Anführungszeichen vor dem Begleitsatz, Lösung beim freiwilligen Komma, Screenreader-Beschriftung am Satzende. Offen als Funde an der Vorlage: gleiche Aufgaben bei gleichem Bauplan; die Laufzeit prüft die Formulierung der Checkpunkte nicht.
 
 ## Notes
 
@@ -153,16 +153,17 @@ Umfang: nur Texte, Fragen und offene Aufgaben in `src/`. Quellen wie bisher (Amt
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: guck Dir die PRs an und merge, wenn es für Dich schlüssig ist
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: entry unchanged) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: a push of main is not allowed here; the plan travels in the follow-up pull request) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: entry unchanged) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
 - [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
@@ -174,11 +175,11 @@ Umfang: nur Texte, Fragen und offene Aufgaben in `src/`. Quellen wie bisher (Amt
 
 ### Phases reached
 
-commit; Recherche und Plan bestätigt, Kapitel 1 als Muster freigegeben, Veröffentlichung offen (Merge macht der Orchestrator).
+commit; Recherche und Plan bestätigt, Kapitel 1 als Muster freigegeben, veröffentlicht (Merge durch den Orchestrator), Folge-Korrekturen als zweiter Pull Request.
 
 ### Creator turns after the plan
 
-Keine Nachricht des Creators; die Checkpoints hat der Orchestrator beantwortet (eine Nachricht).
+Keine Nachricht des Creators; die Checkpoints hat der Orchestrator beantwortet (zwei Nachrichten: Plan und Muster; Folgeauftrag mit dem Ja zum Veröffentlichen).
 
 ### Where I had to guess
 

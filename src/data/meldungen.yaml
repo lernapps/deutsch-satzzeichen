@@ -87,6 +87,7 @@
 - { id: sk.luecke.ende, text: "Lücke {nr} von {m}, am Satzende, {inhalt}" }
 - { id: sk.luecke.anfang, text: "Lücke {nr} von {m}, vor „{b}“, {inhalt}" }
 - { id: sk.luecke.leer, text: leer }
+- { id: sk.loesung.kann, text: mit oder ohne Komma richtig }
 - { id: sk.zeichen.liste, text: Zeichen für die gewählte Lücke }
 - { id: sk.zeichen.leeren, text: diese Lücke leeren }
 - { id: sk.zeichen.alles, text: alle Lücken leeren }
@@ -153,6 +154,10 @@
 - {
     id: sz.rede-anfang.fehlt,
     text: "Lücke {nr} (vor „{b}“): Hier beginnt jemand zu sprechen. Frage: Spricht jemand? Woran sieht man, wo die Rede beginnt?",
+  }
+- {
+    id: sz.rede-anfang.zuviel,
+    text: "Lücke {nr} (vor „{b}“): Frage: Gehört „{b}“ zu dem, was jemand sagt, oder erzählt es nur, wer spricht? Mach die Weglassprobe.",
   }
 - {
     id: sz.rede-anfang.anders,
@@ -305,6 +310,10 @@
 
 # ---------- E04: Umbau, Modus pfosten, leere Lücken ----------
 - { id: sk.auftrag.umbau, text: Der Satz wurde umgestellt. Setze die Zeichen neu. }
+- {
+    id: sk.auftrag.text,
+    text: "Setze die Satzzeichen. Die Satzanfänge sind hier klein geschrieben, damit sie nichts verraten. Tippe eine Lücke an und wähle ein Zeichen oder lass sie leer.",
+  }
 - { id: sk.vorher, text: "Vorher stand da: {satz}" }
 - { id: sk.hilfe.zeichen.titel, text: So bedienst du die Karten }
 - { id: sk.auftrag.pfosten, text: Tippe alle gebeugten Verben an. }
