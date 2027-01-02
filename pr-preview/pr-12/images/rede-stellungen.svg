@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-labelledby="t d">
+  <title id="t">Der Begleitsatz an drei Stellen</title>
+  <desc id="d">Drei Zeilen aus Karten. Vorn: Der Igel sagt, Doppelpunkt, dann die Rede in Anführungszeichen mit Punkt. Hinten: die Rede in Anführungszeichen ohne Punkt, dann ein Komma, dann sagt der Igel und ein Punkt. In der Mitte: die Rede ich komme, Komma, sagt der Igel, Komma, dann die Rede morgen mit Punkt. Der Begleitsatz hat einen gestrichelten Rahmen.</desc>
+  <style>
+    text { font: 18px sans-serif; fill: #1a1a1a; }
+    .rede { fill: #eef3ff; stroke: #1a1a1a; stroke-width: 2; }
+    .begleit { fill: #fff6e0; stroke: #1a1a1a; stroke-width: 2; stroke-dasharray: 6 4; }
+    .z { font-weight: 700; font-size: 30px; }
+    .l { font-size: 15px; font-weight: 700; }
+    @media (prefers-color-scheme: dark) { text { fill: #f2f2f2; } .rede { fill: #26334d; stroke: #f2f2f2; } .begleit { fill: #4d4226; stroke: #f2f2f2; } }
+  </style>
+  <text class="l" x="6" y="22">Begleitsatz vorn</text>
+  <rect class="begleit" x="6" y="30" width="130" height="42" rx="8"/><text x="18" y="57">Der Igel sagt</text>
+  <text class="z" x="140" y="62">:</text>
+  <rect class="rede" x="160" y="30" width="230" height="42" rx="8"/><text x="170" y="57">„Ich komme morgen.“</text>
+  <text class="l" x="6" y="104">Begleitsatz hinten</text>
+  <rect class="rede" x="6" y="112" width="230" height="42" rx="8"/><text x="16" y="139">„Ich komme morgen“</text>
+  <text class="z" x="240" y="144">,</text>
+  <rect class="begleit" x="262" y="112" width="130" height="42" rx="8"/><text x="274" y="139">sagt der Igel</text>
+  <text class="z" x="396" y="144">.</text>
+  <text class="l" x="6" y="186">Begleitsatz in der Mitte</text>
+  <rect class="rede" x="6" y="194" width="140" height="42" rx="8"/><text x="16" y="221">„Ich komme“</text>
+  <text class="z" x="150" y="226">,</text>
+  <rect class="begleit" x="172" y="194" width="130" height="42" rx="8"/><text x="184" y="221">sagt der Igel</text>
+  <text class="z" x="306" y="226">,</text>
+  <rect class="rede" x="330" y="194" width="140" height="42" rx="8"/><text x="340" y="221">„morgen.“</text>
+</svg>
